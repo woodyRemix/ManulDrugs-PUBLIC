@@ -1,0 +1,199 @@
+database:
+  type: "mysql"
+  host: "localhost"
+  port: 3306
+  database: "manuldrugs"
+  username: "user"
+  password: "password"
+  poolSize: 10
+
+# Настройки уведомлений в Telegram
+telegram:
+  # Включить отправку WARN и ERROR в Telegram
+  commandsEnabled: false # разрешить вписывать команды в телеграме
+  enabled: true # включить отправку ошибок в телеграм
+
+  botToken: ""
+  chatId: ""
+
+ui:
+  menuTitle: "&0ManulDrugs"
+  tickSeconds: 1
+  actionbar:
+    enabled: true
+    template: "&fКайф: &8[&a{bar}&8] {status}"
+    barFilled: "|"
+    barEmpty: "|"
+    filledColor: "&a"
+    # Filled segments color during overdose (bars become red)
+    overdoseFilledColor: "&c"
+    emptyColor: "&7"
+    overdoseText: "&cПЕРЕДОЗ*"
+    normalText: "&f"
+
+mechanics:
+  maxHigh: 10.0
+  decayPerTick: 0.12
+  darknessSecondsOnUse: 3
+  overdose:
+    # TЗ: если запрещаем употребление при передозе — это должно быть опцией.
+    blockConsume: false
+    # Список материалов для эффекта "вырывания" при передозе
+    # Можно указать любые материалы Minecraft (например: GREEN_TERRACOTTA, SOUL_SAND, LIME_CONCRETE_POWDER)
+    # Если список пустой, используются материалы по умолчанию
+    vomitMaterials:
+      - GREEN_TERRACOTTA
+      - SOUL_SAND
+      - LIME_CONCRETE_POWDER
+      - GREEN_WOOL
+      - GREEN_CONCRETE
+      - GREEN_CONCRETE_POWDER
+  tolerance:
+    maxImpact: 0.75
+    k: 0.08
+    gainDefault: 0.25
+  dependency:
+    gainDefault: 0.12
+
+  # Global comedown (отхода): starts when High for a group drops to 0,
+  # applies configured debuffs for their individual durations,
+  # and is cleared on next consume in that group.
+  comedown:
+    enabled: true
+    refreshSeconds: 60
+    profiles:
+      marijuana:
+        potions:
+          # - { type: WEAKNESS, seconds: 180, amplifier: 0 }  # Weakness I 3m
+          - { type: SLOW, seconds: 180, amplifier: 0 }      # Slowness I 3m
+      psychedelic:
+        potions:
+          - { type: CONFUSION, seconds: 300, amplifier: 0 }  # Nausea I 5m
+          # - { type: WEAKNESS, seconds: 180, amplifier: 1 }   # Weakness II 3m
+      stimulant:
+        potions:
+          # - { type: WEAKNESS, seconds: 240, amplifier: 1 }   # Weakness II 4m
+          - { type: SLOW, seconds: 240, amplifier: 1 }       # Slowness II 4m
+      opioid:
+        potions:
+          # - { type: WEAKNESS, seconds: 120, amplifier: 2 }   # Weakness III 2m
+          - { type: SLOW, seconds: 300, amplifier: 0 }       # Slowness I 5m
+      euphoretic:
+        potions:
+          - { type: CONFUSION, seconds: 60, amplifier: 1 }   # Nausea II 1m
+          - { type: SLOW, seconds: 120, amplifier: 0 }       # Slowness I 2m
+          # - { type: WEAKNESS, seconds: 120, amplifier: 2 }   # Weakness III 2m
+
+  # Personal craving prompts during withdrawal (ломка).
+  # Sends random messages only to the affected player.
+  withdrawalPrompt:
+    enabled: true
+    minSeconds: 10
+    maxSeconds: 300
+
+integrations:
+  lay:
+    # Command dispatched as console when `dispatch_lay` custom effect is active.
+    command: "lay {player}"
+
+uiV2:
+  # How /md stats shows High
+  # - per_group: show each group on a separate line (default)
+  # - active_group: show only most recently used group
+  statsHighMode: "per_group"
+  menu:
+    titleGroups: "&0ManulDrugs &7• Семейства"
+    titleSubstances: "&0ManulDrugs &7• {group}"
+    rows: 6
+    # strict UI: 54 slots (double chest). Slots are zero-based.
+    size: 54
+    headSlot: 4
+    backSlot: 0
+    categorySlots:
+      natural: 20
+      semi: 22
+      synthetic: 24
+    categoryIcons:
+      natural:
+        material: "OAK_SAPLING"
+        name: "&aНАТУРАЛЬНЫЕ"
+      semi:
+        material: "BREWING_STAND"
+        name: "&6ПОЛУСИНТЕТИЧЕСКИЕ"
+      synthetic:
+        material: "AMETHYST_SHARD"
+        name: "&dСИНТЕТИЧЕСКИЕ"
+
+  # category → groups mapping (editable without code)
+  categoryMap:
+    natural: ["marijuana", "tobacco"]
+    semi: ["cocaine", "crack", "heroin"]
+    synthetic: ["mephedrone", "amphetamine", "mdma", "alpha_pvp", "methamphetamine"]
+
+admin:
+  # /md substances use mode
+  # - EFFECTS_ONLY: apply tier effects without changing High/Tol/Dep
+  # - SIMULATE_CONSUME: apply as regular consumption (deltas + schedules) but supports tier override
+  useMode: "EFFECTS_ONLY"
+  # Apply tolerance penalties (duration% + tierPenalty) for /md substances use tier override and auto tier
+  includeTolerancePenalties: true
+  effectsOnly:
+    applyDarkness: false
+
+# Настройки опыта гровера
+grower:
+  experience:
+    # Опыт за сбор шишки из гроубокса (случайное значение между min и max)
+    growboxBudMin: 0.1
+    growboxBudMax: 0.2
+    # Опыт за сбор марихуаны с пашни
+    farmlandHarvestMin: 0.1
+    farmlandHarvestMax: 0.1
+    # Опыт за сушку шишки на столе сушки
+    dryingTableMin: 0.2
+    dryingTableMax: 0.2
+
+# Настройки топлива для машин (время в тиках: 20 тиков = 1 секунда)
+machines:
+  # Кулдаун на размещение механизмов (в секундах)
+  # Если игрок поставил один механизм, он не сможет ставить другие механизмы в течение этого времени
+  placement_cooldown_seconds: 3
+  
+  fuel:
+    # Время горения топлива в тиках (1 секунда = 20 тиков)
+    # Можно указать конкретный материал (например, COAL) или использовать паттерны
+    COAL: 1600              # Уголь (80 секунд)
+    COAL_BLOCK: 16000       # Блок угля (800 секунд = 13м 20с)
+    LAVA_BUCKET: 20000      # Ведро лавы (1000 секунд = 16м 40с)
+    STICK: 100              # Палка (5 секунд)
+    BLAZE_ROD: 2400         # Стержень ифрита (120 секунд = 2 минуты)
+    # Деревянные доски (15 секунд)
+    OAK_PLANKS: 300
+    SPRUCE_PLANKS: 300
+    BIRCH_PLANKS: 300
+    JUNGLE_PLANKS: 300
+    ACACIA_PLANKS: 300
+    DARK_OAK_PLANKS: 300
+    MANGROVE_PLANKS: 300
+    CHERRY_PLANKS: 300
+    CRIMSON_PLANKS: 300
+    WARPED_PLANKS: 300
+    # Паттерны для автоматического определения (любой материал с этими словами в названии)
+    patterns:
+      WOOD: 300             # Любой материал с "WOOD" в названии (15 секунд)
+      LOG: 300              # Любой материал с "LOG" в названии (15 секунд)
+      PLANKS: 300           # Любой материал с "PLANKS" в названии (15 секунд)
+
+# Настройки экспорта CSV файлов через HTTP
+exports:
+  # Включить/выключить экспорт сервис
+  enabled: false
+  # IP адрес для привязки сервера (0.0.0.0 = все интерфейсы)
+  bind: "0.0.0.0"
+  # Порт для HTTP сервера экспорта
+  port: 8765
+  # Время жизни экспортированных файлов в секундах (по умолчанию 15 минут)
+  ttlSeconds: 900
+  # Базовый URL для экспорта (опционально, если не указан - будет использован IP сервера)
+  # Пример: "http://example.com" или "https://yourdomain.com"
+  baseUrl: ""

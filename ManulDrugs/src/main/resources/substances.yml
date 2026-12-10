@@ -1,0 +1,1026 @@
+﻿version: 2
+
+# v2 schema: groups + substances.
+# All scores (high/tolerance/dependency) are treated as ints and clamped 0..10.
+
+groups:
+  marijuana:
+    displayName: "Марихуана"
+    category: "Натуральные"
+    comedownProfile: "marijuana"
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      suppressWhileHighMaxDependency: 6
+      cravingMinutesByPoint:
+        "1": 70
+        "2": 60
+        "3": 50
+        "4": 40
+        "5": 30
+        "6": 25
+        "7": 20
+        "8": 15
+        "9": 10
+        "10": 7
+      withdrawalEffectsByPoint:
+        "1":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 0 }
+        "2":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 0 }
+            # - 
+        "3":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 1 }
+            # - 
+        "4":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 1 }
+            # - 
+            - { type: HUNGER, seconds: 9999, amplifier: 0 }
+        "5":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 2 }
+            # - 
+            - { type: HUNGER, seconds: 9999, amplifier: 1 }
+        "6":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 2 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }
+        "7":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 3 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }
+        "8":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 3 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 0 }
+        "9":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 4 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 1 }
+        "10":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 4 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 4 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 2 }
+
+  tobacco:
+    displayName: "Табак"
+    category: "Натуральные"
+    # comedownProfile: null
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 20
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint:
+        "1": 70
+        "2": 60
+        "3": 50
+        "4": 40
+        "5": 30
+        "6": 25
+        "7": 20
+        "8": 15
+        "9": 10
+        "10": 7
+      withdrawalEffectsByPoint:
+        "1":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 0 }
+        "2":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 0 }
+            # - 
+        "3":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 1 }
+            # - 
+        "4":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 1 }
+            # - 
+            - { type: HUNGER, seconds: 9999, amplifier: 0 }
+        "5":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 2 }
+            # - 
+            - { type: HUNGER, seconds: 9999, amplifier: 1 }
+        "6":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 2 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }
+        "7":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 3 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }
+        "8":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 3 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 0 }
+        "9":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 4 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 1 }
+        "10":
+          potions:
+            - { type: SLOW, seconds: 9999, amplifier: 4 }
+            # - 
+            - { type: SLOW_DIGGING, seconds: 9999, amplifier: 4 }
+            - { type: CONFUSION, seconds: 9999, amplifier: 2 }
+
+  cocaine:
+    displayName: "Кокаин"
+    category: "Полусинтетические"
+    comedownProfile: "stimulant"
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 15
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint:
+        "1": 50
+        "2": 40
+        "3": 30
+        "4": 25
+        "5": 20
+        "6": 15
+        "7": 10
+        "8": 8
+        "9": 6
+        "10": 3
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [ { type: HUNGER, seconds: 9999, amplifier: 0 } ] }
+        "3": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 } ] }
+        "4": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }, { type: HUNGER, seconds: 9999, amplifier: 1 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 } ] }
+        "5": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: SLOW, seconds: 9999, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 1, seconds: 60, everyTicks: 10 } ] }
+        "6": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 1, seconds: 60, everyTicks: 10 } ] }
+        "7": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 2, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 } ] }
+        "8": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 1 }, { type: HUNGER, seconds: 9999, amplifier: 2 } ], custom: [ { type: chat_smile, level: 3, seconds: 60 }, { type: move_drift, level: 2, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 } ] }
+        "9": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }, { type: CONFUSION, seconds: 9999, amplifier: 2 }, { type: BLINDNESS, seconds: 9999, amplifier: 0 } ], custom: [ { type: chat_smile, level: 3, seconds: 60 }, { type: move_drift, level: 3, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 2, seconds: 60, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 60, everyTicks: 20 } ] }
+        "10": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 4 }, { type: CONFUSION, seconds: 9999, amplifier: 3 }, { type: SLOW, seconds: 9999, amplifier: 4 } ] }
+
+  heroin:
+    displayName: "Героин"
+    category: "Полусинтетические"
+    comedownProfile: "opioid"
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 40
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint:
+        "1": 40
+        "2": 30
+        "3": 25
+        "4": 20
+        "5": 15
+        "6": 12
+        "7": 10
+        "8": 7
+        "9": 5
+        "10": 3
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [  ] }
+        "3": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "4": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 } ] }
+        "6": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "7": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "8": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: BLINDNESS, seconds: 9999, amplifier: 0 } ] }
+        "9": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: BLINDNESS, seconds: 9999, amplifier: 0 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "10": { potions: [ { type: SLOW, seconds: 9999, amplifier: 4 }, { type: BLINDNESS, seconds: 9999, amplifier: 1 }, { type: WITHER, seconds: 9999, amplifier: 1 } ] }
+
+  amphetamine:
+    displayName: "Амфетамин"
+    category: "Синтетические"
+    comedownProfile: "stimulant"
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint:
+        "1": 40
+        "2": 35
+        "3": 30
+        "4": 25
+        "5": 20
+        "6": 15
+        "7": 12
+        "8": 10
+        "9": 7
+        "10": 5
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [  ] }
+        "3": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "4": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: HUNGER, seconds: 9999, amplifier: 0 } ] }
+        "6": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "7": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 1 }, { type: HUNGER, seconds: 9999, amplifier: 1 } ] }
+        "8": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 } ] }
+        "9": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: HUNGER, seconds: 9999, amplifier: 2 } ] }
+        "10": { potions: [ { type: SLOW, seconds: 9999, amplifier: 4 }, { type: CONFUSION, seconds: 9999, amplifier: 2 } ] }
+
+  alpha_pvp:
+    displayName: "Альфа ПВП"
+    category: "Синтетические"
+    comedownProfile: "stimulant"
+    high:
+      pointDurationSeconds: 300
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint:
+        "0": 0.0
+        "1": 0.03
+        "2": 0.05
+        "3": 0.10
+        "4": 0.15
+        "5": 0.20
+        "6": 0.25
+        "7": 0.30
+        "8": 0.35
+        "9": 0.40
+        "10": 0.45
+      tierPenaltyByPoint:
+        "7": 1
+        "8": 2
+        "9": 3
+        "10": 4
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint:
+        "1": 55
+        "2": 40
+        "3": 35
+        "4": 30
+        "5": 25
+        "6": 20
+        "7": 15
+        "8": 12
+        "9": 8
+        "10": 5
+      withdrawalEffectsByPoint:
+        "1": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 } ] }
+        "2": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }, { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "3": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: SLOW, seconds: 9999, amplifier: 1 } ] }
+        "4": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: SLOW, seconds: 9999, amplifier: 2 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: SLOW, seconds: 9999, amplifier: 2 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "6": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: SLOW, seconds: 9999, amplifier: 3 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "7": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }, { type: SLOW, seconds: 9999, amplifier: 3 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "8": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }, { type: SLOW, seconds: 9999, amplifier: 4 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "9": { potions: [ { type: SLOW_DIGGING, seconds: 9999, amplifier: 4 }, { type: SLOW, seconds: 9999, amplifier: 4 }, { type: WITHER, seconds: 9999, amplifier: 1 }, { type: BLINDNESS, seconds: 9999, amplifier: 0 } ] }
+        "10": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 4 }, { type: WITHER, seconds: 9999, amplifier: 2 } ] }
+
+  # NOTE: TЗ не содержит явных таблиц ТОЛЕРАТНОСТ�? для МЕФ/MDMA/МЕТА.
+  # Чтобы не "угадывать", оставляем decayMinutes и таблицы редактируемыми в YAML, но по умолчанию структура такая же как у остальных.
+  mephedrone:
+    displayName: "Мефедрон"
+    category: "Синтетические"
+    comedownProfile: "euphoretic"
+    high: { pointDurationSeconds: 300 }
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint: { "0": 0.0, "1": 0.03, "2": 0.05, "3": 0.10, "4": 0.15, "5": 0.20, "6": 0.25, "7": 0.30, "8": 0.35, "9": 0.40, "10": 0.45 }
+      tierPenaltyByPoint: { "7": 1, "8": 2, "9": 3, "10": 4 }
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint: { "1": 50, "2": 40, "3": 35, "4": 32, "5": 28, "6": 24, "7": 20, "8": 17, "9": 15, "10": 8 }
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "3": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "4": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 1 }, { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "6": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 1 } ] }
+        "7": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 2 } ] }
+        "8": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 2 } ] }
+        "9": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: CONFUSION, seconds: 9999, amplifier: 3 }, { type: WITHER, seconds: 9999, amplifier: 0 } ] }
+        "10": { potions: [ { type: CONFUSION, seconds: 9999, amplifier: 4 }, { type: WITHER, seconds: 9999, amplifier: 1 } ] }
+
+  mdma:
+    displayName: "MDMA"
+    category: "Синтетические"
+    comedownProfile: "euphoretic"
+    high: { pointDurationSeconds: 300 }
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint: { "0": 0.0, "1": 0.03, "2": 0.05, "3": 0.10, "4": 0.15, "5": 0.20, "6": 0.25, "7": 0.30, "8": 0.35, "9": 0.40, "10": 0.45 }
+      tierPenaltyByPoint: { "7": 1, "8": 2, "9": 3, "10": 4 }
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint: { "1": 60, "2": 50, "3": 40, "4": 30, "5": 20, "6": 15, "7": 14, "8": 13, "9": 12, "10": 10 }
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "3": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "4": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 } ] }
+        "6": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 } ] }
+        "7": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }, { type: CONFUSION, seconds: 9999, amplifier: 0 } ] }
+        "8": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 1 } ] }
+        "9": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 1 } ] }
+        "10": { potions: [ { type: SLOW, seconds: 9999, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }, { type: CONFUSION, seconds: 9999, amplifier: 1 } ] }
+
+  methamphetamine:
+    displayName: "Метамфетамин"
+    category: "Синтетические"
+    comedownProfile: "stimulant"
+    high: { pointDurationSeconds: 300 }
+    tolerance:
+      decayMinutes: 30
+      durationPenaltyByPoint: { "0": 0.0, "1": 0.03, "2": 0.05, "3": 0.10, "4": 0.15, "5": 0.20, "6": 0.25, "7": 0.30, "8": 0.35, "9": 0.40, "10": 0.45 }
+      tierPenaltyByPoint: { "7": 1, "8": 2, "9": 3, "10": 4 }
+    dependency:
+      suppressWithdrawalWhileHigh: true
+      cravingMinutesByPoint: { "1": 45, "2": 40, "3": 30, "4": 25, "5": 20, "6": 15, "7": 13, "8": 10, "9": 5, "10": 4 }
+      withdrawalEffectsByPoint:
+        "1": { potions: [  ] }
+        "2": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 } ] }
+        "3": { potions: [ { type: SLOW, seconds: 9999, amplifier: 0 }, { type: HUNGER, seconds: 9999, amplifier: 0 } ] }
+        "4": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: HUNGER, seconds: 9999, amplifier: 0 } ] }
+        "5": { potions: [ { type: SLOW, seconds: 9999, amplifier: 1 }, { type: HUNGER, seconds: 9999, amplifier: 0 } ] }
+        "6": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }, { type: CONFUSION, seconds: 9999, amplifier: 1 }, { type: BLINDNESS, seconds: 9999, amplifier: 1 } ] }
+        "7": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 0 }, { type: CONFUSION, seconds: 9999, amplifier: 1 }, { type: BLINDNESS, seconds: 9999, amplifier: 1 } ] }
+        "8": { potions: [ { type: SLOW, seconds: 9999, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 1 }, { type: CONFUSION, seconds: 9999, amplifier: 2 }, { type: BLINDNESS, seconds: 9999, amplifier: 2 } ] }
+        "9": { potions: [ { type: SLOW, seconds: 9999, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 2 }, { type: CONFUSION, seconds: 9999, amplifier: 2 }, { type: BLINDNESS, seconds: 9999, amplifier: 0 } ] }
+        "10": { potions: [ { type: SLOW, seconds: 9999, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 9999, amplifier: 3 }, { type: CONFUSION, seconds: 9999, amplifier: 3 }, { type: BLINDNESS, seconds: 9999, amplifier: 1 } ] }
+
+# Coverage for non-consumable items referenced by drugs/crafting/integrations (step 1).
+catalog:
+  cigarette: { kind: "ingredient" }
+  cigarillo: { kind: "ingredient" }
+  cigar: { kind: "ingredient" }
+  hashish_lump: { kind: "ingredient" }
+  bulik: { kind: "device" }
+
+substances:
+  cocaine:
+    displayName: "Кокаин"
+    nameGenitive: "кокаина"
+    group: "cocaine"
+    itemId: "cocaine"
+    methods:
+      sniff: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 9, deltaTolerance: 1, deltaDependency: 2 }
+    effectsByTier:
+      "1": { potions: [ { type: SPEED, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 20, amplifier: 1 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 30, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 45, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 20, amplifier: 1 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 60, amplifier: 3 }, { type: INCREASE_DAMAGE, seconds: 30, amplifier: 2 } ], custom: [ { type: chat_smile, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 75, amplifier: 3 }, { type: INCREASE_DAMAGE, seconds: 40, amplifier: 3 }, { type: CONFUSION, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 75, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 90, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 45, amplifier: 3 }, { type: CONFUSION, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 90, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 105, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 50, amplifier: 4 }, { type: CONFUSION, seconds: 30, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 105, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 120, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 4 }, { type: CONFUSION, seconds: 60, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_smile, level: 3, seconds: 120, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 1800
+      effects:
+        potions:
+          - { type: CONFUSION, seconds: 900, amplifier: 3 }
+          - { type: WEAKNESS, seconds: 1800, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 300, amplifier: 2 }
+          - { type: WITHER, seconds: 600, amplifier: 0 }
+
+  crack:
+    displayName: "Крэк"
+    nameGenitive: "крэка"
+    group: "cocaine"
+    itemId: "crack"
+    methods:
+      sniff: { deltaHigh: 8, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 12, deltaTolerance: 1, deltaDependency: 2 }
+      the_flask: { deltaHigh: 7, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SPEED, seconds: 5, amplifier: 1 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 10, amplifier: 2 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 15, amplifier: 3 }, { type: INCREASE_DAMAGE, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 20, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 15, amplifier: 1 }, { type: WITHER, seconds: 5, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 20, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 25, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 20, amplifier: 2 }, { type: CONFUSION, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 25, everyTicks: 20 }, { type: move_drift, level: 1, seconds: 25, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 30, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 25, amplifier: 3 }, { type: CONFUSION, seconds: 15, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 30, everyTicks: 20 }, { type: move_drift, level: 1, seconds: 30, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 35, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 30, amplifier: 4 }, { type: CONFUSION, seconds: 20, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 15, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 35, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 35, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 40, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 35, amplifier: 4 }, { type: CONFUSION, seconds: 25, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 20, amplifier: 2 } ], custom: [ { type: chat_smile, level: 3, seconds: 40, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 40, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 40, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 45, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 40, amplifier: 4 }, { type: CONFUSION, seconds: 30, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 25, amplifier: 3 }, { type: WITHER, seconds: 15, amplifier: 1 } ], custom: [ { type: chat_smile, level: 3, seconds: 45, everyTicks: 20 }, { type: move_drift, level: 3, seconds: 45, everyTicks: 20 }, { type: random_jump, level: 2, seconds: 45, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 45, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 2400, amplifier: 4 }
+          - { type: POISON, seconds: 600, amplifier: 3 }
+          - { type: WEAKNESS, seconds: 1800, amplifier: 4 }
+          - { type: CONFUSION, seconds: 900, amplifier: 4 }
+
+  mephedrone:
+    displayName: "Мефедрон"
+    nameGenitive: "мефедрона"
+    group: "mephedrone"
+    itemId: "mephedrone"
+    methods:
+      sniff: { deltaHigh: 4, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 9, deltaTolerance: 2, deltaDependency: 3 }
+    effectsByTier:
+      "1": { potions: [], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: REGENERATION, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: REGENERATION, seconds: 30, amplifier: 0 }, { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 30, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 40, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: REGENERATION, seconds: 72, amplifier: 1 }, { type: FAST_DIGGING, seconds: 72, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_smile, level: 1, seconds: 72, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 72, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: REGENERATION, seconds: 90, amplifier: 1 }, { type: FAST_DIGGING, seconds: 90, amplifier: 3 }, { type: INCREASE_DAMAGE, seconds: 30, amplifier: 0 }, { type: CONFUSION, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 90, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 90, everyTicks: 20 }, { type: move_drift, level: 1, seconds: 90, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: REGENERATION, seconds: 240, amplifier: 3 }, { type: FAST_DIGGING, seconds: 180, amplifier: 3 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 0 }, { type: CONFUSION, seconds: 120, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 }, { type: random_jump, level: 2, seconds: 240, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: REGENERATION, seconds: 240, amplifier: 4 }, { type: FAST_DIGGING, seconds: 180, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 60, amplifier: 2 }, { type: WITHER, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_smile, level: 3, seconds: 240, everyTicks: 20 }, { type: random_jump, level: 2, seconds: 240, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: REGENERATION, seconds: 300, amplifier: 4 }, { type: FAST_DIGGING, seconds: 240, amplifier: 4 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 1 }, { type: CONFUSION, seconds: 180, amplifier: 3 } ], custom: [ { type: chat_smile, level: 3, seconds: 300, everyTicks: 20 }, { type: random_jump, level: 3, seconds: 300, everyTicks: 20 }, { type: move_drift, level: 3, seconds: 300, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 300, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      effects:
+        potions:
+          # TЗ: указаны два разных WITHER (III на 15 мин и II на 30 мин) — в ванилле они не стакаются.
+          # Для строгого "однозначного" поведения оставлен более длинный вариант.
+          - { type: WITHER, seconds: 1800, amplifier: 1 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 2400, amplifier: 4 }
+
+  mdma:
+    displayName: "MDMA"
+    nameGenitive: "MDMA"
+    group: "mdma"
+    itemId: "mdma"
+    methods:
+      sniff: { deltaHigh: 7, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 }, { type: REGENERATION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 0 }, { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 }, { type: move_drift, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 0 }, { type: REGENERATION, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 }, { type: move_drift, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 1 }, { type: REGENERATION, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 1 }, { type: REGENERATION, seconds: 180, amplifier: 1 }, { type: FAST_DIGGING, seconds: 120, amplifier: 1 }, { type: CONFUSION, seconds: 30, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 180, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 2 }, { type: REGENERATION, seconds: 120, amplifier: 2 }, { type: FAST_DIGGING, seconds: 180, amplifier: 1 }, { type: CONFUSION, seconds: 60, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 180, everyTicks: 20 }, { type: random_jump, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 2 }, { type: REGENERATION, seconds: 180, amplifier: 2 }, { type: FAST_DIGGING, seconds: 120, amplifier: 2 }, { type: CONFUSION, seconds: 120, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_smile, level: 3, seconds: 180, everyTicks: 20 }, { type: move_drift, level: 2, seconds: 180, everyTicks: 20 }, { type: random_jump, level: 2, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 3 }, { type: REGENERATION, seconds: 240, amplifier: 3 }, { type: FAST_DIGGING, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 180, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 180, amplifier: 1 } ], custom: [ { type: chat_smile, level: 3, seconds: 240, everyTicks: 20 }, { type: move_drift, level: 3, seconds: 240, everyTicks: 20 }, { type: random_jump, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      effects:
+        potions:
+          - { type: WITHER, seconds: 900, amplifier: 2 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 1800, amplifier: 1 }
+          - { type: WEAKNESS, seconds: 2400, amplifier: 4 }
+
+  methamphetamine:
+    displayName: "Метамфетамин"
+    nameGenitive: "метамфетамина"
+    group: "methamphetamine"
+    itemId: "methamphetamine"
+    methods:
+      sniff: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 11, deltaTolerance: 2, deltaDependency: 3 }
+      the_flask: { deltaHigh: 7, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: FAST_DIGGING, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 30, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 } ], custom: [ { type: move_drift, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 180, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 180, amplifier: 0 }, { type: FAST_DIGGING, seconds: 240, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 90, amplifier: 0 } ], custom: [ { type: random_jump, level: 1, seconds: 240, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 120, amplifier: 1 }, { type: FAST_DIGGING, seconds: 180, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 0 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 180, amplifier: 1 }, { type: FAST_DIGGING, seconds: 240, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 180, amplifier: 0 }, { type: CONFUSION, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 120, amplifier: 2 }, { type: FAST_DIGGING, seconds: 120, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 1 }, { type: CONFUSION, seconds: 180, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 0 }, { type: LUCK, seconds: 120, amplifier: 1 } ], custom: [ { type: arm_swing, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 180, amplifier: 2 }, { type: FAST_DIGGING, seconds: 180, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 90, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 0 }, { type: LUCK, seconds: 120, amplifier: 2 } ], custom: [ { type: chat_smile, level: 3, seconds: 180, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 3600, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 2400, amplifier: 2 }
+          - { type: WITHER, seconds: 900, amplifier: 1 }
+
+  marijuana_og_kush:
+    displayName: "Марихуана OG KUSH"
+    nameGenitive: "марихуаны OG KUSH"
+    group: "marijuana"
+    itemId: "og_kush"
+    methods:
+      vodnik: { deltaHigh: 2, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 2, deltaTolerance: 1, deltaDependency: 1 }
+      bong: { deltaHigh: 2, deltaTolerance: 1, deltaDependency: 1 }
+      joint: { deltaHigh: 4, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SLOW, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: SLOW, seconds: 60, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: SLOW, seconds: 90, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 }, { type: CONFUSION, seconds: 15, amplifier: 0 } ] }
+      "4": { potions: [ { type: SLOW, seconds: 120, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 0 }, { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 300, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 300, everyTicks: 20 } ] }
+      "5": { potions: [ { type: SLOW, seconds: 180, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 1 }, { type: REGENERATION, seconds: 90, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 1 } ], custom: [ { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "6": { potions: [ { type: SLOW, seconds: 210, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 150, amplifier: 1 }, { type: REGENERATION, seconds: 120, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 1 }, { type: WEAKNESS, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 } ] }
+      "7": { potions: [ { type: SLOW, seconds: 240, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 1 }, { type: REGENERATION, seconds: 150, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 120, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 240, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 240, everyTicks: 2 } ] }
+      "8": { potions: [ { type: SLOW, seconds: 300, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 2 }, { type: REGENERATION, seconds: 180, amplifier: 1 }, { type: HUNGER, seconds: 900, amplifier: 3 }, { type: CONFUSION, seconds: 180, amplifier: 2 } ], custom: [ { type: chat_smile, level: 2, seconds: 300, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 300, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 300, everyTicks: 2 } ] }
+      "9": { potions: [ { type: SLOW, seconds: 360, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 240, amplifier: 3 }, { type: REGENERATION, seconds: 180, amplifier: 1 }, { type: CONFUSION, seconds: 240, amplifier: 3 }, { type: DARKNESS, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 360, everyTicks: 20 }, { type: chat_haha, level: 2, seconds: 360, everyTicks: 20 }, { type: camera_shake, level: 3, seconds: 360, everyTicks: 1 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW, seconds: 3600, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 1800, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 600, amplifier: 0 }
+
+  marijuana_ak47:
+    displayName: "Марихуана AK47"
+    nameGenitive: "марихуаны AK47"
+    group: "marijuana"
+    itemId: "ak47"
+    methods:
+      vodnik: { deltaHigh: 3, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 3, deltaTolerance: 1, deltaDependency: 1 }
+      bong: { deltaHigh: 3, deltaTolerance: 1, deltaDependency: 1 }
+      joint: { deltaHigh: 6, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SPEED, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 90, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 90, everyTicks: 20 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 90, amplifier: 0 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 300, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 300, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 300, everyTicks: 20 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 180, amplifier: 1 }, { type: FAST_DIGGING, seconds: 120, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 210, amplifier: 1 }, { type: FAST_DIGGING, seconds: 150, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 0 }, { type: CONFUSION, seconds: 60, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_smile, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 240, amplifier: 1 }, { type: FAST_DIGGING, seconds: 180, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 150, amplifier: 0 }, { type: CONFUSION, seconds: 120, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 2 } ], custom: [ { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_haha, level: 2, seconds: 240, everyTicks: 20 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 300, amplifier: 2 }, { type: FAST_DIGGING, seconds: 240, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 1 }, { type: CONFUSION, seconds: 180, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 3 } ], custom: [ { type: chat_smile, level: 2, seconds: 300, everyTicks: 20 }, { type: chat_haha, level: 2, seconds: 300, everyTicks: 20 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 360, amplifier: 2 }, { type: FAST_DIGGING, seconds: 300, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 2 }, { type: CONFUSION, seconds: 240, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 3 }, { type: BLINDNESS, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 3, seconds: 360, everyTicks: 20 }, { type: chat_haha, level: 2, seconds: 360, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2700
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 2700, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1500, amplifier: 4 }
+          - { type: WITHER, seconds: 15, amplifier: 1 }
+          - { type: SLOW, seconds: 1200, amplifier: 2 }
+
+  marijuana_white_widow:
+    displayName: "Марихуана WHITE WIDOW"
+    nameGenitive: "марихуаны WHITE WIDOW"
+    group: "marijuana"
+    itemId: "white_widow"
+    methods:
+      vodnik: { deltaHigh: 4, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 4, deltaTolerance: 1, deltaDependency: 1 }
+      bong: { deltaHigh: 4, deltaTolerance: 1, deltaDependency: 1 }
+      joint: { deltaHigh: 7, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 }, { type: SLOW, seconds: 30, amplifier: 0 } ] }
+      "4": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 0 }, { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: SLOW, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "5": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 0 }, { type: REGENERATION, seconds: 90, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "6": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 1 }, { type: REGENERATION, seconds: 120, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 30, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 210, everyTicks: 20 } ] }
+      "7": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 240, amplifier: 1 }, { type: REGENERATION, seconds: 150, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 1 }, { type: CONFUSION, seconds: 60, amplifier: 1 }, { type: BLINDNESS, seconds: 30, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 240, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 240, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 240, everyTicks: 2 } ] }
+      "8": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 300, amplifier: 2 }, { type: REGENERATION, seconds: 180, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 120, amplifier: 2 }, { type: BLINDNESS, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 300, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 300, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 300, everyTicks: 2 } ] }
+      "9": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 360, amplifier: 2 }, { type: REGENERATION, seconds: 180, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 240, amplifier: 3 }, { type: CONFUSION, seconds: 180, amplifier: 3 }, { type: BLINDNESS, seconds: 120, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 2 } ], custom: [ { type: chat_haha, level: 1, seconds: 360, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 360, everyTicks: 20 }, { type: camera_shake, level: 3, seconds: 360, everyTicks: 1 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 1800, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 3 }
+          - { type: SLOW, seconds: 2400, amplifier: 4 }
+          - { type: WITHER, seconds: 15, amplifier: 0 }
+
+  marijuana_silver_haze:
+    displayName: "Марихуана SILVER HAZE"
+    nameGenitive: "марихуаны SILVER HAZE"
+    group: "marijuana"
+    itemId: "silver_haze"
+    methods:
+      vodnik: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      bong: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      joint: { deltaHigh: 9, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: FAST_DIGGING, seconds: 45, amplifier: 0 } ] }
+      "2": { potions: [ { type: FAST_DIGGING, seconds: 90, amplifier: 0 }, { type: SPEED, seconds: 60, amplifier: 0 } ] }
+      "3": { potions: [ { type: FAST_DIGGING, seconds: 150, amplifier: 0 }, { type: SPEED, seconds: 90, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 150, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 150, everyTicks: 20 } ] }
+      "4": { potions: [ { type: FAST_DIGGING, seconds: 210, amplifier: 0 }, { type: SPEED, seconds: 120, amplifier: 0 }, { type: REGENERATION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 210, everyTicks: 20 } ] }
+      "5": { potions: [ { type: FAST_DIGGING, seconds: 270, amplifier: 0 }, { type: SPEED, seconds: 180, amplifier: 0 }, { type: JUMP, seconds: 60, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 270, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 270, everyTicks: 20 } ] }
+      "6": { potions: [ { type: FAST_DIGGING, seconds: 330, amplifier: 1 }, { type: SPEED, seconds: 210, amplifier: 1 }, { type: JUMP, seconds: 120, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 330, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 330, everyTicks: 20 } ] }
+      "7": { potions: [ { type: FAST_DIGGING, seconds: 390, amplifier: 1 }, { type: SPEED, seconds: 240, amplifier: 1 }, { type: JUMP, seconds: 180, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 2 }, { type: CONFUSION, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 390, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 390, everyTicks: 20 } ] }
+      "8": { potions: [ { type: FAST_DIGGING, seconds: 420, amplifier: 1 }, { type: SPEED, seconds: 300, amplifier: 2 }, { type: JUMP, seconds: 210, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 3 }, { type: CONFUSION, seconds: 90, amplifier: 2 }, { type: BLINDNESS, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 2, seconds: 420, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 420, everyTicks: 20 } ] }
+      "9": { potions: [ { type: FAST_DIGGING, seconds: 480, amplifier: 2 }, { type: SPEED, seconds: 360, amplifier: 2 }, { type: JUMP, seconds: 240, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 3 }, { type: CONFUSION, seconds: 120, amplifier: 3 }, { type: BLINDNESS, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 480, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 480, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 3600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: SPEED, seconds: 600, amplifier: 4 }
+          - { type: WITHER, seconds: 600, amplifier: 0 }
+
+  marijuana_purple_rider:
+    displayName: "Марихуана PURPLE RIDER"
+    nameGenitive: "марихуаны PURPLE RIDER"
+    group: "marijuana"
+    itemId: "purple_rider"
+    methods:
+      vodnik: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      bong: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+      joint: { deltaHigh: 9, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SLOW, seconds: 45, amplifier: 0 } ] }
+      "2": { potions: [ { type: SLOW, seconds: 90, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 } ] }
+      "3": { potions: [ { type: SLOW, seconds: 150, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 1 }, { type: REGENERATION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 150, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 150, everyTicks: 20 } ] }
+      "4": { potions: [ { type: SLOW, seconds: 210, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 1 }, { type: REGENERATION, seconds: 90, amplifier: 0 }, { type: HUNGER, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 210, everyTicks: 20 } ] }
+      "5": { potions: [ { type: SLOW, seconds: 270, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 1 }, { type: REGENERATION, seconds: 120, amplifier: 0 }, { type: HUNGER, seconds: 240, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 270, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 270, everyTicks: 20 } ] }
+      "6": { potions: [ { type: SLOW, seconds: 330, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 2 }, { type: REGENERATION, seconds: 150, amplifier: 1 }, { type: HUNGER, seconds: 300, amplifier: 2 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 330, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 330, everyTicks: 20 } ] }
+      "7": { potions: [ { type: SLOW, seconds: 360, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 240, amplifier: 2 }, { type: REGENERATION, seconds: 180, amplifier: 2 }, { type: HUNGER, seconds: 240, amplifier: 3 }, { type: CONFUSION, seconds: 120, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 360, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 360, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 360, everyTicks: 2 } ] }
+      "8": { potions: [ { type: SLOW, seconds: 420, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 270, amplifier: 3 }, { type: REGENERATION, seconds: 210, amplifier: 1 }, { type: CONFUSION, seconds: 180, amplifier: 2 }, { type: WEAKNESS, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 240, amplifier: 3 } ], custom: [ { type: chat_haha, level: 2, seconds: 420, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 420, everyTicks: 20 }, { type: camera_shake, level: 1, seconds: 420, everyTicks: 2 } ] }
+      "9": { potions: [ { type: SLOW, seconds: 480, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 300, amplifier: 4 }, { type: REGENERATION, seconds: 240, amplifier: 2 }, { type: CONFUSION, seconds: 240, amplifier: 3 }, { type: WEAKNESS, seconds: 120, amplifier: 1 }, { type: HUNGER, seconds: 480, amplifier: 4 } ], custom: [ { type: chat_haha, level: 1, seconds: 480, everyTicks: 20 }, { type: chat_smile, level: 3, seconds: 480, everyTicks: 20 }, { type: camera_shake, level: 3, seconds: 480, everyTicks: 1 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 5400
+      effects:
+        potions:
+          - { type: SLOW, seconds: 5400, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 3600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: BLINDNESS, seconds: 600, amplifier: 0 }
+  marijuana_afganka:
+    displayName: "Афганка"
+    nameGenitive: "афганки"
+    group: "marijuana"
+    itemId: "afganka"
+    methods:
+      vodnik: { deltaHigh: 1, deltaTolerance: 2, deltaDependency: 1 }
+      the_flask: { deltaHigh: 1, deltaTolerance: 2, deltaDependency: 1 }
+      bong: { deltaHigh: 1, deltaTolerance: 2, deltaDependency: 1 }
+      joint: { deltaHigh: 2, deltaTolerance: 4, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: FAST_DIGGING, seconds: 5, amplifier: 0 } ] }
+      "2": { potions: [ { type: FAST_DIGGING, seconds: 15, amplifier: 0 }, { type: SPEED, seconds: 15, amplifier: 0 } ] }
+      "3": { potions: [ { type: FAST_DIGGING, seconds: 30, amplifier: 0 }, { type: SPEED, seconds: 30, amplifier: 0 }, { type: CONFUSION, seconds: 15, amplifier: 0 } ] }
+      "4": { potions: [ { type: FAST_DIGGING, seconds: 45, amplifier: 0 }, { type: SPEED, seconds: 45, amplifier: 0 }, { type: CONFUSION, seconds: 20, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "5": { potions: [ { type: FAST_DIGGING, seconds: 60, amplifier: 0 }, { type: SPEED, seconds: 60, amplifier: 0 }, { type: CONFUSION, seconds: 25, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 50, amplifier: 0 } ] }
+      "6": { potions: [ { type: FAST_DIGGING, seconds: 70, amplifier: 0 }, { type: SPEED, seconds: 70, amplifier: 0 }, { type: CONFUSION, seconds: 30, amplifier: 0 }, { type: BLINDNESS, seconds: 30, amplifier: 0 } ] }
+      "7": { potions: [ { type: FAST_DIGGING, seconds: 90, amplifier: 0 }, { type: SPEED, seconds: 90, amplifier: 1 }, { type: CONFUSION, seconds: 50, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 0 } ] }
+      "8": { potions: [ { type: FAST_DIGGING, seconds: 90, amplifier: 0 }, { type: SPEED, seconds: 90, amplifier: 0 }, { type: CONFUSION, seconds: 60, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 0 }, { type: BLINDNESS, seconds: 60, amplifier: 0 } ] }
+      "9":
+        potions:
+          - { type: FAST_DIGGING, seconds: 120, amplifier: 0 }
+          - { type: SPEED, seconds: 120, amplifier: 0 }
+          - { type: CONFUSION, seconds: 120, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 120, amplifier: 1 }
+          - { type: BLINDNESS, seconds: 120, amplifier: 1 }
+        custom:
+          - { type: chat_haha, level: 1, everyTicks: 20 }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      persistOnDeath: false
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 2400, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: SLOW, seconds: 600, amplifier: 1 }
+          - { type: WITHER, seconds: 10, amplifier: 0 }
+
+  tobacco:
+    displayName: "Табак"
+    nameGenitive: "табака"
+    group: "tobacco"
+    itemId: "tobacco"
+    methods:
+      cigarette: { deltaHigh: 3, deltaTolerance: 1, deltaDependency: 1 }
+      cigarillo: { deltaHigh: 5, deltaTolerance: 2, deltaDependency: 1 }
+      cigar: { deltaHigh: 9, deltaTolerance: 2, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: WEAKNESS, seconds: 3, amplifier: 0 } ] }
+      "2": { potions: [ { type: SLOW, seconds: 6, amplifier: 0 }, { type: WEAKNESS, seconds: 6, amplifier: 0 } ] }
+      "3": { potions: [ { type: SLOW, seconds: 10, amplifier: 0 }, { type: WEAKNESS, seconds: 10, amplifier: 0 } ] }
+      "4": { potions: [ { type: SLOW, seconds: 13, amplifier: 0 }, { type: WEAKNESS, seconds: 13, amplifier: 0 }, { type: REGENERATION, seconds: 4, amplifier: 0 } ] }
+      "5": { potions: [ { type: SLOW, seconds: 15, amplifier: 0 }, { type: WEAKNESS, seconds: 15, amplifier: 0 }, { type: REGENERATION, seconds: 7, amplifier: 0 } ] }
+      "6": { potions: [ { type: SLOW, seconds: 20, amplifier: 0 }, { type: WEAKNESS, seconds: 20, amplifier: 0 }, { type: REGENERATION, seconds: 9, amplifier: 0 } ] }
+      "7": { potions: [ { type: SLOW, seconds: 23, amplifier: 0 }, { type: WEAKNESS, seconds: 23, amplifier: 0 }, { type: REGENERATION, seconds: 9, amplifier: 0 }, { type: CONFUSION, seconds: 8, amplifier: 0 } ] }
+      "8": { potions: [ { type: SLOW, seconds: 28, amplifier: 0 }, { type: WEAKNESS, seconds: 28, amplifier: 0 }, { type: REGENERATION, seconds: 12, amplifier: 0 }, { type: CONFUSION, seconds: 10, amplifier: 0 } ] }
+      "9": { potions: [ { type: SLOW, seconds: 33, amplifier: 0 }, { type: WEAKNESS, seconds: 33, amplifier: 0 }, { type: REGENERATION, seconds: 15, amplifier: 0 }, { type: CONFUSION, seconds: 15, amplifier: 0 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 600
+      effects:
+        potions:
+          - { type: SLOW, seconds: 600, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 600, amplifier: 4 }
+          - { type: BLINDNESS, seconds: 180, amplifier: 0 }
+
+  hashish_manul_ferruginea:
+    displayName: "Гашиш Manul Ferruginea"
+    nameGenitive: "гашиша Manul Ferruginea"
+    group: "marijuana"
+    itemId: "hashish_manul_ferruginea"
+    methods:
+      bulik: { deltaHigh: 9, deltaTolerance: 3, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SLOW, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: SLOW, seconds: 60, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: SLOW, seconds: 90, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "4": { potions: [ { type: SLOW, seconds: 120, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 1 }, { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 120, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 } ] }
+      "5": { potions: [ { type: SLOW, seconds: 180, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 2 }, { type: REGENERATION, seconds: 90, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 2 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 } ] }
+      "6": { potions: [ { type: SLOW, seconds: 210, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 150, amplifier: 2 }, { type: REGENERATION, seconds: 120, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 3 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 210, everyTicks: 20 } ] }
+      "7": { potions: [ { type: SLOW, seconds: 240, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 3 }, { type: REGENERATION, seconds: 150, amplifier: 2 }, { type: HUNGER, seconds: 240, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 } ] }
+      "8": { potions: [ { type: SLOW, seconds: 300, amplifier: 4 }, { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 3 }, { type: REGENERATION, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 120, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 300, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 300, everyTicks: 20 } ] }
+      "9": { potions: [ { type: SLOW, seconds: 360, amplifier: 4 }, { type: DAMAGE_RESISTANCE, seconds: 240, amplifier: 4 }, { type: REGENERATION, seconds: 180, amplifier: 3 }, { type: CONFUSION, seconds: 180, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 2 } ], custom: [ { type: chat_haha, level: 2, seconds: 360, everyTicks: 20 }, { type: chat_smile, level: 3, seconds: 360, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW, seconds: 3600, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 1800, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 600, amplifier: 3 }
+  hashish_lump_manul:
+    displayName: "Ляпка гашиша \"Manul Ferruginea\""
+    nameGenitive: "гашиша Manul Ferruginea"
+    group: "marijuana"
+    itemId: "hashish_lump_manul"
+    methods:
+      bulik: { deltaHigh: 9, deltaTolerance: 3, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SLOW, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: SLOW, seconds: 60, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: SLOW, seconds: 90, amplifier: 1 }, { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "4": { potions: [ { type: SLOW, seconds: 120, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 90, amplifier: 1 }, { type: REGENERATION, seconds: 60, amplifier: 0 }, { type: HUNGER, seconds: 120, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 } ] }
+      "5": { potions: [ { type: SLOW, seconds: 180, amplifier: 2 }, { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 2 }, { type: REGENERATION, seconds: 90, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 2 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 180, everyTicks: 20 } ] }
+      "6": { potions: [ { type: SLOW, seconds: 210, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 150, amplifier: 2 }, { type: REGENERATION, seconds: 120, amplifier: 1 }, { type: HUNGER, seconds: 180, amplifier: 3 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 210, everyTicks: 20 } ] }
+      "7": { potions: [ { type: SLOW, seconds: 240, amplifier: 3 }, { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 3 }, { type: REGENERATION, seconds: 150, amplifier: 2 }, { type: HUNGER, seconds: 240, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 2, seconds: 240, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 } ] }
+      "8": { potions: [ { type: SLOW, seconds: 300, amplifier: 4 }, { type: DAMAGE_RESISTANCE, seconds: 210, amplifier: 3 }, { type: REGENERATION, seconds: 180, amplifier: 2 }, { type: CONFUSION, seconds: 120, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 300, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 300, everyTicks: 20 } ] }
+      "9": { potions: [ { type: SLOW, seconds: 360, amplifier: 4 }, { type: DAMAGE_RESISTANCE, seconds: 240, amplifier: 4 }, { type: REGENERATION, seconds: 180, amplifier: 3 }, { type: CONFUSION, seconds: 180, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 2 } ], custom: [ { type: chat_haha, level: 2, seconds: 360, everyTicks: 20 }, { type: chat_smile, level: 3, seconds: 360, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW, seconds: 3600, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 1800, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1200, amplifier: 4 }
+          - { type: SLOW_DIGGING, seconds: 600, amplifier: 3 }
+  hashish_lump_pakistan:
+    displayName: "Ляпка гашиша \"PAKISTAN\""
+    nameGenitive: "гашиша PAKISTAN"
+    group: "marijuana"
+    itemId: "hashish_lump_pakistan"
+    methods:
+      bulik: { deltaHigh: 12, deltaTolerance: 3, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: FAST_DIGGING, seconds: 60, amplifier: 1 }, { type: SPEED, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: FAST_DIGGING, seconds: 90, amplifier: 2 }, { type: SPEED, seconds: 60, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "4": { potions: [ { type: FAST_DIGGING, seconds: 120, amplifier: 3 }, { type: SPEED, seconds: 90, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 } ] }
+      "5": { potions: [ { type: FAST_DIGGING, seconds: 150, amplifier: 3 }, { type: SPEED, seconds: 120, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 2 }, { type: CONFUSION, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 150, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 150, everyTicks: 20 } ] }
+      "6": { potions: [ { type: FAST_DIGGING, seconds: 180, amplifier: 4 }, { type: SPEED, seconds: 150, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 3 }, { type: CONFUSION, seconds: 90, amplifier: 2 }, { type: BLINDNESS, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "7": { potions: [ { type: FAST_DIGGING, seconds: 210, amplifier: 4 }, { type: SPEED, seconds: 180, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 150, amplifier: 3 }, { type: CONFUSION, seconds: 120, amplifier: 3 }, { type: BLINDNESS, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 210, everyTicks: 20 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 240, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 4 }, { type: CONFUSION, seconds: 150, amplifier: 3 }, { type: BLINDNESS, seconds: 90, amplifier: 1 }, { type: WITHER, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 240, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 270, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 240, amplifier: 4 }, { type: CONFUSION, seconds: 180, amplifier: 4 }, { type: BLINDNESS, seconds: 120, amplifier: 1 }, { type: WITHER, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 270, everyTicks: 20 }, { type: chat_smile, level: 3, seconds: 270, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 3600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: SLOW, seconds: 2400, amplifier: 4 }
+          - { type: WITHER, seconds: 900, amplifier: 2 }
+
+  hashish_pakistan:
+    displayName: "Гашиш PAKISTAN"
+    nameGenitive: "гашиша PAKISTAN"
+    group: "marijuana"
+    itemId: "hashish_pakistan"
+    methods:
+      bulik: { deltaHigh: 12, deltaTolerance: 3, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "2": { potions: [ { type: FAST_DIGGING, seconds: 60, amplifier: 1 }, { type: SPEED, seconds: 30, amplifier: 0 } ] }
+      "3": { potions: [ { type: FAST_DIGGING, seconds: 90, amplifier: 2 }, { type: SPEED, seconds: 60, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 30, amplifier: 0 } ] }
+      "4": { potions: [ { type: FAST_DIGGING, seconds: 120, amplifier: 3 }, { type: SPEED, seconds: 90, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 120, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 120, everyTicks: 20 } ] }
+      "5": { potions: [ { type: FAST_DIGGING, seconds: 150, amplifier: 3 }, { type: SPEED, seconds: 120, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 90, amplifier: 2 }, { type: CONFUSION, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 1, seconds: 150, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 150, everyTicks: 20 } ] }
+      "6": { potions: [ { type: FAST_DIGGING, seconds: 180, amplifier: 4 }, { type: SPEED, seconds: 150, amplifier: 3 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 3 }, { type: CONFUSION, seconds: 90, amplifier: 2 }, { type: BLINDNESS, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_smile, level: 1, seconds: 180, everyTicks: 20 } ] }
+      "7": { potions: [ { type: FAST_DIGGING, seconds: 210, amplifier: 4 }, { type: SPEED, seconds: 180, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 150, amplifier: 3 }, { type: CONFUSION, seconds: 120, amplifier: 3 }, { type: BLINDNESS, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 210, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 210, everyTicks: 20 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 240, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 4 }, { type: CONFUSION, seconds: 150, amplifier: 3 }, { type: BLINDNESS, seconds: 90, amplifier: 1 }, { type: WITHER, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_haha, level: 1, seconds: 240, everyTicks: 20 }, { type: chat_smile, level: 2, seconds: 240, everyTicks: 20 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 270, amplifier: 4 }, { type: SLOW_DIGGING, seconds: 240, amplifier: 4 }, { type: CONFUSION, seconds: 180, amplifier: 4 }, { type: BLINDNESS, seconds: 120, amplifier: 1 }, { type: WITHER, seconds: 60, amplifier: 1 } ], custom: [ { type: chat_haha, level: 2, seconds: 270, everyTicks: 20 }, { type: chat_smile, level: 3, seconds: 270, everyTicks: 20 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 3600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: SLOW, seconds: 2400, amplifier: 4 }
+          - { type: WITHER, seconds: 900, amplifier: 2 }
+
+  heroin:
+    displayName: "Героин"
+    nameGenitive: "героина"
+    group: "heroin"
+    itemId: "heroin"
+    methods:
+      sniff: { deltaHigh: 5, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 9, deltaTolerance: 1, deltaDependency: 2 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 30, amplifier: 0 }, { type: REGENERATION, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 60, amplifier: 0 }, { type: REGENERATION, seconds: 30, amplifier: 0 }, { type: SLOW, seconds: 15, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 80, amplifier: 0 }, { type: REGENERATION, seconds: 40, amplifier: 0 }, { type: SLOW, seconds: 30, amplifier: 0 }, { type: SATURATION, seconds: 5, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 120, amplifier: 0 }, { type: REGENERATION, seconds: 70, amplifier: 0 }, { type: SLOW, seconds: 60, amplifier: 0 }, { type: WEAKNESS, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 140, amplifier: 0 }, { type: REGENERATION, seconds: 90, amplifier: 0 }, { type: SLOW, seconds: 80, amplifier: 1 }, { type: WEAKNESS, seconds: 80, amplifier: 0 }, { type: SATURATION, seconds: 20, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 140, amplifier: 1 }, { type: REGENERATION, seconds: 90, amplifier: 1 }, { type: SLOW, seconds: 100, amplifier: 2 }, { type: WEAKNESS, seconds: 100, amplifier: 1 }, { type: DARKNESS, seconds: 60, amplifier: 0 }, { type: SATURATION, seconds: 40, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 160, amplifier: 2 }, { type: REGENERATION, seconds: 120, amplifier: 1 }, { type: SLOW, seconds: 120, amplifier: 3 }, { type: WEAKNESS, seconds: 120, amplifier: 1 }, { type: DARKNESS, seconds: 80, amplifier: 0 }, { type: SATURATION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: camera_pitch_up, level: 1, seconds: 120, everyTicks: 5 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 180, amplifier: 3 }, { type: REGENERATION, seconds: 120, amplifier: 2 }, { type: SLOW, seconds: 120, amplifier: 4 }, { type: WEAKNESS, seconds: 120, amplifier: 1 }, { type: DARKNESS, seconds: 120, amplifier: 0 }, { type: SATURATION, seconds: 80, amplifier: 1 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: camera_pitch_up, level: 1, seconds: 120, everyTicks: 5 }, { type: dispatch_lay, level: 1, seconds: 120, everyTicks: 800 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: DAMAGE_RESISTANCE, seconds: 220, amplifier: 4 }, { type: REGENERATION, seconds: 160, amplifier: 3 }, { type: SLOW, seconds: 200, amplifier: 5 }, { type: WEAKNESS, seconds: 200, amplifier: 2 }, { type: DARKNESS, seconds: 160, amplifier: 0 }, { type: SATURATION, seconds: 120, amplifier: 2 } ], custom: [ { type: chat_smile, level: 3, seconds: 60 }, { type: camera_pitch_up, level: 1, seconds: 200, everyTicks: 5 }, { type: dispatch_lay, level: 1, seconds: 200, everyTicks: 400 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      killAfterSeconds: 60
+      persistOnDeath: false
+      effects:
+        potions:
+          - { type: WITHER, seconds: 3600, amplifier: 4 }
+          - { type: CONFUSION, seconds: 3600, amplifier: 0 } # nausea I (per your clarification)
+          - { type: SLOW, seconds: 3600, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 3600, amplifier: 4 }
+          - { type: POISON, seconds: 3600, amplifier: 4 }
+          - { type: HUNGER, seconds: 3600, amplifier: 4 }
+          - { type: DARKNESS, seconds: 3600, amplifier: 0 }
+
+  amphetamine:
+    displayName: "Амфетамин"
+    nameGenitive: "амфетамина"
+    group: "amphetamine"
+    itemId: "amphetamine"
+    methods:
+      sniff: { deltaHigh: 5, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 10, deltaTolerance: 2, deltaDependency: 3 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SPEED, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 40, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 180, amplifier: 0 }, { type: FAST_DIGGING, seconds: 180, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 1, seconds: 60 }, { type: move_drift, level: 1, seconds: 60, everyTicks: 10 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 120, amplifier: 1 }, { type: FAST_DIGGING, seconds: 120, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 0 }, { type: CONFUSION, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 1, seconds: 60, everyTicks: 10 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 180, amplifier: 1 }, { type: FAST_DIGGING, seconds: 180, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 180, amplifier: 0 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 2, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 120, amplifier: 1 }, { type: FAST_DIGGING, seconds: 120, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 1 }, { type: CONFUSION, seconds: 120, amplifier: 0 } ], custom: [ { type: chat_smile, level: 2, seconds: 60 }, { type: move_drift, level: 2, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 180, amplifier: 2 }, { type: FAST_DIGGING, seconds: 180, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 180, amplifier: 1 }, { type: CONFUSION, seconds: 180, amplifier: 0 } ], custom: [ { type: chat_smile, level: 3, seconds: 60 }, { type: move_drift, level: 3, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 60, everyTicks: 20 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 2400
+      persistOnDeath: true
+      effects:
+        potions:
+          - { type: CONFUSION, seconds: 1200, amplifier: 3 }
+          - { type: WEAKNESS, seconds: 2400, amplifier: 4 }
+          - { type: HUNGER, seconds: 3600, amplifier: 2 }
+          - { type: WITHER, seconds: 1800, amplifier: 1 }
+
+  alpha_pvp:
+    displayName: "Альфа ПВП"
+    nameGenitive: "альфы ПВП"
+    group: "alpha_pvp"
+    itemId: "alpha_pvp"
+    methods:
+      sniff: { deltaHigh: 5, deltaTolerance: 1, deltaDependency: 1 }
+      syringe: { deltaHigh: 11, deltaTolerance: 2, deltaDependency: 3 }
+      the_flask: { deltaHigh: 6, deltaTolerance: 1, deltaDependency: 1 }
+    effectsByTier:
+      "1": { potions: [ { type: SPEED, seconds: 10, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "2": { potions: [ { type: SPEED, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "3": { potions: [ { type: SPEED, seconds: 60, amplifier: 0 }, { type: FAST_DIGGING, seconds: 30, amplifier: 0 } ], custom: [ { type: chat_dude, level: 1, seconds: 60 } ] }
+      "4": { potions: [ { type: SPEED, seconds: 120, amplifier: 0 }, { type: FAST_DIGGING, seconds: 60, amplifier: 0 }, { type: SLOW_DIGGING, seconds: 15, amplifier: 0 } ], custom: [ { type: move_drift, level: 1, seconds: 60, everyTicks: 10 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "5": { potions: [ { type: SPEED, seconds: 60, amplifier: 1 }, { type: FAST_DIGGING, seconds: 120, amplifier: 0 }, { type: INCREASE_DAMAGE, seconds: 30, amplifier: 0 } ], custom: [ { type: move_drift, level: 1, seconds: 60, everyTicks: 10 }, { type: alpha_chat_shout, level: 1, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "6": { potions: [ { type: SPEED, seconds: 120, amplifier: 2 }, { type: FAST_DIGGING, seconds: 60, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 0 }, { type: CONFUSION, seconds: 30, amplifier: 0 } ], custom: [ { type: move_drift, level: 1, seconds: 60, everyTicks: 10 }, { type: alpha_chat_shout, level: 1, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "7": { potions: [ { type: SPEED, seconds: 180, amplifier: 2 }, { type: FAST_DIGGING, seconds: 120, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 60, amplifier: 1 }, { type: CONFUSION, seconds: 60, amplifier: 0 } ], custom: [ { type: move_drift, level: 2, seconds: 60, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 60, everyTicks: 20 }, { type: alpha_chat_shout, level: 2, seconds: 60 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "8": { potions: [ { type: SPEED, seconds: 240, amplifier: 2 }, { type: FAST_DIGGING, seconds: 180, amplifier: 1 }, { type: INCREASE_DAMAGE, seconds: 120, amplifier: 1 }, { type: SLOW_DIGGING, seconds: 120, amplifier: 0 } ], custom: [ { type: move_drift, level: 2, seconds: 120, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 120, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 120, everyTicks: 20 }, { type: equip_wtf_mask, level: 1, seconds: 120, everyTicks: 20 }, { type: alpha_chat_shout, level: 2, seconds: 120 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "9": { potions: [ { type: SPEED, seconds: 180, amplifier: 3 }, { type: FAST_DIGGING, seconds: 240, amplifier: 2 }, { type: INCREASE_DAMAGE, seconds: 300, amplifier: 2 }, { type: SLOW_DIGGING, seconds: 180, amplifier: 0 }, { type: BLINDNESS, seconds: 60, amplifier: 0 } ], custom: [ { type: move_drift, level: 3, seconds: 180, everyTicks: 10 }, { type: random_jump, level: 1, seconds: 180, everyTicks: 20 }, { type: arm_swing, level: 1, seconds: 180, everyTicks: 20 }, { type: equip_wtf_mask, level: 1, seconds: 180, everyTicks: 20 }, { type: chat_yell, level: 2, seconds: 300, everyTicks: 300, chance: 0.7 }, { type: alpha_chat_shout, level: 2, seconds: 180 }, { type: chat_dude, level: 1, seconds: 60 } ] }
+      "10": { potions: [] }
+    overdose:
+      durationSeconds: 3600
+      effects:
+        potions:
+          - { type: SLOW_DIGGING, seconds: 3600, amplifier: 4 }
+          - { type: WITHER, seconds: 900, amplifier: 2 }
+          - { type: CONFUSION, seconds: 1800, amplifier: 4 }
+          - { type: WEAKNESS, seconds: 2400, amplifier: 4 }

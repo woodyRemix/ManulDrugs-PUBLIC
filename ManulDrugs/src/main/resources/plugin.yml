@@ -1,0 +1,53 @@
+name: ManulDrugs
+author: overnull (@PsiTM) and @muradmuradishe
+main: me.manulcraft.manuldrugs.ManulDrugsPlugin
+version: 1.1.4
+api-version: "1.19"
+softdepend:
+  - WorldGuard
+commands:
+  md:
+    description: ManulDrugs main command
+    usage: /md help
+  drugs:
+    description: Open main drugs menu
+    usage: /drugs
+    aliases: [лекарства, лекарства, котики]
+  mixingnaming:
+    description: Mixing station naming commands
+    usage: /mixingnaming naming <action>, ы
+  крафты:
+    description: Open crafts menu
+    usage: /крафты
+    aliases: [crafts]
+  recipes:
+    description: Open crafts menu
+    usage: /recipes
+  pipi:
+    description: Pipi command
+    usage: /pipi
+    aliases: [pee]
+permissions:
+  manuldrugs.admin:
+    default: op
+  manuldrugs.menu:
+    default: true
+  manuldrugs.stats:
+    default: true
+  manuldrugs.drugs:
+    default: true
+  manuldrugs.test:
+    description: Permission to use /mdg test
+    default: true
+  manuldrugs.reload:
+    description: Permission to reload the plugin
+    default: op
+  manuldrugs.give:
+    description: Permission to give custom items
+    default: op
+  manuldrugs.wg.bypass:
+    description: Bypass WorldGuard protection for ManulDrugs crops and machines
+    default: op
+  manuldrugs.pipi:
+    description: Permission to use /md pipi or /pipi command
+    default: op

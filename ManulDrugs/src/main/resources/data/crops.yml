@@ -1,0 +1,203 @@
+crops:
+  hemp:
+    grow-time: 30
+    name:
+      en: "Hemp"
+      ru: "Конопля"
+      genitive-ru: "Конопли"
+      accusative-ru: "Коноплю"
+    items:
+      seeds: hemp_seeds
+      crop: hemp
+    stages:
+      - type: single
+        material: FERN
+      - type: double
+        lower:
+          material: LARGE_FERN
+        upper:
+          material: LARGE_FERN
+    drops:
+      mature:
+        - item-id: hemp
+          amount: { min: 1, max: 2 }
+          chance: 1.0
+        - item-id: hemp_seeds
+          amount: { min: 0, max: 3 }
+          chance: 1.0
+      immature:
+        - item-id: hemp_seeds
+          amount: { min: 1, max: 1 }
+          chance: 1.0
+    quality:
+      LQ: 50
+      MQ: 35
+      HQ: 15
+
+  tobacco:
+    grow-time: 35
+    name:
+      en: "Tobacco"
+      ru: "Табак"
+      genitive-ru: "Табака"
+      accusative-ru: "Табак"
+    items:
+      seeds: tobacco_seeds
+      crop: tobacco
+    stages:
+      - type: single
+        material: MELON_STEM  # Маленький росток (от тыквы)
+      - type: single
+        material: ATTACHED_MELON_STEM  # Средний росток (от тыквы)
+      - type: single
+        material: ACACIA_SAPLING  # Саженец акации
+    drops:
+      mature:
+        - item-id: tobacco
+          amount: { min: 1, max: 5 }
+          chance: 1.0
+      immature:
+        - item-id: tobacco_seeds
+          amount: { min: 0, max: 1 }
+          chance: 0.3
+    quality:
+      LQ: 50
+      MQ: 35
+      HQ: 15
+
+  coca:
+    grow-time: 35
+    name:
+      en: "Coca"
+      ru: "Кока"
+      genitive-ru: "Коки"
+      accusative-ru: "Коку"
+    items:
+      seeds: coca_seeds
+      crop: coca_leaves
+    stages:
+      - type: single
+        material: MELON_STEM  # Маленький росток (от тыквы)
+      - type: single
+        material: ATTACHED_MELON_STEM  # Средний росток (от тыквы)
+      - type: single
+        material: PUMPKIN_STEM  # Высокий росток (от тыквы)
+      - type: single
+        material: OAK_SAPLING  # Саженец дуба
+    drops:
+      mature:
+        - item-id: coca_leaves
+          amount: { min: 1, max: 5 }
+          chance: 1.0
+      immature:
+        - item-id: coca_seeds
+          amount: { min: 0, max: 1 }
+          chance: 0.3
+    quality:
+      LQ: 50
+      MQ: 35
+      HQ: 15
+
+  poppy:
+    grow-time: 35
+    name:
+      en: "Poppy"
+      ru: "Мак"
+      genitive-ru: "Мака"
+      accusative-ru: "Мак"
+    items:
+      seeds: poppy_seeds
+      crop: opium_latex
+    stages:
+      - type: single
+        material: MELON_STEM  # Маленький росток (от тыквы)
+      - type: single
+        material: ATTACHED_MELON_STEM  # Средний росток (от тыквы)
+      - type: single
+        material: POPPY  # Мак
+    drops:
+      mature:
+        - item-id: opium_latex
+          amount: { min: 1, max: 3 }
+          chance: 1.0
+      immature:
+        - item-id: poppy_seeds
+          amount: { min: 0, max: 1 }
+          chance: 0.3
+    quality:
+      LQ: 50
+      MQ: 35
+      HQ: 15
+
+  psilocybe:
+    grow-time: 35
+    name:
+      en: "Psilocybe"
+      ru: "Псилоцибе"
+      genitive-ru: "Псилоцибе"
+      accusative-ru: "Псилоцибе"
+    items:
+      seeds: psilocybe_spores
+      crop: psilocybe_caps
+      dried: dried_psilocybe
+    stages:
+      - type: single
+        material: BROWN_MUSHROOM
+      - type: single
+        material: MUSHROOM_STEM
+      - type: single
+        material: RED_MUSHROOM
+    drops:
+      mature:
+        - item-id: psilocybe_caps
+          amount: { min: 1, max: 2 }
+          chance: 1.0
+        - item-id: psilocybe_spores
+          amount: { min: 0, max: 3 }
+          chance: 1.0
+      immature:
+        - item-id: psilocybe_spores
+          amount: { min: 1, max: 1 }
+          chance: 1.0
+    quality:
+      LQ: 50
+      MQ: 35
+      HQ: 15
+
+  # Афганка марихуаны - выращивается только на пашне, всегда LQ качество
+  afganka:
+    grow-time: 40
+    name:
+      en: "Afganka"
+      ru: "Афганка"
+      genitive-ru: "Афганки"
+      accusative-ru: "Афганку"
+    items:
+      seeds: afganka_seeds  # Нужно будет добавить в items.yml
+      crop: afganka  # Листья марихуаны
+    stages:
+      - type: single
+        material: MELON_STEM  # Маленький росток (от арбуза)
+      - type: single
+        material: ATTACHED_MELON_STEM  # Средний росток (от арбуза)
+      - type: single
+        material: FERN  # Папоротник
+      - type: double
+        lower:
+          material: LARGE_FERN  # Раскидистый папоротник
+        upper:
+          material: LARGE_FERN
+    drops:
+      mature:
+        - item-id: afganka
+          amount: { min: 1, max: 3 }
+          chance: 1.0
+      immature:
+        - item-id: afganka_seeds
+          amount: { min: 0, max: 1 }
+          chance: 0.5
+    quality:
+      LQ: 100  # Афганка всегда только LQ
+      MQ: 0
+      HQ: 0
+

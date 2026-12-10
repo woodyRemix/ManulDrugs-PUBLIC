@@ -1,0 +1,147 @@
+# Звуки для работы механизмов
+# sound - название звука из Bukkit Sound enum
+# pitch - высота звука (0.5-2.0, где 1.0 - нормальная)
+# volume - громкость звука (0.0-1.0)
+# interval - интервал воспроизведения в секундах
+# enabled - включить/выключить звук для этого состояния
+
+drug-cauldron:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_FIRE_AMBIENT
+      pitch: 0.5
+      volume: 0.3
+      interval: 3.0
+    work:
+      enabled: true
+      sound: BLOCK_FIRE_AMBIENT
+      pitch: 1.0
+      volume: 1.0
+      interval: 0.5  # every 0.5 seconds
+    done:
+      enabled: true
+      sound: BLOCK_GLASS_PLACE
+      pitch: 1.0
+      volume: 1.0
+
+growbox:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_GRASS_STEP
+      pitch: 0.6
+      volume: 0.3
+      interval: 5.0
+    work:
+      enabled: true
+      sound: BLOCK_GRASS_STEP
+      pitch: 0.8
+      volume: 0.5
+      interval: 2.0  # every 2 seconds
+    done:
+      enabled: true
+      sound: ENTITY_PLAYER_LEVELUP
+      pitch: 1.2
+      volume: 0.8
+
+lab-furnace:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_FURNACE_FIRE_CRACKLE
+      pitch: 0.7
+      volume: 0.4
+      interval: 2.0
+    work:
+      enabled: true
+      sound: BLOCK_FURNACE_FIRE_CRACKLE
+      pitch: 1.0
+      volume: 0.8
+      interval: 1.0  # every 1 second
+    done:
+      enabled: true
+      sound: BLOCK_ANVIL_LAND
+      pitch: 1.5
+      volume: 0.6
+
+laboratory:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_BREWING_STAND_BREW
+      pitch: 0.8
+      volume: 0.4
+      interval: 3.0
+    work:
+      enabled: true
+      sound: BLOCK_BREWING_STAND_BREW
+      pitch: 1.0
+      volume: 0.7
+      interval: 1.5  # every 1.5 seconds
+    done:
+      enabled: true
+      sound: ENTITY_EXPERIENCE_ORB_PICKUP
+      pitch: 1.0
+      volume: 1.0
+
+crystal-synthesizer:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_AMETHYST_BLOCK_CHIME
+      pitch: 0.7
+      volume: 0.3
+      interval: 4.0
+    work:
+      enabled: true
+      sound: BLOCK_AMETHYST_BLOCK_CHIME
+      pitch: 0.9
+      volume: 0.6
+      interval: 0.8  # every 0.8 seconds
+    done:
+      enabled: true
+      sound: BLOCK_AMETHYST_BLOCK_BREAK
+      pitch: 1.2
+      volume: 0.8
+
+dryer:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_FIRE_AMBIENT
+      pitch: 0.5
+      volume: 0.3
+      interval: 3.0
+    work:
+      enabled: true
+      sound: BLOCK_FIRE_AMBIENT
+      pitch: 0.7
+      volume: 0.5
+      interval: 1.0  # every 1 second
+    done:
+      enabled: true
+      sound: BLOCK_WOOD_BREAK
+      pitch: 1.0
+      volume: 0.7
+
+brick-press:
+  sounds:
+    idle:
+      enabled: false
+      sound: BLOCK_PISTON_CONTRACT
+      pitch: 0.8
+      volume: 0.3
+      interval: 5.0
+    work:
+      enabled: false  # No work sound for brick press (instant action)
+      sound: BLOCK_PISTON_EXTEND
+      pitch: 0.8
+      volume: 0.6
+      interval: 0.5
+    done:
+      enabled: true
+      sound: BLOCK_ANVIL_USE
+      pitch: 1.0
+      volume: 0.8
+

@@ -1,0 +1,569 @@
+cauldron:
+  coca_paste:
+    inputs:
+      - item: coca_leaves
+        amount: 6
+      - item: gas_canister
+        amount: 1
+    output:
+      item: coca_paste
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 420
+  opium_slurry:
+    inputs:
+      - item: opium_latex
+        amount: 3
+      - item: phenethylamine
+        amount: 1
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: opium_slurry
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 1020
+  reagent_c9h13n:
+    inputs:
+      - item: acetone
+        amount: 1
+      - material: AMETHYST_SHARD
+        amount: 12
+      - material: BONE_MEAL
+        amount: 3
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: reagent_c9h13n
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 780
+  reagent_4mmc:
+    inputs:
+      - item: acetone
+        amount: 1
+      - item: cephalosporin
+        amount: 1
+      - material: BONE_MEAL
+        amount: 3
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: reagent_4mmc
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 600
+  reagent_molly:
+    inputs:
+      - item: acetone
+        amount: 1
+      - item: six_apa
+        amount: 1
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: reagent_molly
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 600
+  reagent_nmeph:
+    inputs:
+      - item: acetone
+        amount: 1
+      - material: WHEAT
+        amount: 12
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: reagent_nmeph
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 360
+  reagent_c10h15n:
+    inputs:
+      - item: acetone
+        amount: 1
+      - material: REDSTONE
+        amount: 8
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: reagent_c10h15n
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 480
+  isopropyl_alcohol:
+    inputs:
+      - item: acetone
+        amount: 1
+      - material: WATER_BUCKET
+        amount: 1
+    output:
+      item: isopropyl_alcohol
+      amount: 1
+      quality-mode: none
+    time-seconds: 70
+
+laboratory:
+  heat:
+    mephedrone_mix:
+      inputs:
+        - item: reagent_4mmc
+          amount: 1
+        - item: salicylic_acid
+          amount: 1
+        - item: isopropyl_alcohol
+          amount: 1
+      output:
+        item: mephedrone_mix
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 780
+    white_meth_mix:
+      inputs:
+        - item: reagent_c10h15n
+          amount: 1
+        - item: phosphor
+          amount: 1
+        - item: acid
+          amount: 1
+        - item: pseudoephedrine
+          amount: 1
+      output:
+        item: white_meth_mix
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 720
+    blue_meth_mix:
+      inputs:
+        - item: reagent_c10h15n
+          amount: 1
+        - item: phosphor
+          amount: 1
+        - item: acid
+          amount: 1
+        - item: methylamine
+          amount: 1
+      output:
+        item: blue_meth_mix
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 480
+    mdma_mix:
+      inputs:
+        - item: reagent_molly
+          amount: 1
+        - item: gaba_acid
+          amount: 1
+        - item: ephedrine
+          amount: 1
+      output:
+        item: mdma_mix
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 420
+    alpha_pvp_cook:
+      inputs:
+        - item: alpha_pvp_frozen1
+          amount: 1
+      output:
+        item: alpha_pvp_cooked
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 420
+    crack_cook:
+      inputs:
+        - item: coca_paste
+          amount: 1
+      output:
+        item: crack_uncooked
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 420
+    amphetamine_mix:
+      inputs:
+        - item: reagent_c9h13n
+          amount: 1
+        - item: lumin_powder
+          amount: 1
+        - item: isopropyl_alcohol
+          amount: 1
+      output:
+        item: amphetamine_mix
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 540
+  crystallize:
+    crack_ready:
+      inputs:
+        - item: crack_uncooked
+          amount: 1
+      output:
+        item: crack_ready
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 40
+    heroin:
+      inputs:
+        - item: heroin_frozen2
+          amount: 1
+      output:
+        item: heroin
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 120
+    amphetamine_crystal:
+      inputs:
+        - item: reagent_c9h13n
+          amount: 1
+        - item: lumin_powder
+          amount: 1
+        - item: isopropyl_alcohol
+          amount: 1
+      output:
+        item: amphetamine_crystal
+        amount: 1
+        quality-mode: random-synth
+      time-seconds: 45
+    white_meth_cooked:
+      inputs:
+        - item: white_meth_frozen2
+          amount: 1
+      output:
+        item: white_meth_cooked
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 60
+    blue_meth_cooked:
+      inputs:
+        - item: blue_meth_frozen3
+          amount: 1
+      output:
+        item: blue_meth_cooked
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 240
+    mdma_cooked:
+      inputs:
+        - item: mdma_frozen
+          amount: 1
+      output:
+        item: mdma_cooked
+        amount: 1
+        quality-mode: inherit
+      time-seconds: 180
+
+crystal-synth:
+  amphetamine_crystal:
+    inputs:
+      - item: reagent_c9h13n
+        amount: 1
+      - item: lumin_powder
+        amount: 1
+      - item: isopropyl_alcohol
+        amount: 1
+    output:
+      item: amphetamine_crystal
+      amount: 1
+      quality-mode: random-synth
+    time-seconds: 90
+  mephedrone_freeze_1:
+    inputs:
+      - item: mephedrone_mix
+        amount: 1
+    output:
+      item: mephedrone_frozen
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  mephedrone_freeze_2:
+    inputs:
+      - item: mephedrone_frozen
+        amount: 1
+    output:
+      item: mephedrone_crystal
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  white_meth_freeze_1:
+    inputs:
+      - item: white_meth_mix
+        amount: 1
+    output:
+      item: white_meth_frozen1
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  white_meth_freeze_2:
+    inputs:
+      - item: white_meth_frozen1
+        amount: 1
+    output:
+      item: white_meth_frozen2
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  blue_meth_freeze_1:
+    inputs:
+      - item: blue_meth_mix
+        amount: 1
+    output:
+      item: blue_meth_frozen1
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  blue_meth_freeze_2:
+    inputs:
+      - item: blue_meth_frozen1
+        amount: 1
+    output:
+      item: blue_meth_frozen2
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  blue_meth_freeze_3:
+    inputs:
+      - item: blue_meth_frozen2
+        amount: 1
+    output:
+      item: blue_meth_frozen3
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  mdma_freeze:
+    inputs:
+      - item: mdma_mix
+        amount: 1
+    output:
+      item: mdma_frozen
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  alpha_pvp_freeze_1:
+    inputs:
+      - item: reagent_nmeph
+        amount: 1
+      - item: potassium_iodide
+        amount: 1
+      - item: dextromethorphan
+        amount: 1
+    output:
+      item: alpha_pvp_frozen1
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  alpha_pvp_freeze_2:
+    inputs:
+      - item: alpha_pvp_cooked
+        amount: 1
+    output:
+      item: alpha_pvp_frozen2
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  heroin_freeze_1:
+    inputs:
+      - item: opium_slurry
+        amount: 1
+    output:
+      item: heroin_frozen1
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  heroin_freeze_2:
+    inputs:
+      - item: heroin_frozen1
+        amount: 1
+    output:
+      item: heroin_frozen2
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+  amphetamine_freeze:
+    inputs:
+      - item: amphetamine_mix
+        amount: 1
+    output:
+      item: amphetamine_crystal
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 40
+
+lab-furnace:
+  cocaine:
+    inputs:
+      - item: coca_paste
+        amount: 1
+    output:
+      item: cocaine
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 780
+  amphetamine_bake:
+    inputs:
+      - item: amphetamine_crystal
+        amount: 1
+    output:
+      item: amphetamine
+      amount: 10
+      quality-mode: inherit
+    time-seconds: 180
+  alpha_pvp_bake:
+    inputs:
+      - item: alpha_pvp_frozen2
+        amount: 1
+    output:
+      item: alpha_pvp
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 600
+  mephedrone_bake:
+    inputs:
+      - item: mephedrone_crystal
+        amount: 1
+    output:
+      item: mephedrone
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 480
+  white_meth_bake:
+    inputs:
+      - item: white_meth_cooked
+        amount: 1
+    output:
+      item: white_meth
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 720
+  blue_meth_bake:
+    inputs:
+      - item: blue_meth_cooked
+        amount: 1
+    output:
+      item: blue_meth
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 480
+  mdma_bake:
+    inputs:
+      - item: mdma_cooked
+        amount: 1
+    output:
+      item: mdma
+      amount: 1
+      quality-mode: inherit
+    time-seconds: 240
+
+mixing_station:
+  components:
+    tablets_addy:
+      effects:
+        - type: night_vision
+          level: 1
+      purity-modifier: 2.0
+    amphetamines:
+      effects:
+        - type: night_vision
+          level: 1
+      purity-modifier: 2.0
+    energy_drink:
+      effects:
+        - type: speed
+          level: 1
+      purity-modifier: 1.0
+    caffeine:
+      effects:
+        - type: speed
+          level: 1
+      purity-modifier: 1.0
+    paracetamol:
+      effects:
+        - type: resistance
+          level: 2
+      purity-modifier: 1.0
+    acetaminophen:
+      effects:
+        - type: resistance
+          level: 2
+      purity-modifier: 1.0
+    opium:
+      effects:
+        - type: resistance
+          level: 1
+      purity-modifier: 1.0
+    coca_leaves:
+      effects:
+        - type: speed
+          level: 1
+      purity-modifier: 2.0
+    coca_leaf:
+      effects:
+        - type: speed
+          level: 1
+      purity-modifier: 2.0
+    gas_canister:
+      effects:
+        - type: effect_boost
+      purity-modifier: -10.0
+    gasoline:
+      effects:
+        - type: effect_boost
+      purity-modifier: -10.0
+    iodine:
+      effects:
+        - type: fire_resistance
+          level: 1
+      purity-modifier: 0.5
+    viagra:
+      effects:
+        - type: regeneration
+          level: 1
+      purity-modifier: 3.0
+    sildenafil:
+      effects:
+        - type: regeneration
+          level: 1
+      purity-modifier: 3.0
+    horse_sperm:
+      effects:
+        - type: haste
+          level: 1
+      purity-modifier: 2.0
+    equine_semen:
+      effects:
+        - type: haste
+          level: 1
+      purity-modifier: 2.0
+    adrenaline:
+      effects:
+        - type: speed
+          level: 2
+        - type: jump_boost
+          level: 1
+      purity-modifier: 5.0
+    epinephrine:
+      effects:
+        - type: speed
+          level: 2
+        - type: jump_boost
+          level: 1
+      purity-modifier: 5.0
+    codeine_syrup:
+      effects:
+        - type: blindness
+          level: 1
+        - type: luck
+          level: 1
+      purity-modifier: 1.0
+    activated_charcoal:
+      effects: []
+      purity-modifier: 0.0
+      no-waste-chance: 0.15
+    activated_carbon:
+      effects: []
+      purity-modifier: 0.0
+      no-waste-chance: 0.15
+    anton_tears:
+      effects:
+        - type: chorus_teleport
+      purity-modifier: 1.0

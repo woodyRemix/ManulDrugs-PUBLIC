@@ -1,0 +1,810 @@
+ЛОРЫ ПРЕДМЕТОВ И ТД
+
+СЕМЕНА
+  afganka:
+    material: WHEAT_SEEDS
+    customModelData: 0
+    glow: false
+    name: 'Семена Афганки'
+    lore:
+    - ' '
+    - ' &7Дешёвый сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+
+ tobacco_seeds:
+    material: BEETROOT_SEEDS
+    customModelData: 0
+    glow: false
+    name: 'Семена Табака Вирджиния '
+    lore:
+    - ' '
+    - ' &7Самый популярный сорт '
+    - ' &7табака в мире ' 
+    - ' '
+    - ' &aНатуральное &7• &6Табак  '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить коку'
+    - ' '
+ coca_seeds:
+    material: MELON_SEEDS
+    customModelData: 1002
+    glow: false
+    name: '&aСемена Коки '
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить табак'
+    - ' '
+
+opium_seeds:
+    material: MELON_SEEDS
+    customModelData: 1001
+    glow: false
+    name: '&6Семена Опиумного мака '
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &x&C&C&7&D&4&BОпиоидные '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить табак'
+    - ' '
+
+  og_kush:
+    material: MELON_SEEDS
+    customModelData: 1003
+    glow: false
+    name: '&aСемена OGKUSH'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+  ak47:
+    material: MELON_SEEDS
+    customModelData: 1001
+    glow: false
+    name: '&AСемена AK47'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+  white_widow:
+    material: MELON_SEEDS
+    customModelData: 1006
+    glow: false
+    name: '&AСемена WhiteWidow'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+  purple_rider:
+    material: WHEAT_SEEDS
+    customModelData: 1005
+    glow: false
+    name: '&6Семена PurpleRider'
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+
+УПОТРЕБЛЯЮЩАЯ ХУЙНЯ:\
+
+косяк:
+    name: '&fКосяк с &AСорт'
+    lore:
+    - ' '
+    - ' &7Описание сорта, которое у семян'
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eДля употребления нужна зажигалка '
+    - ' '
+
+сигарета:
+    name: '&fСигарета с &6Табак Вирджиния'
+    lore:
+    - ' '
+    - ' &7Описание сорта, которое у семян табака'
+    - ' '
+    - ' &aНатуральное &7• &6Табак '
+    - ' '
+    - ' &eДля употребления нужна зажигалка '
+    - ' '
+
+шприц:
+    name: '&fШприц с &6Наркотик'
+    lore:
+    - ' '
+    - ' &7Описание наркотика'
+    - ' '
+    - ' Такоето &7• &2Такое '
+    - ' '
+
+НАРКОТИКИ
+
+афганка
+    material: GREEN_DYE
+    customModelData: 1004
+    glow: false
+    name: '&FАфганка'
+    lore:
+    - ' '
+    - ' &7Бюджетный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ‘ ‘
+афганка
+    material: GREEN_DYE
+    customModelData: 1005
+    glow: false
+    name: '&FВысушенная Афганка'
+    lore:
+    - ' '
+    - ' &7Бюджетный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+
+ogkush
+    material: GREEN_DYE
+    customModelData: 1006
+    glow: false
+    name: '&FШишка &AOGKUSH'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+
+ogkush
+    material: GREEN_DYE
+    customModelData: 1007
+    glow: false
+    name: '&FВысушенная шишка &AOGKUSH'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+ak47
+    material: GREEN_DYE
+    customModelData: 1002
+    glow: false
+    name: '&FШишка &AAK47'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+
+ak47
+    material: GREEN_DYE
+    customModelData: 1003
+    glow: false
+    name: '&FВысушенная шишка &AAK47'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+
+whitewidow
+    material: GREEN_DYE
+    customModelData: 1010
+    glow: false
+    name: '&FШишка &AWhiteWidow'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+whitewidow
+    material: GREEN_DYE
+    customModelData: 1011
+    glow: false
+    name: '&FВысушенная шишка &AWhiteWidow'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+purplerider
+    material: GREEN_DYE
+    customModelData: 1008
+    glow: false
+    name: '&FШишка &ePURPLERIDER’'
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+purplerider
+    material: GREEN_DYE
+    customModelData: 1009
+    glow: false
+    name: '&FВысушенная шишка &ePurpleRider’'
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+cocaleaves:
+    material: GREEN_DYE
+    customModelData: 1001
+    glow: false
+    name: '&aЛист коки’'
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+cocaleaves:
+    material: GREEN_DYE
+    customModelData: 1001
+    glow: false
+    name: '&aВысушенный лист коки’'
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+
+  cocaine:
+    material: WHITE_DYE
+    customModelData: 1016
+    glow: false
+    name: '&F&L&OКокаин'
+    lore:
+    - ' '
+    - ' &7Обладает стимулирующим действим '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+  crack:
+    material: ORANGE_DYE
+    customModelData: 1002
+    glow: false
+    name: '&F&L&OКрэк'
+    lore:
+    - ' '
+    - ' &7Удешевлённый кокаин, вызывает '
+    - ' &7стимуляцию и вызывает эйфорию ' 
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+  gas_cannister:
+    material: POTION
+    customModelData: 1007
+    glow: false
+    name: '&FКанистра бензина'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+coca_paste:
+    material: POTION
+    customModelData: 1009
+    glow: false
+    name: '&FПаста коки'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+phenethylamine:
+    material: WHITE_DYE
+    customModelData: 1005
+    glow: false
+    name: '&FФенилэтиламин'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+nmetil:
+    material: GRAY_DYE
+    customModelData: 1021
+    glow: false
+    name: '&FРеагент N-Метилэфедрон'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+nmetil:
+    material: WHITE_DYE
+    customModelData: 1008
+    glow: false
+    name: '&FЙодид Калия'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+nmetil:
+    material: WHITE_DYE
+    customModelData: 1003
+    glow: false
+    name: '&FДекстрометрофан'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+opium_slurry
+    material: BUCKET
+    customModelData: 1001
+    glow: false
+    name: '&FВедро опиума'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+heroin:
+    material: LIGHT_GRAY_DYE
+    customModelData: 1002
+    glow: false
+    name: '&6Героин'
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &x&C&C&7&D&4&BОпиоидные '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+hazmat:
+    material: CHAINMAIL_HELMET
+    customModelData: 1002
+    glow: false
+    name: '&EРеспиратор'
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+
+hazmat:
+    material: CHAINMAIL_CHESTPLATE
+    customModelData: 1001
+    glow: false
+    name: '&EХимкостюм'
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+
+hazmat:
+    material: CHAINMAIL_LEGGINGS
+    customModelData: 1001
+    glow: false
+    name: '&EХимкостюм'
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+
+hazmat:
+    material: CHAINMAIL_BOOTS
+    customModelData: 1001
+    glow: false
+    name: '&EХимкостюм'
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+
+c9h13n:
+    material: GRAY_DYE
+    customModelData: 1020
+    glow: false
+    name: '&FРеагент C9H13N'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+c9h13n:
+    material: GRAY_DYE
+    customModelData: 1019
+    glow: false
+    name: '&FРеагент C10H15H'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: GRAY_DYE
+    customModelData: 1018
+    glow: false
+    name: '&FРеагент 4MMC'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: WHITE_DYE
+    customModelData: 1010
+    glow: false
+    name: '&FЛюминесцентный порошок'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+
+4mmc:
+    material: POTION
+    customModelData: 1008
+    glow: false
+    name: '&FИзопропиловый спирт'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: POTION
+    customModelData: 1005
+    glow: false
+    name: '&FАцетон'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: POTION
+    customModelData: 1008
+    glow: false
+    name: '&FИзопропиловый спирт'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: WHITE_DYE
+    customModelData: 1002
+    glow: false
+    name: '&FЦефалоспирин'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+4mmc:
+    material: WHITE_DYE
+    customModelData: 1012
+    glow: false
+    name: '&FСалициловая кислота'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+ mephedrone:
+    material: WHITE_DYE
+    customModelData: 1018
+    glow: false
+    name: '&F&L&OМефедрон'
+    lore:
+    - ' '
+    - ' &7Обладает стимулирующим действим '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &dЭйфоретик '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+ mephedrone:
+    material: LIGHT_GRAY_DYE
+    customModelData: 1001
+    glow: false
+    name: '&F&L&OАмфетамин'
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+ mephedrone:
+    material: WHITE_DYE
+    customModelData: 1006
+    glow: false
+    name: '&FФосфор'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: WHITE_DYE
+    customModelData: 1011
+    glow: false
+    name: '&FПсевдоэфедрин'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: POTION
+    customModelData: 1006
+    glow: false
+    name: '&FМетиламин'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: WHITE_DYE
+    customModelData: 1004
+    glow: false
+    name: '&FЭфедрин'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: POTION
+    customModelData: 1004
+    glow: false
+    name: '&F6-APA'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: WHITE_DYE
+    customModelData: 1007
+    glow: false
+    name: '&FGABA'
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+pseudo:
+    material: GRAY_DYE
+    customModelData: 1001
+    glow: false
+    name: '&FРеагент Molly
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+
+ mephedrone:
+    material: WHITE_DYE
+    customModelData: 1017
+    glow: false
+    name: '&F&L&OБелый Метамфетамин’
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+ mephedrone:
+    material: BLUE_DYE
+    customModelData: 1001
+    glow: false
+    name: '&9&L&OСиний Метамфетамин’
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+ mephedrone:
+    material: ORANGE_DYE
+    customModelData: 1001
+    glow: false
+    name: '&F&L&OMDMA'
+    lore:
+    - ' '
+    - ' &7Вызывает эйфорию, вокруг '
+    - ' &7становится все такое пиздатое ' 
+    - ' '
+    - ' &cСинтетическое &7• &dЭйфоретик '
+    - ' '
+    - ' &fКачество: такоето '
+    - ' &fЧистота: такоето '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' ' 
+
+pseudo:
+    material: POTION
+    customModelData: 1015
+    glow: false
+    name: '&FУскоритель роста’'
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Ускоряет рост растения на 30%'
+    - ' '
+
+pseudo:
+    material: POTION
+    customModelData: 1016
+    glow: false
+    name: '&FУдобрение’'
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Повышает качество марихуаны до'
+    - ' &FСтандартное'
+    - ' '
+
+pseudo:
+    material: POTION
+    customModelData: 1017
+    glow: false
+    name: '&FХимудобрение’'
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Увеличивает урожай на 50%'
+    - ' '
+
+
+whitewidow
+    material: BROWN_DYE
+    customModelData: 1003
+    glow: false
+    name: '&FГашиш &AManul Ferruginea’'
+    lore:
+    - ' '
+    - ' &7Стандартный гашиш,'
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+
+whitewidow
+    material: BROWN_DYE
+    customModelData: 1004
+    glow: false
+    name: '&FГашиш &6PAKISTAN'
+    lore:
+    - ' '
+    - ' &7Премиальный гашиш,'
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: такоето '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'

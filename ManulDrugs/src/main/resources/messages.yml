@@ -1,0 +1,381 @@
+# ManulDrugs messages
+# Цвета: используйте & и hex &#RRGGBB
+
+prefix: "&8[&bManulDrugs&8] &r"
+
+# ---- /drugs menu templates ----
+drugsMenu:
+  placeholders:
+    noneSubtype: "—"
+  templates:
+    locked:
+      name: "{drug_name}"
+      lore:
+        - "&7Категория: &f{category}"
+        - "&7Подвид: &f{subtype}"
+        - ""
+        - "&cВы ещё не пробовали!"
+    unlocked:
+      name: "{drug_name}"
+      lore:
+        - "&7Категория: &f{category}"
+        - "&7Зависимость: {dep_bar} &8({dep_value}/10)"
+        - "&7Толерантность: {tol_bar} &8({tol_value}/10)"
+  bar:
+    tol:
+      length: "10"
+      filledChar: "I"
+      emptyChar: "I"
+      filledColor: "&e"
+      emptyColor: "&7"
+    dep:
+      length: "10"
+      filledChar: "I"
+      emptyChar: "I"
+      filledColor: "&c"
+      emptyColor: "&7"
+
+# ---- command / admin ----
+playerOnly: "&cЭта команда только для игрока."
+noPerm: "&cНедостаточно прав."
+cmdError: "&cОшибка команды: &f{error}"
+playerNotFound: "&cИгрок не найден: &f{player}"
+unknownItem: "&cНеизвестный предмет: &f{item}"
+unknownSubstance: "&cНеизвестное вещество: &f{sub}"
+unknownSubcommand: "&cНеизвестная подкоманда: &f{sub}"
+badNumber: "&cНеверное число."
+
+usageMenuAdmin: "&7Используй: &f/md menu <player> [page]"
+usageItemsGive: "&7Используй: &f/md items give <player> <itemId> [amount]"
+usageItemsTake: "&7Используй: &f/md items take <player> <itemId> [amount]"
+usageItemsInfo: "&7Используй: &f/md items info <itemId>"
+usageSubstancesInfo: "&7Используй: &f/md substances info <subId>"
+usageSubstancesUse: "&7Используй: &f/md substances use <player> <subId> [method]"
+usagePlayer: "&7Используй: &f/md player <player> <info|high|overdose|comedown|chat|reset> ..."
+usagePlayerHigh: "&7Используй: &f/md player <player> high <get|set|add|clear> [value]"
+usagePlayerOverdose: "&7Используй: &f/md player <player> overdose <get|set|clear> [seconds]"
+usagePlayerComedown: "&7Используй: &f/md player <player> comedown clear"
+usagePlayerChat: "&7Используй: &f/md player <player> chat clear"
+usageFamily: "&7Используй: &f/md family <list|set|reset> ..."
+usageFamilyList: "&7Используй: &f/md family list <player>"
+usageFamilySet: "&7Используй: &f/md family set <player> <family> <tried|tol|dep> <value>"
+usageFamilyReset: "&7Используй: &f/md family reset <player> <all|family>"
+usageEngine: "&7Используй: &f/md engine <smoking|loads> ..."
+usageEngineSmoking: "&7Используй: &f/md engine smoking <stop|cancel> <player|all> [reason...]"
+usageEngineLoads: "&7Используй: &f/md engine loads <clear|status>"
+
+reloaded: "&aManulDrugs перезагружен."
+menuOpened: "&aОткрыто меню для &f{player}&a."
+
+itemsIds: "&7Items (&f{count}&7): &f{ids}"
+itemsInfo: "&7Item &f{id}&7: material=&f{mat}&7, cmd=&f{cmd}"
+itemsTaken: "&aЗабрано у &f{player}&a: &f{item}&a x&f{amount}"
+
+substancesInfo: "&7Substance &f{id}&7: &f{name}&7 | family=&f{family}&7 | item=&f{item}&7 | methods=&f{methods}&7 | gain=&f{gain}&7 tol=&f{tol}&7 dep=&f{dep}"
+substancesBadMethod: "&cНельзя так употребить &f{sub}&c. Доступно: &f{methods}"
+substancesUsed: "&aПринудительно употреблено: &f{sub}&a для &f{player}&a (method=&f{method}&a)"
+
+playerInfo: "&7Игрок &f{player}&7: high=&f{high}&7 overdose(s)=&f{overdose}&7 comedown(s)=&f{comedown}&7 chat(s)=&f{chat}&7 families=&f{families}"
+playerHighGet: "&7{player}: high=&f{high}"
+playerHighSet: "&a{player}: high теперь &f{high}"
+playerOverdoseGet: "&7{player}: overdose(s)=&f{overdose}"
+playerOverdoseSet: "&a{player}: overdose на &f{seconds}&a секунд"
+playerOverdoseCleared: "&a{player}: overdose снят"
+playerComedownCleared: "&a{player}: comedown очищен"
+playerChatCleared: "&a{player}: chat-эффекты очищены"
+playerReset: "&a{player}: состояние ManulDrugs сброшено"
+
+familyList: "&7{player}: tried families: &f{families}"
+familySet: "&a{player}: family &f{family}&a -> tried=&f{tried}&a tol=&f{tol}&a dep=&f{dep}"
+familyResetAll: "&a{player}: все families сброшены"
+familyResetOne: "&a{player}: family &f{family}&a сброшено"
+
+engineCancelReasonDefault: "Остановлено админом."
+engineSmokingStoppedAll: "&aКурение остановлено у всех."
+engineSmokingStoppedOne: "&aКурение остановлено: &f{player}"
+engineSmokingCancelledOne: "&aКурение отменено: &f{player}"
+engineLoadsCleared: "&aЗагрузки бонгов/водников очищены."
+engineLoadsStatus: "&7Загрузки: статус пока без счётчиков (можно добавить позже)."
+
+# ---- general ----
+used: "&aИспользовано: &f{substance}&a."
+needLighter: "&cНужна зажигалка."
+craftShiftBlocked: "&cКрафт через Shift запрещён для этого рецепта."
+methodItemNoPlace: "&cЭтот предмет нельзя поставить как блок."
+consumePending: "&cПодожди... эффект ещё накладывается."
+
+# ---- consume methods v2 ----
+jointEmpty: "&cКосяк пустой."
+flaskEmpty: "&cКолба пустая."
+syringeEmpty: "&cШприц пустой."
+bulikEmpty: "&cБулик пустой."
+bulikAlreadyBrewing: "&cТы уже завариваешь булик."
+bulikBrewingTitle: "&eБулик: &fзаваривается..."
+bulikCancelled: "&cЗаваривание отменено."
+bulikCancelledSwitchSlot: "&cЗаваривание отменено: нельзя менять слот."
+
+# ---- chat effects ----
+chatMuted: "&7Ты настолько вштыренный, что не можешь говорить."
+
+# ---- ЗАВИСИМОСТЬ / ЛОМКА ----
+# {drug} — название вещества в правильной форме (обычно род.падеж), берётся из substances.yml: nameGenitive
+dependency.decreased: "&aВаша зависимость от &f{drug} &aснизилась на 1 балл и теперь у вас &f{new} &aиз &f10 &aбаллов зависимости (&f{level} зависимость&a)"
+# Плейсхолдеры: {drug} - название вещества, {old} - старое значение, {new} - новое значение, {level} - текстовый уровень
+dependency.level.low: "низкая"
+dependency.level.medium: "средняя"
+dependency.level.high: "высокая"
+dependency.level.extreme: "экстремальная"
+tolerance.decreased: "&aВаша толерантность к &f{drug} &aснизилась на 1 балл и теперь у вас &f{new} &aиз &f10 &aбаллов толерантности (&f{level} толерантность&a)"
+# Плейсхолдеры: {drug} - название вещества, {old} - старое значение, {new} - новое значение, {level} - текстовый уровень
+tolerance.level.low: "низкая"
+tolerance.level.medium: "средняя"
+tolerance.level.high: "высокая"
+tolerance.level.extreme: "экстремальная"
+withdrawalNeedMore: "&cТебе нужно принять ещё &f{drug}&c."
+withdrawalNeedMoreVariants:
+  - "&cТебя кроет. Нужно принять ещё &f{drug}&c."
+  - "&cЛомает. Прими ещё &f{drug}&c."
+  - "&cСрочно нужно ещё &f{drug}&c."
+  - "&cБез &f{drug}&c тебя будет трясти."
+  - "&cТянет. Нужна ещё доза &f{drug}&c."
+  - "&cТы начинаешь сыпаться. Прими ещё &f{drug}&c."
+  - "&cОрганизм просит &f{drug}&c. Прими ещё."
+  - "&cНе тяни. Нужно принять ещё &f{drug}&c."
+  - "&cПора закрепиться: прими ещё &f{drug}&c."
+  - "&cНервишки шалят. Прими ещё &f{drug}&c."
+  - "&cДержишься на честном слове. Нужно ещё &f{drug}&c."
+  - "&cСтановится плохо. Прими ещё &f{drug}&c."
+  - "&cСейчас бы &f{drug}&c… Нужно принять ещё."
+  - "&cПохоже, без &f{drug}&c никак. Прими ещё."
+  - "&cВремя пополнить запас: ещё &f{drug}&c."
+  - "&cТребуется подпитка: прими ещё &f{drug}&c."
+  - "&cНе хватает &f{drug}&c. Нужно принять ещё."
+  - "&cКайф ушёл — ломка пришла. Прими ещё &f{drug}&c."
+  - "&cТы нервничаешь. Прими ещё &f{drug}&c."
+  - "&cПотихоньку накрывает. Нужно ещё &f{drug}&c."
+  - "&cБез &f{drug}&c всё валится из рук."
+  - "&cСостояние ухудшается. Прими ещё &f{drug}&c."
+  - "&cСлышишь? Это зависимость. Ей нужно &f{drug}&c."
+  - "&cПора исправлять ломку: ещё &f{drug}&c."
+  - "&cНужно принять ещё &f{drug}&c, иначе будет хуже."
+  - "&cТебе нужен повтор: прими ещё &f{drug}&c."
+  - "&cТянет всё сильнее. Прими ещё &f{drug}&c."
+  - "&cНе геройствуй. Прими ещё &f{drug}&c."
+  - "&cЕщё немного &f{drug}&c — и отпустит."
+  - "&cЖажда не уходит. Нужно принять ещё &f{drug}&c."
+  - "&cБля.. нужно принять еще &f{drug}&c ... сук я сдохну если не приму..."
+  - "&cБля суккк.... неужели у меня нет еще &f{drug}&c... бля..."
+  - "&cБля… меня пиздец кроет.. где &f{drug}&c?.."
+  - "&cСук, ломает жёстко.. без &f{drug}&c пизда…"
+  - "&cСук, ломает жёстко.. щас бы &f{drug}&c..."
+  - "&cБля я щас сдохну.. где блять ебаный &f{drug}&c..."
+  - "&cСукааа.. трясёт.. нужно чуть-чуть &f{drug}&c..."
+  - "&cБля башка раскалывается.. дайте мне моего &f{drug}&c..."
+  - "&cМне хуёво.. очень.. без &f{drug}&c не вывезу..."
+  - "&cСук, руки трясутся.. нужен &f{drug}&c..."
+  - "&cБля я не держусь уже.. дайте мне моего &f{drug}&c блять срочно..."
+  - "&cПиздец ломка.. дайте мне моего &f{drug}&c или я труп..."
+  - "&cСука организм орёт.. хочу &f{drug}&c..."
+  - "&cБля мне плохо.. без &f{drug}&c вообще край..."
+  - "&cНакрывает волной.. где блять &f{drug}&c..."
+  - "&cСук, меня колбасит.. дайте мне моего &f{drug}&c..."
+  - "&cПиздец состояние.. дайте мне моего &f{drug}&c..."
+  - "&cБля я на грани.. дайте мне моего &f{drug}&c сейчас же..."
+  - "&cСукааа ломка давит.. дайте мне моего &f{drug}&c блять..."
+  - "&cБез &f{drug}&c я не вывожу.. вообще..."
+  - "&cБля щас сорвусь.. нужен &f{drug}&c..."
+  - "&cСук, всё плывёт.. дайте мне просто &f{drug}&c и отстаньте..."
+  - "&cПиздец трясёт.. без &f{drug}&c капец..."
+  - "&cБля не могу терпеть.. дайте мне моего  &f{drug}&c СРОЧНО..."
+  - "&cСука ломка жёсткая.. дайте мне моего  &f{drug}&c..."
+  - "&cМеня рвёт изнутри.. &f{drug}&c срочно..."
+  - "&cБля я разваливаюсь.. без &f{drug}&c всё."
+  - "&cСук, башню сносит.. мне &f{drug}&c нужен..."
+  - "&cПиздец плохо.. дай &f{drug}&c"
+  - "&cБля эта тяга убивает.. &f{drug}&c..."
+  - "&cСука не могу сидеть.. нужен &f{drug}&c..."
+  - "&cЛомка жмёт.. &f{drug}&c спасай..."
+  - "&cБля я весь мокрый.. без &f{drug}&c пизда..."
+  - "&cСук, сердце колотит.. &f{drug}&c..."
+  - "&cПиздец я на нуле.. нужен &f{drug}&c..."
+  - "&cБля меня кроет всё сильнее.. &f{drug}&c..."
+  - "&cСука это невыносимо.. &f{drug}&c..."
+  - "&cЯ щас сорвусь к хуям.. дай &f{drug}&c..."
+  - "&cБля трясёт как суку.. &f{drug}&c..."
+  - "&cСук, всё раздражает.. нужен &f{drug}&c..."
+  - "&cПиздец эта ломка.. &f{drug}&c срочно..."
+  - "&cБля я на последнем дыхании.. &f{drug}&c..."
+  - "&cСука организм бесится.. &f{drug}&c..."
+  - "&cМне реально хуёво.. без &f{drug}&c я плакать буду уже..."
+  - "&cБля терпеть невозможно.. без &f{drug}&c я жить перестану хотеть..."
+  - "&cСук, эта тяга не отпускает.. без &f{drug}&c я точно убьюсь..."
+  - "&cПиздец я сейчас рухну.. без &f{drug}&c я не выживу..."
+  - "&cБля я весь дергаюсь.. без &f{drug}&c мне крыша..."
+  - "&cСука без &f{drug}&c мне крышка..."
+  - "&cМеня просто разрывает.. без &f{drug}&c мне пизда..."
+  - "&cБля я уже не соображаю.. без &f{drug}&c мне пизда..."
+  - "&cСук, всё тело ноет.. нужен &f{drug}&c..."
+  - "&cПиздец я зависим.. без &f{drug}&c мне пизда..."
+  - "&cБля ещё чуть-чуть и всё.. мне же пиздец без &f{drug}&c ужасно..."
+  - "&cСука это ад.. без &f{drug}&c никак..."
+  - "&cБля ломка добивает.. мне пизда без &f{drug}&c..."
+  - "&cЯ щас развалюсь нахуй.. где мой &f{drug}&c блять..."
+  - "&cСук, мне реально плохо.. дайте &f{drug}&c.. хотябы посмотреть блять..."
+  - "&cПиздец как тянет.. нужен &f{drug}&c..."
+
+# ---- ПЕРЕДОЗ -----
+overdoseActive: "&7Ты уже словил передоз, куда тебе ещё?"
+
+# ---- menu root ----z`
+menuTitle: "&8ManulDrugs &7({page}/{pages})"
+menuPrev: "&eНазад"
+menuNext: "&eВперёд"
+menuClose: "&cЗакрыть"
+
+# ---- info/help button ----
+menuHelpTitle: "&6Подсказка"
+menuHelpLine1: "&7Слева — вещества."
+menuHelpLine2: "&7Серые (barrier) скрыты, пока семейство не пробовано."
+menuHelpLine3: "&7ПКМ/ЛКМ — открыть карточку (если доступно)."
+
+# ---- profile (header) ----
+menuProfileTitle: "&6Профиль"
+menuProfileHigh: "&fКайф: {bar} &7({val})"
+menuProfileUnlocked: "&fОткрыто семейств: &e{count}"
+menuProfileHint: "&8Подсказка: попробуй разные семейства, чтобы открыть меню полностью."
+
+# ---- tile lore ----
+menuTileTol: "&fТолеранс: &e{val}"
+menuTileDep: "&fЗависимость: &c{val}"
+menuTileHint: "&8Нужно пробовать семейство"
+
+# ---- locked tile ----
+menuLockedName: "&c???"
+menuLockedLore1: "&7Сначала попробуй"
+menuLockedLore2: "&7это семейство"
+menuLockedChat: "&cСначала попробуй семейство этого предмета."
+
+
+mixing_station:
+  unknown_drug:
+    - "&7Неизвестный рецепт. Пожалуйста, попробуйте другой."
+  unknown_recipe:
+    - "&7Неизвестный рецепт. Пожалуйста, попробуйте другой."
+  unknown_component:
+    - "&7Неизвестный компонент. Пожалуйста, попробуйте другой."
+  invalid_component:
+    - "&cЭтот предмет нельзя использовать как компонент!&f"
+  no_license:
+    - "&cХуан Букето все знает, чем вы занимаетесь.&7"
+    - "&7Приобретите разрешение на варку этого вещества у картеля в &e/drugs &7раздел лицензии.&f"
+    # - "&cУ вас нет лицензии на это вещество!"
+    # - "&7Чтобы купить лицензию, используйте: &e/md cartel license"
+  unknown_output:
+    - "&7Неизвестный результат. Пожалуйста, попробуйте другой."
+  unknown_time:
+    - "&7Неизвестное время. Пожалуйста, попробуйте другой."
+
+machine:
+  no_license:
+    - "&cХуан Букето все знает, чем вы занимаетесь.&7"
+    - "&7Приобретите разрешение на варку этого вещества у картеля в &e/drugs &7раздел лицензии.&f"
+# ---- UI v2 (double chest menu) ----
+uiV2:
+  backName: "&eНазад"
+  lockedLore:
+    - "&cНе открыто"
+    - "&7Употреби один раз, чтобы открыть"
+  openedLore:
+    - "&7Категория: &f{category}"
+    - "&7Семейство: &f{group}"
+    - "&7Статус: &aОткрыто"
+  categoryLore:
+    - "&7Открыто: &f{unlocked}&7/&f{total}"
+    - "&7Открыто: &f{percent}&7%"
+  profileLore:
+    - "&7Текущий кайф (High):"
+    - "{highLines}"
+    - "&7Открыто лекарств: &f{unlockedSubs}&7/&f{totalSubs}"
+    - "&7Полностью открыто семейств: &f{fullFamilies}&7/&f{totalFamilies}"
+    - "&8—"
+    - "&7Tol/Dep (категории):"
+    - "&8• &aНатуральные&7: &e{natTol}&7 / &c{natDep}"
+    - "&8• &6Полусинт&7: &e{semiTol}&7 / &c{semiDep}"
+    - "&8• &dСинтетика&7: &e{synTol}&7 / &c{synDep}"
+
+# ---- detail screen ----
+menuDetailTitle: "&9Информация о {name}."
+menuBack: "&eНазад"
+menuHighLine: "&fПрибавка кайфа: &a+{val}"
+menuTolLine: "&fТолеранс (сем.): &e{val}"
+menuDepLine: "&fЗависимость (сем.): &c{val}"
+menuDetailHint: "&8Эффекты и механика — на твой вкус (можно расширить в Stage 2)."
+
+# ---- gave ----
+gave: "&c[&4ADMIN&c] &aВыдан: предмет &e{item}&7 (игроку &e{player}&7) &7(кол-во &e{amount}&7)"
+
+# ---- bong ----
+gaveBong: "&aВыдан бонг: &f{substance}"
+bongBroken: "&cБонг сломался."
+bongEmpty: "&cБонг пустой."
+bongLoaded: "&aБонг забит: &f{substance}"
+bongSmoke: "&aКурение бонга: &f{substance}"
+bongSmokeEmpty: "&cНужна загрузка."
+bongSmokeLighter: "&cНужна зажигалка."
+bongSmokeAlreadySmoking: "&cТы уже куришь."
+bongSmokeNotAllowed: "&cЭто вещество нельзя через бонг."
+
+# ---- vodnik ----
+vodnikPlaced: "&aВодник поставлен."
+vodnikGiven: "&aВыдан водник: &f{substance}"
+vodnikEmpty: "&cВодник пустой."
+vodnikLoaded: "&aВодник забит: &f{substance}"
+vodnikAlreadyLoaded: "&cВодник уже забит."
+vodnikNotOwner: "&cЭто не твой водник."
+vodnikSmoke: "&aКурение водника: &f{substance}"
+vodnikSmokeEmpty: "&cНужна загрузка."
+vodnikSmokeLighter: "&cНужна зажигалка."
+vodnikSmokeAlreadySmoking: "&cТы уже куришь."
+vodnikSmokeNotAllowed: "&cЭто вещество нельзя через водник."
+vodnikRemoved: "&aВодник убран."
+
+machinePlacementDeniedOnMachine: "&cНельзя размещать механизмы друг на друге!"
+machinePlacementDeniedRegion: "&cВы не можете размещать механизмы в чужих регионах!"
+
+# ---- crops ----
+crop-planted: "&aВы посадили {cropName}."
+crop-mature: "&a{cropName} готова к сбору!"
+crop-progress: "&7{cropName}: {progressBar}"
+crop-needs-shears: "&cДля сбора {cropName} нужны ножницы!"
+item-cannot-place: "&cЭтот предмет нельзя размещать."
+anvil-rename-blocked: "&cПереименование кастомных предметов запрещено."
+wg-no-build: "&cВы не можете строить здесь."
+wg-no-place: "&cВы не можете ставить механизмы в чужом регионе."
+wg-no-break: "&cВы не можете сломать чужой механизм."
+wg-no-interact: "&cВы не можете открыть чужой механизм."
+wg-no-region: "&cМеханизмы можно размещать и ломать только внутри регионов WorldGuard!"
+wg-no-region-gui: "&cДоступ к GUI механизмов разрешен только внутри регионов WorldGuard!"
+
+# ---- machines ----
+drug-cauldron-title: "&9Котёл"
+lab-furnace-title: "&6Лабораторная Печь"
+laboratory-title: "&6Лаборатория"
+laboratory-button-crystallize: "&dКристаллизировать"
+laboratory-button-heat: "&6Нагреть"
+laboratory-cooldown: "&cВы ещё не готовы использовать это (%seconds%с)."
+crystal-synth-title: "&6Синтезатор кристаллов"
+brick-press-title: "&5Кирпичный Пресс"
+mixing-station-title: "&6Станция Смешивания"
+
+# ---- commands ----
+test-message: "&aТестовая команда работает!"
+no-permission: "&cУ вас нет прав для выполнения этой команды."
+only-player: "&cЭта команда доступна только игрокам."
+give-usage: "&7Используй: &f/md give <player> <itemId> [amount]"
+give-success: "&aВыдано &f{amount}&ax &b{name}&a игроку &f{player}&a."
+give-invalid-item: "&cНеизвестный предмет: &f{item}"
+give-player-not-found: "&cИгрок не найден: &f{player}"
+unknown-command: "&cНеизвестная команда: &f{command}"
+reload-success: "&aПлагин перезагружен!"
+give-items-header: "&7Доступные предметы:"
+give-item-entry: "&7- &b{id}&7: &f{name}"

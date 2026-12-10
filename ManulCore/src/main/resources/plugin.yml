@@ -1,0 +1,6 @@
+name: ManulCore
+version: '2'
+main: ru.manulcraft.manulcore.ManulCore
+api-version: 1.18
+authors: [ fynjy1111 ]
+description: The core of ManulCraft plugins

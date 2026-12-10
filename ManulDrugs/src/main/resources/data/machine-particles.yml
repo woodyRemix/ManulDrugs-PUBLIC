@@ -1,0 +1,275 @@
+# Партиклы для работы механизмов
+# particle - название партикла из Bukkit Particle enum
+# count - количество партиклов за раз
+# offsetX, offsetY, offsetZ - разброс партиклов
+# extra - дополнительные данные (скорость для большинства партиклов)
+# x, y, z - относительные координаты от центра блока механизма
+# interval - интервал создания партиклов в секундах
+# enabled - включить/выключить партиклы для этого состояния
+
+drug-cauldron:
+  particles:
+    idle:
+      enabled: false
+      particle: SMOKE_NORMAL
+      count: 1
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 2.0
+    work:
+      enabled: true
+      particle: SMOKE_LARGE
+      count: 3
+      x: 0.0
+      y: 0.8
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.1
+      offsetZ: 0.2
+      extra: 0.02
+      interval: 0.5
+    done:
+      enabled: true
+      particle: VILLAGER_HAPPY
+      count: 10
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.3
+      offsetZ: 0.3
+      extra: 0.1
+
+growbox:
+  particles:
+    idle:
+      enabled: false
+      particle: VILLAGER_HAPPY
+      count: 1
+      x: 0.0
+      y: 0.3
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.1
+      offsetZ: 0.2
+      extra: 0.01
+      interval: 3.0
+    work:
+      enabled: true
+      particle: VILLAGER_HAPPY
+      count: 2
+      x: 0.0
+      y: 0.3
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.1
+      offsetZ: 0.3
+      extra: 0.02
+      interval: 2.0
+    done:
+      enabled: true
+      particle: COMPOSTER
+      count: 15
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.3
+      offsetZ: 0.3
+      extra: 0.1
+
+lab-furnace:
+  particles:
+    idle:
+      enabled: false
+      particle: SMOKE_NORMAL
+      count: 1
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 2.0
+    work:
+      enabled: true
+      particle: FLAME
+      count: 2
+      x: 0.0
+      y: 0.3
+      z: 0.0
+      offsetX: 0.15
+      offsetY: 0.1
+      offsetZ: 0.15
+      extra: 0.01
+      interval: 0.8
+    done:
+      enabled: true
+      particle: LAVA
+      count: 5
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.2
+      offsetZ: 0.2
+      extra: 0.1
+
+laboratory:
+  particles:
+    idle:
+      enabled: false
+      particle: SMOKE_NORMAL
+      count: 1
+      x: 0.0
+      y: 0.6
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 3.0
+    work:
+      enabled: true
+      particle: SPELL_WITCH
+      count: 3
+      x: 0.0
+      y: 0.6
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.2
+      offsetZ: 0.2
+      extra: 0.02
+      interval: 1.0
+    done:
+      enabled: true
+      particle: SPELL_MOB
+      count: 20
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.3
+      offsetZ: 0.3
+      extra: 0.1
+
+crystal-synthesizer:
+  particles:
+    idle:
+      enabled: false
+      particle: END_ROD
+      count: 1
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 2.0
+    work:
+      enabled: true
+      particle: END_ROD
+      count: 2
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.2
+      offsetZ: 0.2
+      extra: 0.02
+      interval: 0.6
+    done:
+      enabled: true
+      particle: ENCHANTMENT_TABLE
+      count: 30
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.4
+      offsetY: 0.4
+      offsetZ: 0.4
+      extra: 0.1
+
+dryer:
+  particles:
+    idle:
+      enabled: false
+      particle: SMOKE_NORMAL
+      count: 1
+      x: 0.0
+      y: 0.4
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 2.0
+    work:
+      enabled: true
+      particle: SMOKE_NORMAL
+      count: 2
+      x: 0.0
+      y: 0.4
+      z: 0.0
+      offsetX: 0.15
+      offsetY: 0.1
+      offsetZ: 0.15
+      extra: 0.01
+      interval: 1.0
+    done:
+      enabled: true
+      particle: CLOUD
+      count: 10
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.2
+      offsetZ: 0.3
+      extra: 0.05
+
+brick-press:
+  particles:
+    idle:
+      enabled: false
+      particle: CRIT
+      count: 1
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.1
+      offsetY: 0.1
+      offsetZ: 0.1
+      extra: 0.01
+      interval: 5.0
+    work:
+      enabled: false  # No work particles for brick press (instant action)
+      particle: CRIT
+      count: 5
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.2
+      offsetY: 0.2
+      offsetZ: 0.2
+      extra: 0.1
+      interval: 0.5
+    done:
+      enabled: true
+      particle: CRIT_MAGIC
+      count: 15
+      x: 0.0
+      y: 0.5
+      z: 0.0
+      offsetX: 0.3
+      offsetY: 0.3
+      offsetZ: 0.3
+      extra: 0.1
+

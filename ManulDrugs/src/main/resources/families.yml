@@ -1,0 +1,19 @@
+families:
+  NATURAL:
+    displayName: "&aNATURAL"
+    icon:
+      material: WHEAT
+      lore:
+        - "&7Натуральные вещества."
+  SEMI:
+    displayName: "&eSEMI"
+    icon:
+      material: AMETHYST_SHARD
+      lore:
+        - "&7Психоделики / полу-синтетика."
+  SYNTH:
+    displayName: "&cSYNTH"
+    icon:
+      material: REDSTONE
+      lore:
+        - "&7Синтетика."

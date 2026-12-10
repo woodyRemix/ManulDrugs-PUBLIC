@@ -1,0 +1,27 @@
+# Настройки профиля игрока в главном меню
+slot: 40
+displayName: '&e{player}'
+
+# Шаблоны для лора профиля
+lore:
+  # Заголовки секций
+  highTitle: '&7Текущий кайф (High):'
+  highItemFormat: '&8• &f{name}&7: &f{value}&7/&f10'
+  unlockedSubsFormat: '&7Открыто лекарств: &f{unlocked}&7/&f{total}'
+  unlockedGroupsFormat: '&7Полностью открыто семейств: &f{unlocked}&7/&f{total}'
+  separator: '&8—'
+  tolDepTitle: '&7Tol/Dep (категории):'
+  tolDepCategoryFormat: '&8• {color}{name}&7: &e{tolerance} &7/ &c{dependency}'
+  
+  # Цвета категорий
+  categoryColors:
+    natural: '&a'  # Зеленый
+    semi: '&6'     # Желтый/Оранжевый
+    synthetic: '&d' # Фиолетовый/Розовый
+  
+  # Названия категорий
+  categoryNames:
+    natural: 'Натуральные'
+    semi: 'Полусинт'
+    synthetic: 'Синтетика'
+

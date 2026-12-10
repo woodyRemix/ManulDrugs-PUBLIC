@@ -1,0 +1,254 @@
+mainMenu:
+  # Название меню (используется {player} для имени игрока)
+  title: '&9Лекарства / {player}'
+  
+  # Размер инвентаря (обычно 54)
+  size: 54
+  
+  # Фон (синие стекла в определенных слотах)
+  background:
+    material: BLUE_STAINED_GLASS_PANE
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 41
+    - 42
+    - 43
+    - 44
+  
+  # Категории лекарств
+  categories:
+    natural:
+      slot: 10
+      material: GREEN_DYE
+      modelData: 1004
+      displayName: НАТУРАЛЬНЫЕ
+    semi:
+      slot: 11
+      material: BROWN_DYE
+      modelData: 1001
+      displayName: ПОЛУСИНТЕТИЧЕСКИЕ
+    synthetic:
+      slot: 19
+      material: WHITE_DYE
+      modelData: 1018
+      displayName: СИНТЕТИЧЕСКИЕ
+    psychedelic:
+      modelData: 1019
+      slot: 20
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ5Y2M1OGFkMjVhMWFiMTZkMzZiYjVkNmQ0OTNjOGY1ODk4YzJiZjMwMmI2NGUzMjU5MjFjNDFjMzU4NjcifX19
+      displayName: ПСИХОДЕЛИКИ
+      comingSoon: true
+  
+  # Элементы меню
+  items:
+    book:
+      slot: 13
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzAxZDgyOWEwM2Q0NDYwMjJmZDhjNDkyMDVhZDBiYzM3ODk0NjYyMTY4Yjk3YTQ5NTM5MTM5MTIwMDg5Yjk1OSJ9fX0=
+      displayName: ' '
+      lore:
+      - ' &x&f&8&c&b&5&7&lГАЙД на Лекарства'
+      - ' '
+      - ' &fПрименение, производство и '
+      - ' &fпрочая полезная информация '
+      - ' &fпо системе есть на &x&f&8&c&b&5&7WIKI '
+      - ' '
+      - ' &eНажмите, чтобы получить ссылку'
+      - ' '
+      action:
+        type: message
+        value: '&eОткрыть wiki: &fhttps://wiki.manulcraft.ru/features/drugs'
+    
+    orders:
+      slot: 15
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly9vdXR0ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTA5ODcwNTk0OWZjNGM0YjI4ZWI4MzQ3NDVjNTc2YTFjMzVkOGQ3MDIyMGM5YTBiNTQyZGVmOGY0NzA5Nzc4YyJ9fX0=
+      displayName: ' '
+      lore:
+      - ' &x&f&8&c&b&5&7&lЗАКАЗЫ'
+      - ' '
+      - ' &fВыполняй заказы от картеля &x&f&8&c&b&5&7«EL MANULO», '
+      - ' &fпоставляй опты и получай за это деньги'
+      - ' '
+      - ' &eНажмите, чтобы посмотреть заказы'
+      - ' '
+      action:
+        type: command
+        value: md cartel orders
+    
+    ranks:
+      slot: 16
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmYxMjE0OWI1ZTlhZGE1MmE1M2FiZGUzYTcyM2ZjZGM3YzY0Y2YxZDA3OGU3ZTgyM2IyNDQ2NmU4MzExMzg5MiJ9fX0=
+      displayName: ' '
+      lore:
+      - ' &x&f&8&c&b&5&7&lРАНГИ ПРОИЗВОДСТВА '
+      - ' '
+      - ' &fПрокачивай &x&f&8&c&b&5&7LvL &fв производстве, '
+      - ' &fчтобы варить и выращивать только '
+      - ' &fкачественный стафф '
+      - ' '
+      - ' &eНажмите, чтобы открыть '
+      - ' '
+      action:
+        type: menu
+        value: ranks
+    
+    cartel:
+      slot: 24
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDg0NzdkNmI0ZDFjZTY1NDBlNGY5NDVkMjNlZDAyOGMzMzJkY2M4ZGYxYWNiMmQyNTlhNmYxZGY0NWY1NTg5NiJ9fX0=
+      displayName: ' '
+      lore:
+      - ' &x&f&8&c&b&5&7&lКартель «EL MANULO»'
+      - ''
+      - ' &8Правила:'
+      - ' &e1 &fПодчиняйся Хуану Букето'
+      - ' &e2 &fВыполняй заказы вовремя'
+      - ' &e3 &fНе обманывай картель'
+      - ''
+      - ' &8Контакты:'
+      - ' &fТелефон: &x&f&8&c&b&5&7+52 1 55 ELMNULO'
+      - ' &fАдрес: &x&f&8&c&b&5&7Спавн'
+      - ' '
+      - ' &6Работаем 24/7'
+      - ''
+      action:
+        type: none
+    
+    licenses:
+      slot: 25
+      material: PLAYER_HEAD
+      texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2Y3OWQzYWRkZmRkNmM0MDQ4MTlhNTg2ZWY4MWFkZmRmNzdjOWY5NTU0YmMzM2Q3YTUwNTI2YzQwZDU5ZWY0OCJ9fX0=
+      displayName: ' '
+      lore:
+      - ' &x&f&8&c&b&5&7&lЛИЦЕНЗИИ'
+      - ''
+      - ' &FДля производства веществ '
+      - ' &fвам нужна &e&nЛицензия'
+      - ''
+      - ' &6&l! &fПриобретается у &x&f&8&c&b&5&7Картеля'
+      - ''
+      action:
+        type: command
+        value: md cartel license
+    
+    playerHead:
+      slot: 40
+      displayName: '&e{player}'
+ranksMenu:
+  title: '&9Ранги / {player}'
+  size: 54
+  
+  background:
+    material: BLUE_STAINED_GLASS_PANE
+    fillAll: true
+  
+  # Ранги (левая колонка)
+  ranks:
+  - level: 0
+    slot: 10
+    name: Новичок
+    description: Базовые вещества
+    availableItems:
+    - Марихуана
+    - Табак
+    unlockedMaterial: GOLD_INGOT
+    lockedMaterial: IRON_INGOT
+  - level: 1
+    slot: 19
+    name: Ученик
+    description: Простые синтетические
+    availableItems:
+    - Амфетамин
+    - Мефедрон
+    unlockedMaterial: GOLD_INGOT
+    lockedMaterial: IRON_INGOT
+  - level: 2
+    slot: 28
+    name: Мастер
+    description: Сложные вещества
+    availableItems:
+    - Метамфетамин
+    - Героин
+    unlockedMaterial: GOLD_INGOT
+    lockedMaterial: IRON_INGOT
+  - level: 3
+    slot: 37
+    name: Эксперт
+    description: Все вещества
+    availableItems:
+    - Все лекарства
+    - Особые рецепты
+    unlockedMaterial: GOLD_INGOT
+    lockedMaterial: IRON_INGOT
+  
+  # Синтетика (правая колонка)
+  synthetic:
+    slots:
+    - 16
+    - 25
+    - 34
+    - 43
+    items:
+    - itemId: null
+      placeholder:
+        material: BARRIER
+        displayName: '&cНет доступа'
+        lore:
+        - '&7Синтетика недоступна на этом ранге'
+    - itemId: amphetamine
+      displayNamePrefix: '&eСинтетика: &f'
+      brewingInfo:
+        type: Стимулятор
+        levels:
+        - level: 0
+          rank: Дилетант
+          purityRange: 15%-50%
+        - level: 1
+          rank: Ученик
+          purityRange: 50%-80%
+        - level: 2
+          rank: Подпольный варщик
+          purityRange: 80%-90%
+        - level: 3
+          rank: Шейкер
+          purityRange: 90%-99.9%
+    - itemId: methamphetamine
+      displayNamePrefix: '&eСинтетика: &f'
+      brewingInfo:
+        type: Стимулятор
+        levels:
+        - level: 0
+          rank: Дилетант
+          purityRange: 15%-50%
+        - level: 1
+          rank: Ученик
+          purityRange: 50%-80%
+        - level: 2
+          rank: Подпольный варщик
+          purityRange: 80%-90%
+        - level: 3
+          rank: Хайзенберг
+          purityRange: 90%-99.9%
+    - itemId: alpha_pvp
+      displayNamePrefix: '&eСинтетика: &f'
+      brewingInfo:
+        type: Стимулятор
+        levels:
+        - level: 0
+          rank: Дилетант
+          purityRange: 15%-50%
+        - level: 1
+          rank: Ученик
+          purityRange: 50%-80%
+        - level: 2
+          rank: Подпольный варщик
+          purityRange: 80%-90%
+        - level: 3
+          rank: Солевой
+          purityRange: 90%-99.9%

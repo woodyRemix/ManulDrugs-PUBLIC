@@ -1,0 +1,2974 @@
+items:
+  hemp_seeds:
+    material: WHEAT_SEEDS
+    model-data: 1001
+    display:
+      en: §aHemp Seeds
+      ru: §aСемена Конопли
+    category: seeds
+    quality:
+      enabled: false
+    drug-type: natural
+    aliases:
+    - hempseed
+    - hempseeds
+    - seed
+    - seeds
+  hemp:
+    material: JUNGLE_SAPLING
+    model-data: 1002
+    display:
+      en: §aHemp
+      ru: §aКонопля
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - bud
+    - hemp
+  dried_hemp:
+    material: DRIED_KELP
+    model-data: 1003
+    display:
+      en: §aDried Hemp
+      ru: §aВысушенная Конопля
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - dried
+    - driedhemp
+    - dry
+  hemp_joint:
+    material: SOUL_TORCH
+    model-data: 1004
+    display:
+      en: §aHemp Joint
+      ru: §aКосяк Конопли
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &fКачество: {quality}'
+    - ' '
+    consumable:
+      cooldown: 180
+      effects:
+      - type: HUNGER
+        duration: 50
+        amplifier: 2
+      - type: MINING_FATIGUE
+        duration: 30
+        amplifier: 2
+      - type: NAUSEA
+        duration: 60
+        amplifier: 1
+    drug-type: natural
+    aliases:
+    - hempjoint
+    - joint
+    - spliff
+  tobacco_seeds:
+    material: MELON_SEEDS
+    model-data: 0
+    display:
+      en: §aTobacco Seeds
+      ru: 'Семена Табака Вирджиния '
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Самый популярный сорт '
+    - ' &7табака в мире ' 
+    - ' '
+    - ' &aНатуральное &7• &6Табак  '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить табак'
+    - ' '
+    drug-type: natural
+    aliases:
+    - tobacco_seeds
+    - tobaccoseed
+    - tobaccoseeds
+  tobacco:
+    material: GREEN_DYE
+    model-data: 1012
+    display:
+      en: §aTobacco
+      ru: Табак Вирджиния
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - tobacco
+    lore:
+    - ' '
+    - ' &7Самый популярный сорт '
+    - ' &7табака в мире '
+    - ' '
+    - ' &fКачество: {quality}'
+    - ' '
+    - ' &aНатуральное &7• &6Табак  '
+    - ' '
+  dried_tobacco:
+    material: BROWN_DYE
+    model-data: 1005
+    display:
+      en: §6Dried Tobacco
+      ru: §6Высушенный Табак Вирджиния
+    category: crops
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Самый популярный сорт '
+    - ' &7табака в мире '
+    - ' '
+    - ' &fКачество: {quality}'
+    - ' '
+    - ' &aНатуральное &7• &6Табак  '
+    - ' '
+    drug-type: natural
+    aliases:
+    - curedtobacco
+    - driedtobacco
+  cigarette:
+    material: TORCH
+    model-data: 1008
+    display:
+      en: §aCigarette
+      ru: §aСигарета
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Используемый табак: &fВирджиния'
+    - ' '
+    - ' &fКачество: {quality}'
+    - ' '
+    - ' &aНатуральное &7• &6Табак  '
+    - ' '
+    consumable:
+      cooldown: 90
+      effects:
+      - type: HASTE
+        duration: 20
+        amplifier: 2
+      - type: SPEED
+        duration: 15
+        amplifier: 1
+      - type: HUNGER
+        duration: 30
+        amplifier: 1
+    drug-type: natural
+    aliases:
+    - cig
+    - cigarette
+  coca_seeds:
+    material: MELON_SEEDS
+    model-data: 1002
+    display:
+      en: §aCoca Seeds
+      ru: '&aСемена Коки '
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить коку'
+    - ' '
+    drug-type: natural
+    aliases:
+    - coca_seed
+    - coca_seeds
+  coca_leaves:
+    model-data: 1022
+    material: GREEN_DYE
+    customModelData: 1001
+    display:
+      en: §aCoca Leaves
+      ru: '&aЛист коки'
+    category: crops
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    drug-type: natural
+    aliases:
+    - coca
+    - coca_leaf
+    - coca_leaves
+  dried_coca:
+    material: BROWN_DYE
+    model-data: 1002
+    display:
+      en: §aDried Coca Leaves
+      ru: §aВысушенные Листья Коки
+    category: crops
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    drug-type: natural
+    aliases:
+    - dried_coca
+    - driedcoca
+  coca_powder:
+    material: SUGAR
+    model-data: 1024
+    display:
+      en: §aCoca Powder
+      ru: §aПорошок Коки
+    category: product
+    quality:
+      enabled: true
+    consumable:
+      cooldown: 120
+      effects:
+      - type: HASTE
+        duration: 50
+        amplifier: 3
+      - type: SPEED
+        duration: 35
+        amplifier: 3
+      - type: NIGHT_VISION
+        duration: 40
+        amplifier: 1
+      - type: INSTANT_DAMAGE
+        duration: 0
+        amplifier: 1
+    drug-type: natural
+    aliases:
+    - coca_powder
+    - powder
+  gas_canister:
+    customModelData: 1007
+    model-data: 1007
+    material: POTION
+    display:
+      en: Gas Canister
+      ru: Канистра бензина
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - gas
+    - gas_canister
+    - gascan
+  coca_paste:
+    model-data: 1031
+    material: MILK_BUCKET
+    customModelData: 1009
+    display:
+      en: Coca Paste
+      ru: Паста Коки
+    category: intermediate
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: natural
+    aliases:
+    - coca_paste
+    - paste
+  drug_cauldron:
+    material: EMERALD
+    model-data: 10002
+    display:
+      en: Drug Cauldron
+      ru: Котёл
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - cauldron
+    - drug_cauldron
+    - narco
+  poppy_seeds:
+    customModelData: 1001
+    model-data: 1004
+    material: MELON_SEEDS
+    display:
+      en: §aPoppy Seeds
+      ru: '&6Семена Опиумного мака '
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &x&C&C&7&D&4&BОпиоидные '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить мак'
+    - ' '
+    drug-type: natural
+    aliases:
+    - poppy
+    - poppy_seeds
+    - poppyseed
+  opium_latex:
+    material: BROWN_DYE
+    model-data: 1001
+    display:
+      en: §aOpium Latex
+      ru: Опий
+    category: crops
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: natural
+    aliases:
+    - opium
+    - opium_latex
+  phenethylamine:
+    customModelData: 1005
+    model-data: 1005
+    material: WHITE_DYE
+    display:
+      en: §aPhenethylamine
+      ru: Фенилэтиламин
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - phenethylamine
+    - phenyl
+  reagent_nmeph:
+    model-data: 21
+    material: GRAY_DYE
+    customModelData: 21
+    display:
+      en: §aReagent N-Methylephedrone
+      ru: '&FРеагент N-Метилэфедрон'
+    category: intermediate
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+  potassium_iodide:
+    customModelData: 1008
+    model-data: 1008
+    material: WHITE_DYE
+    display:
+      en: §aPotassium Iodide
+      ru: '&FЙодид Калия'
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+  dextromethorphan:
+    customModelData: 1003
+    model-data: 1003
+    material: WHITE_DYE
+    display:
+      en: §aDextromethorphan
+      ru: '&FДекстрометрофан'
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+  alpha_pvp_frozen1:
+    material: WHITE_DYE
+    model-data: 1013
+    customModelData: 1013
+    display:
+      en: §aAlpha-PVP Frozen I
+      ru: §aАльфа-ПвП Заморожено I
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+  alpha_pvp_cooked:
+    material: POTION
+    customModelData: 1002
+    display:
+      en: §aAlpha-PVP Cooked
+      ru: §aЖидкая Альфа-ПвП
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+  alpha_pvp_frozen2:
+    material: WHITE_DYE
+    model-data: 1014
+    customModelData: 1014
+    display:
+      en: §aAlpha-PVP Frozen II
+      ru: §aАльфа-ПвП Заморожено II
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+  alpha_pvp:
+    material: WHITE_DYE
+    model-data: 1001
+    display:
+      en: §aAlpha-PVP
+      ru: '&9&L&OАльфа-ПвП&r'
+    category: product
+    quality:
+      enabled: true
+    consumable:
+      cooldown: 180
+      effects:
+      - type: SPEED
+        duration: 45
+        amplifier: 2
+      - type: HASTE
+        duration: 45
+        amplifier: 2
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+  opium_slurry:
+    model-data: 1044
+    material: BUCKET
+    customModelData: 1001
+    display:
+      en: §aOpium Slurry
+      ru: §aВываренный опиум
+    category: intermediate
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: natural
+    aliases:
+    - opium_slurry
+    - slurry
+  syringe:
+    material: WHITE
+    model-data: 1019
+    display:
+      en: §aSyringe
+      ru: §aШприц
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - needle
+    - syringe
+  heroin_syringe:
+    material: WHITE
+    model-data: 1019
+    display:
+      en: §aHeroin Syringe
+      ru: §aШприц героина
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    consumable:
+      cooldown: 90
+      effects:
+      - type: INCREASE_DAMAGE
+        duration: 30
+        amplifier: 2
+      - type: SPEED
+        duration: 45
+        amplifier: 2
+    drug-type: synthetic
+    aliases:
+    - heroin_syringe
+    - syringe_heroin
+  hazmat_helmet:
+    material: POTATO
+    customModelData: 1
+    display:
+      en: Respirator
+      ru: '&EРеспиратор'
+    category: gear
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    quality:
+      enabled: false
+  
+  hazmat_chestplate:
+    material: CHAINMAIL_CHESTPLATE
+    model-data: 1001
+    display:
+      en: §eHazmat Chestplate
+      ru: §eКуртка химзащиты
+    category: gear
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    aliases:
+    - hazmat_chestplate
+    - hazmatchest
+    color: '#ffc800'
+  hazmat_leggings:
+    material: CHAINMAIL_LEGGINGS
+    model-data: 1001
+    display:
+      en: §eHazmat Leggings
+      ru: §eШтаны химзащиты
+    category: gear
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    aliases:
+    - hazmat_leggings
+    - hazmatlegs
+    color: '#ffc800'
+  hazmat_boots:
+    material: CHAINMAIL_BOOTS
+    model-data: 1001
+    display:
+      en: §eHazmat Boots
+      ru: §eБотинки химзащиты
+    category: gear
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    aliases:
+    - hazmat_boots
+    - hazmatfeet
+    color: '#ffc800'
+  lab_furnace:
+    material: EMERALD
+    model-data: 10005
+    display:
+      en: Laboratory Furnace
+      ru: Лабораторная печь
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - lab_furnace
+    - labfurnace
+  crack_uncooked:
+    material: POTION
+    model-data: 1001
+    customModelData: 1001
+    display:
+      en: §aCrack (uncooked)
+      ru: §aЖидкий крэк
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - crack
+    - crack_raw
+    - crack_uncooked
+  laboratory:
+    material: EMERALD
+    model-data: 10008
+    display:
+      en: Laboratory
+      ru: Лаборатория
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - lab
+    - laboratory
+  crack_ready:
+    material: SUSPICIOUS_STEW
+    model-data: 1038
+    display:
+      en: §aCrack
+      ru: §aКрэк
+    category: product
+    quality:
+      enabled: true
+    consumable:
+      cooldown: 65
+      effects:
+      - type: INCREASE_DAMAGE
+        duration: 30
+        amplifier: 1
+    drug-type: synthetic
+    aliases:
+    - crack_cooked
+    - crack_final
+    - crack_ready
+  reagent_c9h13n:
+    customModelData: 20
+    model-data: 20
+    material: GRAY_DYE
+    display:
+      en: §aReagent C9H13N
+      ru: §aРеагент C9H13N
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - reagent
+    - reagent_c9h13n
+  reagent_4mmc:
+    customModelData: 18
+    model-data: 18
+    material: GRAY_DYE
+    display:
+      en: §aReagent 4-MMC
+      ru: §aРеагент 4-MMC
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - 4mmc
+    - reagent4mmc
+    - reagent_4mmc
+  reagent_c10h15n:
+    material: GRAY_DYE
+    model-data: 19
+    display:
+      en: §aReagent C10H15N
+      ru: §aРеагент C10H15N
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - reagent_c10h15n
+    - c10h15n
+  lumin_powder:
+    customModelData: 1010
+    model-data: 1010
+    material: WHITE_DYE
+    display:
+      en: §aLumin Powder
+      ru: '&FЛюминесцентный порошок'
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - lumin
+    - lumin_powder
+  isopropyl_alcohol:
+    customModelData: 1008
+    model-data: 1008
+    material: POTION
+    display:
+      en: §aIsopropyl Alcohol
+      ru: Изопропиловый спирт
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - iso_alcohol
+    - isopropyl
+    - isopropyl_alcohol
+  acetone:
+    customModelData: 1005
+    model-data: 1005
+    material: POTION
+    display:
+      en: §aAcetone
+      ru: Ацетон
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - acetone
+  amphetamine_crystal:
+    material: PRISMARINE_CRYSTALS
+    model-data: 1055
+    display:
+      en: §aAmphetamine Crystal
+      ru: §aАмфетаминовые кристаллы
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - amp_crystal
+    - amphetamine_crystal
+  amphetamine_powder:
+    material: SUGAR
+    model-data: 1056
+    display:
+      en: §aAmphetamine Powder
+      ru: §aПорошок амфетамина
+    category: product
+    quality:
+      enabled: true
+    consumable:
+      cooldown: 75
+      effects:
+      - type: SPEED
+        duration: 70
+        amplifier: 3
+      - type: SATURATION
+        duration: 120
+        amplifier: 0
+      - type: ABSORPTION
+        duration: 90
+        amplifier: 1
+    drug-type: synthetic
+    aliases:
+    - amp_powder
+    - amphetamine_powder
+  crystal_synthesizer:
+    material: EMERALD
+    model-data: 10003
+    display:
+      en: Crystal Synthesizer
+      ru: Синтезатор кристаллов
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - crystal_synth
+    - crystal_synthesizer
+  cephalosporin:
+    customModelData: 1002
+    model-data: 1002
+    material: WHITE_DYE
+    display:
+      en: §aCephalosporin
+      ru: Цефалоспирин
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - cef
+    - cephalosporin
+  salicylic_acid:
+    customModelData: 1012
+    model-data: 1012
+    material: WHITE_DYE
+    display:
+      en: §aSalicylic Acid
+      ru: Салициловая кислота
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - salicylic
+    - salicylic_acid
+  mephedrone_mix:
+    material: POTION
+    model-data: 1014
+    display:
+      en: §aMephedrone Mix
+      ru: §aЖидкий мефедрон
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - meph_mix
+    - mephedrone_mix
+  mephedrone_frozen:
+    material: POTION
+    model-data: 1014
+    customModelData: 1014
+    display:
+      en: §aFrozen Mephedrone
+      ru: §aЗамороженный мефедрон
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - meph_frozen
+    - mephedrone_frozen
+  mephedrone_crystal:
+    material: POTION
+    model-data: 1014
+    display:
+      en: §aMephedrone Crystals
+      ru: §aМефедроновые кристаллы
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - meph_crystal
+    - mephedrone_crystal
+  mephedrone:
+    material: WHITE_DYE
+    model-data: 1018
+    display:
+      en: §aMephedrone
+      ru: '&F&L&OМефедрон&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Обладает стимулирующим действим '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &dЭйфоретик '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+    aliases:
+    - meph
+    - mephedrone
+  acid:
+    material: WHITE_DYE
+    model-data: 1009
+    display:
+      en: §aAcid
+      ru: Кислота
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - acid
+  phosphor:
+    customModelData: 1006
+    model-data: 1006
+    material: WHITE_DYE
+    display:
+      en: §aPhosphor
+      ru: Фосфор
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - phosphor
+    - phosphorus
+  pseudoephedrine:
+    customModelData: 1011
+    model-data: 1011
+    material: WHITE_DYE
+    display:
+      en: §aPseudoephedrine
+      ru: Псевдоэфедрин
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - pseudo
+    - pseudoephedrine
+  methylamine:
+    customModelData: 1006
+    model-data: 1006
+    material: POTION
+    display:
+      en: §aMethylamine
+      ru: '&FМетиламин'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  ephedrine:
+    customModelData: 1004
+    material: WHITE_DYE
+    display:
+      en: Ephedrine
+      ru: '&FЭфедрин'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  6_apa:
+    customModelData: 1004
+    material: POTION
+    display:
+      en: 6-APA
+      ru: '&F6-APA'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  gaba:
+    customModelData: 1007
+    material: WHITE_DYE
+    display:
+      en: GABA
+      ru: '&FGABA'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  reagent_molly:
+    customModelData: 1001
+    material: GRAY_DYE
+    display:
+      en: Reagent Molly
+      ru: '&FРеагент Molly'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  amphetamine:
+    material: LIGHT_GRAY_DYE
+    customModelData: 1001
+    glow: false
+    name: Амфетамин
+    display:
+      en: White Methamphetamine
+      ru: '&F&L&OАмфетамин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+  white_methamphetamine:
+    material: WHITE_DYE
+    customModelData: 1017
+    display:
+      en: White Methamphetamine
+      ru: '&F&L&OБелый Метамфетамин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+  
+  blue_methamphetamine:
+    material: BLUE_DYE
+    customModelData: 1001
+    display:
+      en: Blue Methamphetamine
+      ru: '&9&L&OСиний Метамфетамин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+  
+  mdma:
+    material: ORANGE_DYE
+    customModelData: 1001
+    display:
+      en: MDMA
+      ru: '&F&L&OMDMA&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Вызывает эйфорию, вокруг '
+    - ' &7становится все такое пиздатое ' 
+    - ' '
+    - ' &cСинтетическое &7• &dЭйфоретик '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+  
+  growth_accelerator:
+    material: POTION
+    customModelData: 1015
+    display:
+      en: Growth Accelerator
+      ru: '&FУскоритель роста'
+    category: additive
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Ускоряет рост растения на 30%'
+    - ' '
+    quality:
+      enabled: false
+  
+  fertilizer:
+    material: POTION
+    customModelData: 1016
+    display:
+      en: Fertilizer
+      ru: '&FУдобрение'
+    category: additive
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Повышает качество марихуаны до'
+    - ' &FСтандартное'
+    - ' '
+    quality:
+      enabled: false
+  
+  chemical_fertilizer:
+    material: POTION
+    customModelData: 1017
+    display:
+      en: Chemical Fertilizer
+      ru: '&FХимудобрение'
+    category: additive
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Увеличивает урожай на 50%'
+    - ' '
+    quality:
+      enabled: false
+  
+  cocaine:
+    material: WHITE_DYE
+    customModelData: 1016
+    display:
+      en: Cocaine
+      ru: '&F&L&OКокаин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Обладает стимулирующим действим '
+    - ' &7и вызывает эйфорию ' 
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+    aliases:
+    - cocaine
+    - coke
+  
+  crack:
+    material: ORANGE_DYE
+    customModelData: 1002
+    display:
+      en: Crack
+      ru: '&F&L&OКрэк&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Удешевлённый кокаин, вызывает '
+    - ' &7стимуляцию и вызывает эйфорию ' 
+    - ' '
+    - ' &eПолусинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+    aliases:
+    - crack
+  
+  phenethylamine:
+    material: WHITE_DYE
+    customModelData: 1005
+    display:
+      en: Phenethylamine
+      ru: '&FФенилэтиламин'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  n_methyl_ephedrone_reagent:
+    material: GRAY_DYE
+    customModelData: 1021
+    display:
+      en: N-Methyl Ephedrone Reagent
+      ru: '&FРеагент N-Метилэфедрон'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  potassium_iodide:
+    material: WHITE_DYE
+    customModelData: 1008
+    display:
+      en: Potassium Iodide
+      ru: '&FЙодид Калия'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  dextromethorphan:
+    material: WHITE_DYE
+    customModelData: 1003
+    display:
+      en: Dextromethorphan
+      ru: '&FДекстрометрофан'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  opium_slurry:
+    material: BUCKET
+    customModelData: 1001
+    display:
+      en: Opium Slurry
+      ru: '&FВываренный опиум'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: natural
+  
+  heroin_frozen1:
+    material: WHITE_DYE
+    model-data: 1013
+    customModelData: 1013
+    display:
+      en: §aHeroin Frozen I
+      ru: §aЗамороженный Опиум I
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - heroin_frozen1
+  heroin_frozen2:
+    material: WHITE_DYE
+    model-data: 1014
+    customModelData: 1014
+    display:
+      en: §aHeroin Frozen II
+      ru: §aЗамороженный Героин II
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - heroin_frozen2
+  heroin:
+    material: LIGHT_GRAY_DYE
+    customModelData: 1002
+    display:
+      en: Heroin
+      ru: '&6Героин'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &eПолусинтетическое &7• &x&C&C&7&D&4&BОпиоидные '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: synthetic
+    aliases:
+    - heroin
+    - smack
+  
+  hazmat_helmet:
+    material: CHAINMAIL_HELMET
+    customModelData: 1002
+    display:
+      en: Respirator
+      ru: '&EРеспиратор'
+    category: gear
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    quality:
+      enabled: false
+  
+  hazmat_chestplate:
+    material: CHAINMAIL_CHESTPLATE
+    customModelData: 1001
+    display:
+      en: Hazmat Suit
+      ru: '&EХимкостюм'
+    category: gear
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    quality:
+      enabled: false
+  
+  hazmat_leggings:
+    material: CHAINMAIL_LEGGINGS
+    customModelData: 1001
+    display:
+      en: Hazmat Suit
+      ru: '&EХимкостюм'
+    category: gear
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    quality:
+      enabled: false
+  
+  hazmat_boots:
+    material: CHAINMAIL_BOOTS
+    customModelData: 1001
+    display:
+      en: Hazmat Suit
+      ru: '&EХимкостюм'
+    category: gear
+    lore:
+    - ' '
+    - ' &FХимзащита для варки лекарств '
+    - ' '
+    quality:
+      enabled: false
+  
+  reagent_c9h13n:
+    material: GRAY_DYE
+    customModelData: 20
+    display:
+      en: Reagent C9H13N
+      ru: '&FРеагент C9H13N'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  reagent_c10h15h:
+    material: GRAY_DYE
+    customModelData: 1019
+    display:
+      en: Reagent C10H15H
+      ru: '&FРеагент C10H15H'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  reagent_4mmc:
+    material: GRAY_DYE
+    customModelData: 1018
+    display:
+      en: Reagent 4MMC
+      ru: '&FРеагент 4MMC'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  luminescent_powder:
+    material: WHITE_DYE
+    customModelData: 1010
+    display:
+      en: Luminescent Powder
+      ru: '&FЛюминесцентный порошок'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  isopropyl_alcohol:
+    material: POTION
+    customModelData: 1008
+    display:
+      en: Isopropyl Alcohol
+      ru: '&FИзопропиловый спирт'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  acetone:
+    material: POTION
+    customModelData: 1005
+    display:
+      en: Acetone
+      ru: '&FАцетон'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  cephalosporin:
+    material: WHITE_DYE
+    customModelData: 1002
+    display:
+      en: Cephalosporin
+      ru: '&FЦефалоспирин'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  
+  salicylic_acid:
+    material: WHITE_DYE
+    customModelData: 1012
+    display:
+      en: Salicylic Acid
+      ru: '&FСалициловая кислота'
+    category: intermediate
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    quality:
+      enabled: false
+    drug-type: synthetic
+  six_apa:
+    customModelData: 1004
+    model-data: 1004
+    material: POTION
+    display:
+      en: §a6-APA
+      ru: '&F6-APA'
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - 6-apa
+    - six_apa
+  gaba_acid:
+    customModelData: 1007
+    model-data: 1007
+    material: WHITE_DYE
+    display:
+      en: §aGABA
+      ru: GABA
+    category: intermediate
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - gaba
+    - gaba_acid
+  reagent_molly:
+    customModelData: 1001
+    model-data: 1001
+    material: GRAY_DYE
+    display:
+      en: §aReagent Molly
+      ru: '&aРеагент Molly'
+    category: intermediate
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Ингредиент для варки'
+    - ' '
+    drug-type: synthetic
+    aliases:
+    - molly_reagent
+    - reagent_molly
+  white_meth_mix:
+    material: POTION
+    model-data: 1013
+    display:
+      en: §aWhite Meth Mix
+      ru: §aЖидкий метамфетамин
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - white_meth_mix
+  white_meth_frozen1:
+    material: WHITE_DYE
+    model-data: 1013
+    customModelData: 1013
+    display:
+      en: §aWhite Meth Frozen I
+      ru: §aЗамороженный Белый метамфетамин I
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - white_meth_frozen1
+  white_meth_frozen2:
+    material: WHITE_DYE
+    model-data: 1014
+    customModelData: 1014
+    display:
+      en: §aWhite Meth Frozen II
+      ru: §aЗамороженный Белый метамфетамин II
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - white_meth_frozen2
+  white_meth_cooked:
+    material: SNOWBALL
+    model-data: 1076
+    display:
+      en: §aWhite Meth Cooked
+      ru: §aБелый метамфетамин (Сваренный)
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - white_meth_cooked
+  white_meth:
+    model-data: 1077
+    material: WHITE_DYE
+    customModelData: 1017
+    display:
+      en: §aWhite Meth
+      ru: '&F&L&OБелый метамфетамин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию '
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    consumable:
+      cooldown: 90
+      effects:
+      - type: SPEED
+        duration: 60
+        amplifier: 1
+      - type: FAST_DIGGING
+        duration: 60
+        amplifier: 1
+      - type: DAMAGE_RESISTANCE
+        duration: 60
+        amplifier: 0
+    drug-type: synthetic
+    aliases:
+    - white_meth
+  blue_meth_mix:
+    material: POTION
+    model-data: 1012
+    display:
+      en: §aBlue Meth Mix
+      ru: §aЖидкий синий метамфетамин
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - blue_meth_mix
+  blue_meth_frozen1:
+    material: WHITE_DYE
+    model-data: 1013
+    customModelData: 1013
+    display:
+      en: §aBlue Meth Frozen I
+      ru: §aЗамороженный Синий метамфетамин I
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - blue_meth_frozen1
+  blue_meth_frozen2:
+    material: WHITE_DYE
+    model-data: 1014
+    customModelData: 1014
+    display:
+      en: §aBlue Meth Frozen II
+      ru: §aЗамороженный Синий метамфетамин II
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - blue_meth_frozen2
+  blue_meth_frozen3:
+    material: WHITE_DYE
+    model-data: 1015
+    customModelData: 1015
+    display:
+      en: §aBlue Meth Frozen III
+      ru: §aЗамороженный Синий метамфетамин III
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - blue_meth_frozen3
+  blue_meth_cooked:
+    material: POTION
+    model-data: 1013
+    display:
+      en: §aBlue Meth Cooked
+      ru: §aСиний метамфетамин (Сваренный)
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - blue_meth_cooked
+  blue_meth:
+    model-data: 1083
+    material: BLUE_DYE
+    customModelData: 1001
+    display:
+      en: §aBlue Meth
+      ru: '&9&L&OСиний Метамфетамин&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Повышает силу, стимулириует '
+    - ' &7и вызывает эйфорию '
+    - ' '
+    - ' &cСинтетическое &7• &3Стимулятор '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    consumable:
+      cooldown: 90
+      effects:
+      - type: SPEED
+        duration: 60
+        amplifier: 1
+      - type: FAST_DIGGING
+        duration: 60
+        amplifier: 1
+      - type: DAMAGE_RESISTANCE
+        duration: 60
+        amplifier: 0
+    drug-type: synthetic
+    aliases:
+    - blue_meth
+  mdma_mix:
+    material: MAGENTA_DYE
+    model-data: 1084
+    display:
+      en: §aMDMA Mix
+      ru: §aСмесь MDMA
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - mdma_mix
+  mdma_frozen:
+    material: WHITE_DYE
+    model-data: 1013
+    customModelData: 1013
+    display:
+      en: §aMDMA Frozen
+      ru: §aЗамороженный MDMA
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - mdma_frozen
+  mdma_cooked:
+    material: POTION
+    model-data: 1001
+    display:
+      en: §aMDMA Cooked
+      ru: §aЖидкий MDMA
+    category: intermediate
+    quality:
+      enabled: true
+    drug-type: synthetic
+    aliases:
+    - mdma_cooked
+  mdma:
+    model-data: 1087
+    material: ORANGE_DYE
+    customModelData: 1001
+    display:
+      en: §aMDMA
+      ru: '&F&L&OMDMA&r'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Вызывает эйфорию, вокруг '
+    - ' &7становится все такое пиздатое '
+    - ' '
+    - ' &cСинтетическое &7• &dЭйфоретик '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' &fЧистота: {purity}% '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    consumable:
+      cooldown: 90
+      effects:
+      - type: REGENERATION
+        duration: 60
+        amplifier: 0
+      - type: SPEED
+        duration: 60
+        amplifier: 0
+      - type: ABSORPTION
+        duration: 90
+        amplifier: 0
+    drug-type: synthetic
+    aliases:
+    - mdma
+  psilocybe_spores:
+    material: BROWN_DYE
+    model-data: 1090
+    display:
+      en: §aPsilocybe Spores
+      ru: §aСпоры псилоцибе
+    category: seeds
+    quality:
+      enabled: false
+    drug-type: natural
+    aliases:
+    - psilo_spores
+    - psilocybe_spores
+  psilocybe_caps:
+    material: RED_MUSHROOM
+    model-data: 1091
+    display:
+      en: §aPsilocybe Caps
+      ru: §aШляпки псилоцибе
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - psilo_caps
+    - psilocybe_caps
+  dried_psilocybe:
+    material: DRIED_KELP
+    model-data: 1092
+    display:
+      en: §aDried Psilocybe
+      ru: §aВысушенные псилоцибе
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - dried_psilo
+    - dried_psilocybe
+  psilocybe_tea:
+    material: HONEY_BOTTLE
+    model-data: 1093
+    display:
+      en: §aPsilocybe Brew
+      ru: §aОтвар псилоцибе
+    category: product
+    quality:
+      enabled: true
+  
+  marijuana_ogkush_seeds:
+    model-data: 1094
+    material: MELON_SEEDS
+    customModelData: 1003
+    display:
+      en: §aMarijuana OGKUSH Seeds
+      ru: '&aСемена OGKUSH'
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+    drug-type: natural
+    aliases:
+    - ogkush_seeds
+    - ogkush_seed
+    - marijuana_ogkush_seeds
+  marijuana_ak47_seeds:
+    model-data: 1001
+    material: MELON_SEEDS
+    customModelData: 1001
+    display:
+      en: §aMarijuana AK47 Seeds
+      ru: '&AСемена AK47'
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+    drug-type: natural
+    aliases:
+    - ak47_seeds
+    - ak47_seed
+    - marijuana_ak47_seeds
+  marijuana_whitewidow_seeds:
+    model-data: 1006
+    material: MELON_SEEDS
+    customModelData: 1006
+    display:
+      en: §aMarijuana WhiteWidow Seeds
+      ru: '&AСемена WhiteWidow'
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+    drug-type: natural
+    aliases:
+    - whitewidow_seeds
+    - whitewidow_seed
+    - marijuana_whitewidow_seeds
+  marijuana_purple_rider_seeds:
+    customModelData: 1005
+    model-data: 1005
+    material: MELON_SEEDS
+    display:
+      en: §aMarijuana PURPLE RIDER Seeds
+      ru: '&6Семена PurpleRider'
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите в гроубокс, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+    drug-type: natural
+    aliases:
+    - purple_rider_seeds
+    - purple_rider_seed
+    - marijuana_purple_rider_seeds
+  
+  # Семена афганки
+  afganka_seeds:
+    material: WHEAT_SEEDS
+    model-data: 0
+    display:
+      en: §aAfganka Seeds
+      ru: 'Семена Афганки'
+    category: seeds
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Дешёвый сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &eПосадите на пашню, чтобы'
+    - ' &eвырастить куст.'
+    - ' '
+    drug-type: natural
+    aliases:
+    - afganka_seed
+    - afganka_seeds
+  
+  # Листья марихуаны (результат сбора дички)
+  marijuana_leaves:
+    material: JUNGLE_LEAVES
+    model-data: 1099
+    display:
+      en: §aMarijuana Leaves
+      ru: §aЛистья Марихуаны
+    category: crops
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - marijuana_leaves
+    - leaves
+  
+  # Гроубокс
+  growbox:
+    material: EMERALD
+    model-data: 10004
+    display:
+      en: §6Growbox
+      ru: §6Гроубокс
+    lore:
+    - '&7Устройство для выращивания'
+    - '&7сортовой марихуаны'
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - growbox
+    - гроубокс
+  
+  # Предметы моделей гроубокса
+  growbox_model_1:
+    material: EMERALD
+    model-data: 10005
+    display:
+      en: §6Growbox Model 1
+      ru: §6Модель гроубокса 1
+    lore:
+    - '&7Предмет для смены модели гроубокса'
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - growbox_model_1
+    - гроубокс_модель_1
+  
+  growbox_model_2:
+    material: EMERALD
+    model-data: 10006
+    display:
+      en: §6Growbox Model 2
+      ru: §6Модель гроубокса 2
+    lore:
+    - '&7Предмет для смены модели гроубокса'
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - growbox_model_2
+    - гроубокс_модель_2
+  
+  growbox_model_3:
+    material: EMERALD
+    model-data: 10007
+    display:
+      en: §6Growbox Model 3
+      ru: §6Модель гроубокса 3
+    lore:
+    - '&7Предмет для смены модели гроубокса'
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - growbox_model_3
+    - гроубокс_модель_3
+  
+  # Модели гроубокса для AK-47
+  growbox_ak47_0:
+    material: EMERALD
+    model-data: 10004
+    display:
+      en: §6Growbox AK-47 (Empty/Planted)
+      ru: §6Гроубокс AK-47 (Пустой/Посажен)
+    lore:
+    - '&7Модель гроубокса для сорта AK-47'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ak47_1:
+    material: EMERALD
+    model-data: 10101
+    display:
+      en: §6Growbox AK-47 Phase 1
+      ru: §6Гроубокс AK-47 Фаза 1
+    lore:
+    - '&7Модель гроубокса для сорта AK-47'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ak47_2:
+    material: EMERALD
+    model-data: 10102
+    display:
+      en: §6Growbox AK-47 Phase 2
+      ru: §6Гроубокс AK-47 Фаза 2
+    lore:
+    - '&7Модель гроубокса для сорта AK-47'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ak47_3:
+    material: EMERALD
+    model-data: 10103
+    display:
+      en: §6Growbox AK-47 Phase 3
+      ru: §6Гроубокс AK-47 Фаза 3
+    lore:
+    - '&7Модель гроубокса для сорта AK-47'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ak47_4:
+    material: EMERALD
+    model-data: 10104
+    display:
+      en: §6Growbox AK-47 Phase 4
+      ru: §6Гроубокс AK-47 Фаза 4
+    lore:
+    - '&7Модель гроубокса для сорта AK-47'
+    category: gear
+    quality:
+      enabled: false
+  
+  # Модели гроубокса для OG KUSH
+  growbox_ogkush_0:
+    material: EMERALD
+    model-data: 10004
+    display:
+      en: §6Growbox OG KUSH (Empty/Planted)
+      ru: §6Гроубокс OG KUSH (Пустой/Посажен)
+    lore:
+    - '&7Модель гроубокса для сорта OG KUSH'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ogkush_1:
+    material: EMERALD
+    model-data: 10201
+    display:
+      en: §6Growbox OG KUSH Phase 1
+      ru: §6Гроубокс OG KUSH Фаза 1
+    lore:
+    - '&7Модель гроубокса для сорта OG KUSH'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ogkush_2:
+    material: EMERALD
+    model-data: 10202
+    display:
+      en: §6Growbox OG KUSH Phase 2
+      ru: §6Гроубокс OG KUSH Фаза 2
+    lore:
+    - '&7Модель гроубокса для сорта OG KUSH'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ogkush_3:
+    material: EMERALD
+    model-data: 10203
+    display:
+      en: §6Growbox OG KUSH Phase 3
+      ru: §6Гроубокс OG KUSH Фаза 3
+    lore:
+    - '&7Модель гроубокса для сорта OG KUSH'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_ogkush_4:
+    material: EMERALD
+    model-data: 10204
+    display:
+      en: §6Growbox OG KUSH Phase 4
+      ru: §6Гроубокс OG KUSH Фаза 4
+    lore:
+    - '&7Модель гроубокса для сорта OG KUSH'
+    category: gear
+    quality:
+      enabled: false
+  
+  # Модели гроубокса для Purple Rider
+  growbox_purplerider_0:
+    material: EMERALD
+    model-data: 10004
+    display:
+      en: §6Growbox Purple Rider (Empty/Planted)
+      ru: §6Гроубокс Purple Rider (Пустой/Посажен)
+    lore:
+    - '&7Модель гроубокса для сорта Purple Rider'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_purplerider_1:
+    material: EMERALD
+    model-data: 10301
+    display:
+      en: §6Growbox Purple Rider Phase 1
+      ru: §6Гроубокс Purple Rider Фаза 1
+    lore:
+    - '&7Модель гроубокса для сорта Purple Rider'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_purplerider_2:
+    material: EMERALD
+    model-data: 10302
+    display:
+      en: §6Growbox Purple Rider Phase 2
+      ru: §6Гроубокс Purple Rider Фаза 2
+    lore:
+    - '&7Модель гроубокса для сорта Purple Rider'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_purplerider_3:
+    material: EMERALD
+    model-data: 10303
+    display:
+      en: §6Growbox Purple Rider Phase 3
+      ru: §6Гроубокс Purple Rider Фаза 3
+    lore:
+    - '&7Модель гроубокса для сорта Purple Rider'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_purplerider_4:
+    material: EMERALD
+    model-data: 10304
+    display:
+      en: §6Growbox Purple Rider Phase 4
+      ru: §6Гроубокс Purple Rider Фаза 4
+    lore:
+    - '&7Модель гроубокса для сорта Purple Rider'
+    category: gear
+    quality:
+      enabled: false
+  
+  # Модели гроубокса для White Widow
+  growbox_whitewidow_0:
+    material: EMERALD
+    model-data: 10004
+    display:
+      en: §6Growbox White Widow (Empty/Planted)
+      ru: §6Гроубокс White Widow (Пустой/Посажен)
+    lore:
+    - '&7Модель гроубокса для сорта White Widow'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_whitewidow_1:
+    material: EMERALD
+    model-data: 10401
+    display:
+      en: §6Growbox White Widow Phase 1
+      ru: §6Гроубокс White Widow Фаза 1
+    lore:
+    - '&7Модель гроубокса для сорта White Widow'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_whitewidow_2:
+    material: EMERALD
+    model-data: 10402
+    display:
+      en: §6Growbox White Widow Phase 2
+      ru: §6Гроубокс White Widow Фаза 2
+    lore:
+    - '&7Модель гроубокса для сорта White Widow'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_whitewidow_3:
+    material: EMERALD
+    model-data: 10403
+    display:
+      en: §6Growbox White Widow Phase 3
+      ru: §6Гроубокс White Widow Фаза 3
+    lore:
+    - '&7Модель гроубокса для сорта White Widow'
+    category: gear
+    quality:
+      enabled: false
+  
+  growbox_whitewidow_4:
+    material: EMERALD
+    model-data: 10404
+    display:
+      en: §6Growbox White Widow Phase 4
+      ru: §6Гроубокс White Widow Фаза 4
+    lore:
+    - '&7Модель гроубокса для сорта White Widow'
+    category: gear
+    quality:
+      enabled: false
+  
+  # Ускоритель роста
+  growth_accelerator:
+    customModelData: 1015
+    model-data: 1016
+    material: POTION
+    display:
+      en: §aGrowth Accelerator
+      ru: Ускоритель роста
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Ускоряет рост растения на 30%'
+    - ' '
+    aliases:
+    - growth_accelerator
+    - ускоритель
+  
+  # Удобрение
+  fertilizer:
+    customModelData: 1016
+    model-data: 1017
+    material: POTION
+    display:
+      en: §aFertilizer
+      ru: Удобрение
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Повышает качество марихуаны до'
+    - ' &FСтандартное'
+    - ' '
+    aliases:
+    - fertilizer
+    - удобрение
+  
+  # Химудобрение
+  chemical_fertilizer:
+    customModelData: 1017
+    model-data: 1015
+    material: POTION
+    display:
+      en: §aChemical Fertilizer
+      ru: Химудобрение
+    category: other
+    quality:
+      enabled: false
+    lore:
+    - ' '
+    - ' &7Используется в гроубоксе'
+    - ' &7Повышает качество марихуаны до'
+    - ' &FСтандартное'
+    - ' '
+    aliases:
+    - chemical_fertilizer
+    - химудобрение
+  
+  # Стол сушки
+  drying_table:
+    material: PLAYER_HEAD
+    model-data: 3001
+    display:
+      en: §aDrying Table
+      ru: §aСтол сушки
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - drying_table
+    - стол_сушки
+  
+  # Сушилка
+  dryer:
+    material: EMERALD
+    model-data: 10009
+    display:
+      en: §6Dryer
+      ru: §6Сушилка
+    lore:
+    - '&7Механизм для сушки растений'
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - dryer
+    - сушилка
+  
+  # Станция смешивания
+  mixing_station:
+    material: EMERALD
+    model-data: 10006
+    display:
+      en: §aMixing Station
+      ru: §aСтанция Смешивания
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - mixing_station
+    - mixing-station
+    - mixing
+    - станция_смешивания
+  
+  # Шишки марихуаны (будут создаваться динамически с разными качествами)
+  # Базовый предмет для шишек
+  marijuana_bud_base:
+    material: PLAYER_HEAD
+    model-data: 4000
+    display:
+      en: §aMarijuana Bud
+      ru: §aШишка Марихуаны
+    category: product
+    quality:
+      enabled: true
+    drug-type: natural
+    aliases:
+    - marijuana_bud
+    - bud
+  
+  # Афганка - шишка марихуаны
+  afganka:
+    model-data: 1004
+    material: GREEN_DYE
+    customModelData: 1004
+    display:
+      en: §aAfganka Leaves
+      ru: '&FЛистья афганки'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Бюджетный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - afganka
+    - afganka_bud
+  
+  dried_afganka:
+    material: GREEN_DYE
+    customModelData: 1005
+    display:
+      en: §aDried Afganka
+      ru: '&FВысушенная Афганка'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Бюджетный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    drug-type: natural
+  
+  ogkush:
+    material: GREEN_DYE
+    customModelData: 1006
+    display:
+      en: §aOG Kush Bud
+      ru: '&FШишка &AOGKUSH'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    drug-type: natural
+    aliases:
+    - ogkush
+    - ogkush_bud
+  
+  dried_ogkush:
+    material: GREEN_DYE
+    customModelData: 1007
+    display:
+      en: §aDried OG Kush Bud
+      ru: '&FВысушенная шишка &AOGKUSH'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+  
+  ak47:
+    material: GREEN_DYE
+    customModelData: 1002
+    display:
+      en: §aAK47 Bud
+      ru: '&FШишка &AAK47'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - ak47
+    - ak47_bud
+  
+  dried_ak47:
+    material: GREEN_DYE
+    customModelData: 1003
+    display:
+      en: §aDried AK47 Bud
+      ru: '&FВысушенная шишка &AAK47'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7вызывает эйфорию и ускоряет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+  
+  whitewidow:
+    material: GREEN_DYE
+    customModelData: 1010
+    display:
+      en: §aWhite Widow Bud
+      ru: '&FШишка &AWhiteWidow'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - whitewidow
+    - whitewidow_bud
+  
+  dried_whitewidow:
+    material: GREEN_DYE
+    customModelData: 1011
+    display:
+      en: §aDried White Widow Bud
+      ru: '&FВысушенная шишка &AWhiteWidow'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+  
+  purple_rider:
+    material: GREEN_DYE
+    customModelData: 1008
+    display:
+      en: §aPurple Rider Bud
+      ru: '&FШишка &ePURPLERIDER'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - purple_rider
+    - purple_rider_bud
+    - purplerider
+  
+  dried_purple_rider:
+    material: GREEN_DYE
+    customModelData: 1009
+    display:
+      en: §aDried Purple Rider Bud
+      ru: '&FВысушенная шишка &ePurpleRider'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Премиальный сорт марихуаны, '
+    - ' &7повышает аппетит и пробивает на чилл ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+  
+  # Кирпичный пресс для гашиша
+  brick_press:
+    material: EMERALD
+    model-data: 10001
+    display:
+      en: §aBrick Press
+      ru: §aБрик-пресс
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - brick_press
+    - brick-press
+    - пресс
+  
+  hashish_press:
+    material: CAULDRON
+    model-data: 2201
+    display:
+      en: §aHashish Press
+      ru: §aКирпичный пресс
+    category: gear
+    quality:
+      enabled: false
+    aliases:
+    - hashish_press
+    - пресс
+  
+  # Гашиш Manul Ferruginea
+  hashish_manul_ferruginea:
+    model-data: 1003
+    material: BROWN_DYE
+    customModelData: 1003
+    display:
+      en: §aHashish Manul Ferruginea
+      ru: '&FГашиш &AManul Ferruginea'
+    glow: false
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный гашиш,'
+    - ' &7повышает аппетит и расслабляет ' 
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+    drug-type: natural
+    aliases:
+    - hashish_manul
+    - manul_ferruginea
+  
+  # Гашиш PAKISTAN
+  hashish_pakistan:
+    model-data: 1004
+    material: BROWN_DYE
+    customModelData: 1004
+    display:
+      en: §aHashish PAKISTAN
+      ru: '&FГашиш &6PAKISTAN'
+    glow: false
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Премиальный гашиш,'
+    - ' &7повышает аппетит и расслабляет '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - hashish_pakistan
+    - pakistan
+  
+  # Ляпка гашиша Manul Ferruginea
+  hashish_lump_manul:
+    model-data: 2303
+    material: BROWN_DYE
+    customModelData: 1005
+    display:
+      en: §aHashish Lump "Manul Ferruginea"
+      ru: '&FЛяпка гашиша &A"Manul Ferruginea"'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Стандартный гашиш,'
+    - ' &7повышает аппетит и расслабляет '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - hashish_lump_manul
+    - hashish_manul_lump
+    - manul_lump
+  
+  # Ляпка гашиша PAKISTAN
+  hashish_lump_pakistan:
+    model-data: 2304
+    material: BROWN_DYE
+    customModelData: 1006
+    display:
+      en: §aHashish Lump "PAKISTAN"
+      ru: '&FЛяпка гашиша &6"PAKISTAN"'
+    category: product
+    quality:
+      enabled: true
+    lore:
+    - ' '
+    - ' &7Премиальный гашиш,'
+    - ' &7повышает аппетит и расслабляет '
+    - ' '
+    - ' &fКачество: {quality} '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    drug-type: natural
+    aliases:
+    - hashish_lump_pakistan
+    - hashish_pakistan_lump
+    - pakistan_lump
+  
+  tablets_addy:
+    material: WHITE_DYE
+    model-data: 1024
+    display:
+      en: §aAddy Tablets
+      ru: §aТаблетки Addy
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - tablets_addy
+    - addy
+    - amphetamines
+  energy_drink:
+    material: POTION
+    model-data: 1019
+    display:
+      en: §aEnergy Drink
+      ru: §aЭнергетик
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - energy_drink
+    - energy
+    - caffeine
+  paracetamol:
+    material: WHITE_DYE
+    model-data: 1023
+    display:
+      en: §aParacetamol
+      ru: §aПарацетамол
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - paracetamol
+    - acetaminophen
+  iodine:
+    material: WHITE_DYE
+    model-data: 1021
+    display:
+      en: §aIodine
+      ru: §aЙод
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - iodine
+  viagra:
+    material: WHITE_DYE
+    model-data: 1020
+    display:
+      en: §aViagra
+      ru: §aВиагра
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - viagra
+    - sildenafil
+  horse_sperm:
+    material: POTION
+    model-data: 1018
+    display:
+      en: §aHorse Sperm
+      ru: §aКонская сперма
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - horse_sperm
+    - equine_semen
+  adrenaline:
+    material: WHITE_DYE
+    model-data: 1022
+    display:
+      en: §aAdrenaline
+      ru: §aАдреналин
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - adrenaline
+    - epinephrine
+  codeine_syrup:
+    material: WHITE_DYE
+    model-data: 1024
+    display:
+      en: §aCodeine Syrup
+      ru: §aКодеиновый сироп
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - codeine_syrup
+    - codeine
+  activated_charcoal:
+    material: WHITE_DYE
+    model-data: 1026
+    display:
+      en: §aActivated Charcoal
+      ru: §aАктивированный уголь
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - activated_charcoal
+    - activated_carbon
+    - charcoal
+  anton_tears:
+    material: GHAST_TEAR
+    model-data: 1109
+    display:
+      en: §aAnton's Tears
+      ru: §aСлезы Антона
+    category: other
+    quality:
+      enabled: false
+    drug-type: synthetic
+    aliases:
+    - anton_tears
+    - tears
+  test_item_quality:
+    material: EMERALD
+    display:
+      en: §aTest Item - Quality
+      ru: §aТестовый предмет - Качество
+    category: other
+    quality:
+      enabled: true
+    lore:
+    - '§7Качество: {quality}'
+    - '§7Чистота: {purity}%'
+  test_item_purity:
+    material: DIAMOND
+    display:
+      en: §bTest Item - Purity
+      ru: §bТестовый предмет - Чистота
+    category: other
+    quality:
+      enabled: true
+    lore:
+    - '§7Уровень качества: {quality}'
+    - '§7Процент чистоты: {purity}%'
+

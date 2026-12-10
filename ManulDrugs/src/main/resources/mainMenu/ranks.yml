@@ -1,0 +1,18 @@
+# Конфигурация меню рангов
+title: '&9Ранги / {player}'
+size: 54
+
+# Фоновые стекла
+background:
+  material: BLUE_STAINED_GLASS_PANE
+  slots: []
+  fillAll: false
+
+# Список рангов
+ranks: []
+
+# Секция синтетических наркотиков
+synthetic:
+  slots: []
+  items: []
+

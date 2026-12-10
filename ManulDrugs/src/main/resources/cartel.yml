@@ -1,0 +1,76 @@
+# Конфигурация картеля El Manulo
+
+# Координаты точки вывоза заказов (x y z)
+pickupLocation: 0 0 0
+
+# Стоимость лицензии (в тенге)
+licensePrice: 100
+
+# Стоимость продления лицензии (в тенге)
+licenseRenewalPrice: 10
+
+# Шанс не выдать деньги после завершения заказа (в процентах)
+noPaymentChance: 15
+
+# Интервал проверки заказов (в часах)
+orderCheckInterval: 1
+
+# Конфигурация семян в магазине
+seeds:
+  afganka_seeds:
+    price: 5
+    growerLevelRequired: 0 # 0 = доступно всем (Дилетант)
+  poppy_seeds:
+    price: 10
+    growerLevelRequired: 0 # 0 = доступно всем
+  coca_seeds:
+    price: 15
+    growerLevelRequired: 0 # 0 = доступно всем 
+  tobacco_seeds:
+    price: 12
+    growerLevelRequired: 0 # 0 = доступно всем
+  marijuana_ogkush_seeds:
+    price: 20
+    growerLevelRequired: 1 # Ученик
+  marijuana_ak47_seeds:
+    price: 25
+    growerLevelRequired: 1 # Ученик
+  marijuana_whitewidow_seeds:
+    price: 30
+    growerLevelRequired: 2 # Гровер
+  marijuana_purple_rider_seeds:
+    price: 35
+    growerLevelRequired: 2 # Гровер
+workbench:
+  drug_cauldron: 300
+  lab_furnace: 400
+  laboratory: 450
+  crystal_synthesizer: 500
+  dryer: 200
+  mixing_station: 1000
+  brick_press: 500
+  growbox: 150
+  hazmat_helmet: 150
+  hazmat_chestplate: 150
+  hazmat_leggings: 150
+  hazmat_boots: 150
+ingredients:
+  gas_canister: 30
+  phosphor: 20
+  acid: 20
+  acetone: 20
+  lumin_powder: 30
+  phenethylamine: 30
+  potassium_iodide: 40
+  six_apa: 30
+  ephedrine: 30
+  salicylic_acid: 40
+  cephalosporin: 30
+  dextromethorphan: 30
+  pseudoephedrine: 40
+  isopropyl_alcohol: 40
+  gaba_acid: 30
+  fertilizer: 100
+  growth_accelerator: 100
+  chemical_fertilizer: 100
+

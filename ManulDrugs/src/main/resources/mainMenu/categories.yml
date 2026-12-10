@@ -1,0 +1,24 @@
+# Категории лекарств
+natural:
+  slot: 10
+  material: GREEN_DYE
+  modelData: 1004
+  displayName: НАТУРАЛЬНЫЕ
+semi:
+  slot: 11
+  material: BROWN_DYE
+  modelData: 1001
+  displayName: ПОЛУСИНТЕТИЧЕСКИЕ
+synthetic:
+  slot: 19
+  material: WHITE_DYE
+  modelData: 1018
+  displayName: СИНТЕТИЧЕСКИЕ
+psychedelic:
+  modelData: 1019
+  slot: 20
+  material: PLAYER_HEAD
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWQ5Y2M1OGFkMjVhMWFiMTZkMzZiYjVkNmQ0OTNjOGY1ODk4YzJiZjMwMmI2NGUzMjU5MjFjNDFjMzU4NjcifX19
+  displayName: ПСИХОДЕЛИКИ
+  comingSoon: true
+

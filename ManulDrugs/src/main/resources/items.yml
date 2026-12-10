@@ -1,0 +1,4378 @@
+items:
+  afganka:
+    material: GREEN_DYE
+    customModelData: 1004
+    glow: false
+    name: '&FАфганка'
+    lore:
+    - ' '
+    - ' &7Бюджетный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет '
+    - ' '
+    - ' &fКачество: {quality}'
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+  og_kush:
+    material: GREEN_DYE
+    customModelData: 1006
+    glow: false
+    name: '&FШишка &AOGKUSH'
+    lore:
+    - ' '
+    - ' &7Стандартный сорт марихуаны, '
+    - ' &7повышает аппетит и расслабляет '
+    - ' '
+    - ' &aНатуральное &7• &2Марихуана '
+    - ' '
+    - ' &c&l! &6Вызывает зависимость'
+    - ' '
+  
+  ak47:
+    material: GREEN_DYE
+    customModelData: 1003
+    glow: false
+    name: Марихуана AK47
+    lore:
+    - Натуральное • Марихуана
+    - 'Употребление: водник/колба/бонг/косяк'
+  white_widow:
+    material: GREEN_DYE
+    customModelData: 1004
+    glow: false
+    name: Марихуана WHITE WIDOW
+    lore:
+    - Натуральное • Марихуана
+    - 'Употребление: водник/колба/бонг/косяк'
+  silver_haze:
+    material: GREEN_DYE
+    customModelData: 1005
+    glow: false
+    name: Марихуана SILVER HAZE
+    lore:
+    - Натуральное • Марихуана
+    - 'Употребление: водник/колба/бонг/косяк'
+  purple_rider:
+    material: GREEN_DYE
+    customModelData: 1006
+    glow: false
+    name: Марихуана PURPLE RIDER
+    lore:
+    - Натуральное • Марихуана
+    - 'Употребление: водник/колба/бонг/косяк'
+  cigarillo:
+    material: STICK
+    customModelData: 2002
+    glow: false
+    name: Сигарила
+    lore:
+    - Расходник
+    - 'Использование: табак'
+  cigar:
+    material: STICK
+    customModelData: 2003
+    glow: false
+    name: Кубинская сигара
+    lore:
+    - Расходник
+    - 'Использование: табак'
+  hashish_lump:
+    material: BROWN_DYE
+    customModelData: 2010
+    glow: false
+    name: Ляпка гашиша
+    lore:
+    - Натуральное • Гашиш
+    - 'Крафт: на сигарету -> булик'
+  bulik:
+    material: GLASS_BOTTLE
+    customModelData: 2020
+    glow: false
+    name: Булик
+    lore:
+    - Устройство
+    - 'Употребление: гашиш'
+  lighter:
+    material: FLINT_AND_STEEL
+    customModelData: 2030
+    glow: false
+    name: Зажигалка
+    lore:
+    - Инструмент
+    - Нужна для курительных способов
+  flask:
+    material: GLASS_BOTTLE
+    customModelData: 2031
+    glow: false
+    name: Колба
+    lore:
+    - Устройство
+    - 'Использование: колба'
+  syringe_empty:
+    material: IRON_NUGGET
+    customModelData: 2032
+    glow: false
+    name: Пустой шприц
+    lore:
+    - Устройство
+    - 'Крафт: шприц + лекарство'
+  cocaine:
+    material: SUGAR
+    customModelData: 1010
+    glow: false
+    name: Кокаин
+    lore:
+    - Полусинтетическое • Стимулятор
+    - 'Употребление: нюхать/шприц'
+  crack:
+    material: SUGAR
+    customModelData: 1011
+    glow: false
+    name: Крэк
+    lore:
+    - Полусинтетическое • Стимулятор
+    - 'Употребление: нюхать/шприц/колба'
+  heroin:
+    material: SUGAR
+    customModelData: 1046
+    glow: false
+    name: Героин
+    lore:
+    - Полусинтетическое • Стимулятор
+    - 'Употребление: нюхать/шприц/колба'
+  amphetamine:
+    material: SUGAR
+    customModelData: 1014
+    glow: false
+    name: Амфетамин
+    lore:
+    - Полусинтетическое • Стимулятор
+    - 'Употребление: нюхать/шприц/колба'
+  methamphetamine:
+    material: PRISMARINE_CRYSTALS
+    customModelData: 1016
+    glow: false
+    name: Метамфетамин
+    lore:
+    - Синтетическое • Стимулятор
+    - 'Употребление: нюхать/шприц/колба'
+  AK47:
+    displayName: AK47
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Марихуана
+    itemId: ak47
+    methods:
+    - VODNIK
+    - THE_FLASK
+    - BONG
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 3
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '3':
+      - type: haha
+        stage: 1
+      '4':
+      - type: smile
+        stage: 1
+      - type: haha
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      - type: haha
+        stage: 1
+      '6':
+      - type: smile
+        stage: 1
+      - type: haha
+        stage: 1
+      '7':
+      - type: smile
+        stage: 2
+      - type: haha
+        stage: 2
+      '8':
+      - type: smile
+        stage: 2
+      - type: haha
+        stage: 2
+      '9':
+      - type: smile
+        stage: 3
+      - type: haha
+        stage: 2
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SPEED
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 90
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        - type: DAMAGE_RESISTANCE
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 90
+          amplifier: 0
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 0
+        - type: HUNGER
+          seconds: 300
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        - type: haha
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 90
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        - type: haha
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 210
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 150
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 1
+        - type: haha
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 240
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 150
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 90
+          amplifier: 2
+        chatEffects:
+        - type: smile
+          stage: 2
+        - type: haha
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 300
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 240
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 3
+        chatEffects:
+        - type: smile
+          stage: 2
+        - type: haha
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 360
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 300
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 210
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 240
+          amplifier: 3
+        - type: SLOW_DIGGING
+          seconds: 180
+          amplifier: 3
+        - type: BLINDNESS
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 3
+        - type: haha
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 2700
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1500
+          amplifier: 4
+        - type: WITHER
+          seconds: 15
+          amplifier: 1
+        - type: SLOW
+          seconds: 1200
+          amplifier: 2
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  WHITE_WIDOW:
+    displayName: WHITE WIDOW
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Марихуана
+    itemId: white_widow
+    methods:
+    - VODNIK
+    - THE_FLASK
+    - BONG
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 4
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '7':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '8':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '9':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 90
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        - type: SLOW
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 60
+          amplifier: 0
+        - type: SLOW
+          seconds: 60
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 30
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 210
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 240
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 150
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: BLINDNESS
+          seconds: 30
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 300
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 180
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 2
+        - type: BLINDNESS
+          seconds: 60
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 360
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 240
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 3
+        - type: BLINDNESS
+          seconds: 120
+          amplifier: 1
+        - type: HUNGER
+          seconds: 180
+          amplifier: 2
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 1800
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1200
+          amplifier: 3
+        - type: SLOW
+          seconds: 2400
+          amplifier: 4
+        - type: WITHER
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  
+  SILVER_HAZE:
+    displayName: SILVER HAZE
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Марихуана
+    itemId: silver_haze
+    methods:
+    - VODNIK
+    - THE_FLASK
+    - BONG
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 6
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '3':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '4':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '5':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '6':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '7':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '8':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+      '9':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 45
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 90
+          amplifier: 0
+        - type: SPEED
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 150
+          amplifier: 0
+        - type: SPEED
+          seconds: 90
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 210
+          amplifier: 0
+        - type: SPEED
+          seconds: 120
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 270
+          amplifier: 0
+        - type: SPEED
+          seconds: 180
+          amplifier: 0
+        - type: JUMP
+          seconds: 60
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 330
+          amplifier: 1
+        - type: SPEED
+          seconds: 210
+          amplifier: 1
+        - type: JUMP
+          seconds: 120
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 390
+          amplifier: 1
+        - type: SPEED
+          seconds: 240
+          amplifier: 1
+        - type: JUMP
+          seconds: 180
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 90
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 420
+          amplifier: 1
+        - type: SPEED
+          seconds: 300
+          amplifier: 2
+        - type: JUMP
+          seconds: 210
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 90
+          amplifier: 2
+        - type: BLINDNESS
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 480
+          amplifier: 2
+        - type: SPEED
+          seconds: 360
+          amplifier: 2
+        - type: JUMP
+          seconds: 240
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 180
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 3
+        - type: BLINDNESS
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 3600
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1800
+          amplifier: 4
+        - type: SPEED
+          seconds: 600
+          amplifier: 4
+        - type: WITHER
+          seconds: 600
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  
+  PURPLE_RIDER:
+    displayName: PURPLE RIDER
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Марихуана
+    itemId: purple_rider
+    methods:
+    - VODNIK
+    - THE_FLASK
+    - BONG
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 6
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '3':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '4':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '5':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '6':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '7':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+      '8':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+      '9':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SLOW
+          seconds: 45
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SLOW
+          seconds: 90
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SLOW
+          seconds: 150
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 90
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SLOW
+          seconds: 210
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 0
+        - type: HUNGER
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SLOW
+          seconds: 270
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 0
+        - type: HUNGER
+          seconds: 240
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SLOW
+          seconds: 330
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 210
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 150
+          amplifier: 1
+        - type: HUNGER
+          seconds: 300
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SLOW
+          seconds: 360
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 240
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 2
+        - type: HUNGER
+          seconds: 240
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SLOW
+          seconds: 420
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 270
+          amplifier: 3
+        - type: REGENERATION
+          seconds: 210
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 2
+        - type: WEAKNESS
+          seconds: 60
+          amplifier: 0
+        - type: HUNGER
+          seconds: 240
+          amplifier: 3
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SLOW
+          seconds: 480
+          amplifier: 3
+        - type: DAMAGE_RESISTANCE
+          seconds: 300
+          amplifier: 4
+        - type: REGENERATION
+          seconds: 240
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 240
+          amplifier: 3
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 1
+        - type: HUNGER
+          seconds: 480
+          amplifier: 4
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW
+          seconds: 5400
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 3600
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1800
+          amplifier: 4
+        - type: BLINDNESS
+          seconds: 600
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  
+  HASHISH_MANUL_FERRUGINEA:
+    displayName: Гашиш Manul Ferruginea
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Гашиш
+    itemId: hashish_manul_ferruginea
+    methods:
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 9
+    toleranceGain: 3.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '3':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '4':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '5':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '6':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '7':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+      '8':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 2
+      '9':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SLOW
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SLOW
+          seconds: 60
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SLOW
+          seconds: 90
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 1
+        - type: HUNGER
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SLOW
+          seconds: 120
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 90
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 60
+          amplifier: 0
+        - type: HUNGER
+          seconds: 120
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SLOW
+          seconds: 180
+          amplifier: 2
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 1
+        - type: HUNGER
+          seconds: 180
+          amplifier: 2
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SLOW
+          seconds: 210
+          amplifier: 3
+        - type: DAMAGE_RESISTANCE
+          seconds: 150
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 1
+        - type: HUNGER
+          seconds: 180
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SLOW
+          seconds: 240
+          amplifier: 3
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 3
+        - type: REGENERATION
+          seconds: 150
+          amplifier: 2
+        - type: HUNGER
+          seconds: 240
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SLOW
+          seconds: 300
+          amplifier: 4
+        - type: DAMAGE_RESISTANCE
+          seconds: 210
+          amplifier: 3
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SLOW
+          seconds: 360
+          amplifier: 4
+        - type: DAMAGE_RESISTANCE
+          seconds: 240
+          amplifier: 4
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 2
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW
+          seconds: 3600
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 1800
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1200
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 600
+          amplifier: 3
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  
+  HASHISH_LUMP_MANUL:
+    displayName: Ляпка гашиша "Manul Ferruginea"
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Гашиш
+    itemId: hashish_lump_manul
+    methods:
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 9
+    toleranceGain: 3.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    overdose: true
+  
+  HASHISH_LUMP_PAKISTAN:
+    displayName: Ляпка гашиша "PAKISTAN"
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Гашиш
+    itemId: hashish_lump_pakistan
+    methods:
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 12
+    toleranceGain: 3.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    overdose: true
+  
+  HASHISH_PAKISTAN:
+    displayName: Гашиш PAKISTAN
+    family: MARIJUANA
+    familyCategory: Натуральные
+    subtype: Гашиш
+    itemId: hashish_pakistan
+    methods:
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 12
+    toleranceGain: 3.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 180
+      amplifier: 0
+    - type: SLOW
+      seconds: 180
+      amplifier: 0
+    chatEffectsByHigh:
+      '4':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '5':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '6':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 1
+      '7':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '8':
+      - type: haha
+        stage: 1
+      - type: smile
+        stage: 2
+      '9':
+      - type: haha
+        stage: 2
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 1
+        - type: SPEED
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 90
+          amplifier: 2
+        - type: SPEED
+          seconds: 60
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 3
+        - type: SPEED
+          seconds: 90
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 150
+          amplifier: 3
+        - type: SPEED
+          seconds: 120
+          amplifier: 3
+        - type: SLOW_DIGGING
+          seconds: 90
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 4
+        - type: SPEED
+          seconds: 150
+          amplifier: 3
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 90
+          amplifier: 2
+        - type: BLINDNESS
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 210
+          amplifier: 4
+        - type: SPEED
+          seconds: 180
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 150
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 3
+        - type: BLINDNESS
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 240
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 180
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 150
+          amplifier: 3
+        - type: BLINDNESS
+          seconds: 90
+          amplifier: 1
+        - type: WITHER
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: haha
+          stage: 1
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 270
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 240
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 4
+        - type: BLINDNESS
+          seconds: 120
+          amplifier: 1
+        - type: WITHER
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: haha
+          stage: 2
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 3600
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 1800
+          amplifier: 4
+        - type: SLOW
+          seconds: 2400
+          amplifier: 4
+        - type: WITHER
+          seconds: 900
+          amplifier: 2
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 180
+          amplifier: 0
+        - type: SLOW
+          seconds: 180
+          amplifier: 0
+        overdose: true
+  
+  TOBACCO:
+    displayName: Табак
+    family: TOBACCO
+    familyCategory: Натуральные
+    subtype: Табак
+    itemId: tobacco
+    methods:
+    - JOINT
+    darknessSeconds: 3
+    gainPoints: 3
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown: []
+    chatEffectsByHigh: {}
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: WEAKNESS
+          seconds: 3
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SLOW
+          seconds: 6
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 6
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SLOW
+          seconds: 10
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SLOW
+          seconds: 13
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 13
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 4
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SLOW
+          seconds: 15
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 15
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 7
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SLOW
+          seconds: 20
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 20
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 9
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SLOW
+          seconds: 23
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 23
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 9
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 8
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SLOW
+          seconds: 28
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 28
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 12
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SLOW
+          seconds: 33
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 33
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 15
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW
+          seconds: 600
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 600
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 600
+          amplifier: 4
+        - type: BLINDNESS
+          seconds: 180
+          amplifier: 0
+        chatEffects: []
+        comedown: []
+        overdose: true
+  
+  COCAINE:
+    displayName: Кокаин
+    family: COCAINE
+    familyCategory: Полусинтетические
+    subtype: Стимулятор
+    itemId: cocaine
+    methods:
+    - SNIFF
+    - SYRINGE
+    darknessSeconds: 3
+    gainPoints: 6
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 240
+      amplifier: 1
+    - type: SLOW
+      seconds: 240
+      amplifier: 1
+    chatEffectsByHigh:
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 1
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 2
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SPEED
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 20
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 30
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 45
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 20
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 3
+        - type: INCREASE_DAMAGE
+          seconds: 30
+          amplifier: 2
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 75
+          amplifier: 3
+        - type: INCREASE_DAMAGE
+          seconds: 40
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 10
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 90
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 45
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 15
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 105
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 50
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '10':
+        highGain: 10.0
+        potion:
+        - type: CONFUSION
+          seconds: 900
+          amplifier: 3
+        - type: WEAKNESS
+          seconds: 1800
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 300
+          amplifier: 2
+        - type: WITHER
+          seconds: 600
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+        overdose: true
+  
+  CRACK:
+    displayName: Крэк
+    family: COCAINE
+    familyCategory: Полусинтетические
+    subtype: Стимулятор
+    itemId: crack
+    methods:
+    - SNIFF
+    - SYRINGE
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 8
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 240
+      amplifier: 1
+    - type: SLOW
+      seconds: 240
+      amplifier: 1
+    chatEffectsByHigh:
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 2
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 3
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SPEED
+          seconds: 5
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 10
+          amplifier: 2
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 15
+          amplifier: 3
+        - type: INCREASE_DAMAGE
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 20
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 15
+          amplifier: 1
+        - type: WITHER
+          seconds: 5
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 25
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 20
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 10
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 30
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 25
+          amplifier: 3
+        - type: CONFUSION
+          seconds: 15
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 10
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 35
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 30
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 20
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 15
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 40
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 35
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 25
+          amplifier: 3
+        - type: SLOW_DIGGING
+          seconds: 20
+          amplifier: 2
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 45
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 40
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 25
+          amplifier: 3
+        - type: WITHER
+          seconds: 15
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 2400
+          amplifier: 4
+        - type: POISON
+          seconds: 600
+          amplifier: 3
+        - type: WEAKNESS
+          seconds: 1800
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 900
+          amplifier: 4
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+        overdose: true
+  
+  HEROIN:
+    displayName: Героин
+    family: HEROIN
+    familyCategory: Полусинтетические
+    subtype: Опиоидный
+    itemId: heroin
+    methods:
+    - SNIFF
+    - SYRINGE
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 5
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 120
+      amplifier: 2
+    - type: SLOW
+      seconds: 300
+      amplifier: 0
+    chatEffectsByHigh:
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 2
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 2
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 30
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '2':
+        highGain: 2.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 30
+          amplifier: 0
+        - type: SLOW
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '3':
+        highGain: 3.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 80
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 40
+          amplifier: 0
+        - type: SLOW
+          seconds: 30
+          amplifier: 0
+        - type: SATURATION
+          seconds: 5
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '4':
+        highGain: 4.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 70
+          amplifier: 0
+        - type: SLOW
+          seconds: 60
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 10
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '5':
+        highGain: 5.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 140
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 0
+        - type: SLOW
+          seconds: 80
+          amplifier: 1
+        - type: WEAKNESS
+          seconds: 80
+          amplifier: 0
+        - type: SATURATION
+          seconds: 20
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '6':
+        highGain: 6.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 140
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 1
+        - type: SLOW
+          seconds: 100
+          amplifier: 2
+        - type: WEAKNESS
+          seconds: 100
+          amplifier: 1
+        - type: DARKNESS
+          seconds: 60
+          amplifier: 0
+        - type: SATURATION
+          seconds: 40
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '7':
+        highGain: 7.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 160
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 3
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 1
+        - type: DARKNESS
+          seconds: 80
+          amplifier: 0
+        - type: SATURATION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '8':
+        highGain: 8.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 3
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 120
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 1
+        - type: DARKNESS
+          seconds: 120
+          amplifier: 0
+        - type: SATURATION
+          seconds: 80
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '9':
+        highGain: 9.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 220
+          amplifier: 4
+        - type: REGENERATION
+          seconds: 160
+          amplifier: 3
+        - type: SLOW
+          seconds: 200
+          amplifier: 5
+        - type: WEAKNESS
+          seconds: 200
+          amplifier: 2
+        - type: DARKNESS
+          seconds: 160
+          amplifier: 0
+        - type: SATURATION
+          seconds: 120
+          amplifier: 2
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+      '10':
+        highGain: 10.0
+        potion:
+        - type: WITHER
+          seconds: 60
+          amplifier: 4
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        - type: SLOW
+          seconds: 60
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 60
+          amplifier: 4
+        - type: POISON
+          seconds: 60
+          amplifier: 4
+        - type: HUNGER
+          seconds: 60
+          amplifier: 4
+        - type: DARKNESS
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        - type: SLOW
+          seconds: 300
+          amplifier: 0
+        overdose: true
+  
+  MEPHEDRONE:
+    displayName: Мефедрон
+    family: MEPHEDRONE
+    familyCategory: Синтетические
+    subtype: Эйфоретик
+    itemId: mephedrone
+    methods:
+    - SNIFF
+    - SYRINGE
+    darknessSeconds: 3
+    gainPoints: 4
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: CONFUSION
+      seconds: 60
+      amplifier: 1
+    - type: SLOW
+      seconds: 120
+      amplifier: 0
+    - type: WEAKNESS
+      seconds: 120
+      amplifier: 2
+    chatEffectsByHigh:
+      '3':
+      - type: smile
+        stage: 1
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 2
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 3
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion: []
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '2':
+        highGain: 2.0
+        potion:
+        - type: REGENERATION
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '3':
+        highGain: 3.0
+        potion:
+        - type: REGENERATION
+          seconds: 30
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '4':
+        highGain: 4.0
+        potion:
+        - type: REGENERATION
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        - type: DAMAGE_RESISTANCE
+          seconds: 40
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '5':
+        highGain: 5.0
+        potion:
+        - type: REGENERATION
+          seconds: 72
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 72
+          amplifier: 1
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '6':
+        highGain: 6.0
+        potion:
+        - type: REGENERATION
+          seconds: 90
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 90
+          amplifier: 3
+        - type: INCREASE_DAMAGE
+          seconds: 30
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 15
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '7':
+        highGain: 7.0
+        potion:
+        - type: REGENERATION
+          seconds: 240
+          amplifier: 3
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 3
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '8':
+        highGain: 8.0
+        potion:
+        - type: REGENERATION
+          seconds: 240
+          amplifier: 4
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 2
+        - type: WITHER
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '9':
+        highGain: 9.0
+        potion:
+        - type: REGENERATION
+          seconds: 300
+          amplifier: 4
+        - type: FAST_DIGGING
+          seconds: 240
+          amplifier: 4
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 3
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '10':
+        highGain: 10.0
+        potion:
+        - type: WITHER
+          seconds: 900
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 1200
+          amplifier: 4
+        - type: WITHER
+          seconds: 1800
+          amplifier: 1
+        - type: WEAKNESS
+          seconds: 2400
+          amplifier: 4
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        overdose: true
+  
+  AMPHETAMINE:
+    displayName: Амфетамин
+    family: AMPHETAMINE
+    familyCategory: Полусинтетические
+    subtype: Стимулятор
+    itemId: amphetamine
+    methods:
+    - SNIFF
+    - SYRINGE
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 5
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 240
+      amplifier: 1
+    - type: SLOW
+      seconds: 240
+      amplifier: 1
+    chatEffectsByHigh:
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 2
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 2
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SPEED
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 40
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 180
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 180
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '10':
+        highGain: 10.0
+        potion:
+        - type: CONFUSION
+          seconds: 1200
+          amplifier: 3
+        - type: WEAKNESS
+          seconds: 2400
+          amplifier: 4
+        - type: HUNGER
+          seconds: 3600
+          amplifier: 2
+        - type: WITHER
+          seconds: 1800
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+        overdose: true
+  
+  MDMA:
+    displayName: MDMA
+    family: MDMA
+    familyCategory: Синтетические
+    subtype: Эйфоретик
+    itemId: mdma
+    methods:
+    - SNIFF
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 7
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: CONFUSION
+      seconds: 60
+      amplifier: 1
+    - type: SLOW
+      seconds: 120
+      amplifier: 0
+    - type: WEAKNESS
+      seconds: 120
+      amplifier: 2
+    chatEffectsByHigh:
+      '3':
+      - type: smile
+        stage: 1
+      '4':
+      - type: smile
+        stage: 1
+      '5':
+      - type: smile
+        stage: 2
+      '6':
+      - type: smile
+        stage: 2
+      '7':
+      - type: smile
+        stage: 2
+      '8':
+      - type: smile
+        stage: 3
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '2':
+        highGain: 2.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 60
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '3':
+        highGain: 3.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '4':
+        highGain: 4.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 0
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '5':
+        highGain: 5.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '6':
+        highGain: 6.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 1
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '7':
+        highGain: 7.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 120
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 120
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '8':
+        highGain: 8.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 2
+        - type: REGENERATION
+          seconds: 180
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '9':
+        highGain: 9.0
+        potion:
+        - type: DAMAGE_RESISTANCE
+          seconds: 180
+          amplifier: 3
+        - type: REGENERATION
+          seconds: 240
+          amplifier: 3
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 180
+          amplifier: 1
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+      '10':
+        highGain: 10.0
+        potion:
+        - type: WITHER
+          seconds: 900
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 1200
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 1800
+          amplifier: 1
+        - type: WEAKNESS
+          seconds: 2400
+          amplifier: 4
+        chatEffects: []
+        comedown:
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 1
+        - type: SLOW
+          seconds: 120
+          amplifier: 0
+        - type: WEAKNESS
+          seconds: 120
+          amplifier: 2
+        overdose: true
+  
+  ALPHA_PVP:
+    displayName: Альфа ПВП
+    family: ALPHA_PVP
+    familyCategory: Синтетические
+    subtype: Стимулятор
+    itemId: alpha_pvp
+    methods:
+    - SNIFF
+    - SYRINGE
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 5
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 240
+      amplifier: 1
+    - type: SLOW
+      seconds: 240
+      amplifier: 1
+    chatEffectsByHigh: {}
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: SPEED
+          seconds: 10
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 15
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 30
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 240
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 120
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 3
+        - type: FAST_DIGGING
+          seconds: 240
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 300
+          amplifier: 2
+        - type: SLOW_DIGGING
+          seconds: 180
+          amplifier: 0
+        - type: BLINDNESS
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '10':
+        highGain: 10.0
+        potion:
+        - type: SLOW_DIGGING
+          seconds: 3600
+          amplifier: 4
+        - type: WITHER
+          seconds: 900
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 1800
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 2400
+          amplifier: 4
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+        overdose: true
+  
+  METHAMPHETAMINE:
+    displayName: Метамфетамин
+    family: METHAMPHETAMINE
+    familyCategory: Синтетические
+    subtype: Стимулятор
+    itemId: methamphetamine
+    methods:
+    - SNIFF
+    - SYRINGE
+    - THE_FLASK
+    darknessSeconds: 3
+    gainPoints: 6
+    toleranceGain: 1.0
+    dependencyGain: 1.0
+    effects: []
+    comedown:
+    - type: WEAKNESS
+      seconds: 240
+      amplifier: 1
+    - type: SLOW
+      seconds: 240
+      amplifier: 1
+    chatEffectsByHigh:
+      '3':
+      - type: smile
+        stage: 1
+      '6':
+      - type: smile
+        stage: 2
+      '9':
+      - type: smile
+        stage: 3
+    effectsByPoints:
+      '1':
+        highGain: 1.0
+        potion:
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '2':
+        highGain: 2.0
+        potion:
+        - type: SPEED
+          seconds: 30
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '3':
+        highGain: 3.0
+        potion:
+        - type: SPEED
+          seconds: 60
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 1
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '4':
+        highGain: 4.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 60
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '5':
+        highGain: 5.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 0
+        - type: FAST_DIGGING
+          seconds: 240
+          amplifier: 0
+        - type: INCREASE_DAMAGE
+          seconds: 90
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '6':
+        highGain: 6.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 60
+          amplifier: 0
+        chatEffects:
+        - type: smile
+          stage: 2
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '7':
+        highGain: 7.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 1
+        - type: FAST_DIGGING
+          seconds: 240
+          amplifier: 1
+        - type: INCREASE_DAMAGE
+          seconds: 180
+          amplifier: 0
+        - type: CONFUSION
+          seconds: 120
+          amplifier: 0
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '8':
+        highGain: 8.0
+        potion:
+        - type: SPEED
+          seconds: 120
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 120
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 120
+          amplifier: 1
+        - type: CONFUSION
+          seconds: 180
+          amplifier: 0
+        - type: SLOW_DIGGING
+          seconds: 60
+          amplifier: 0
+        - type: LUCK
+          seconds: 120
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '9':
+        highGain: 9.0
+        potion:
+        - type: SPEED
+          seconds: 180
+          amplifier: 2
+        - type: FAST_DIGGING
+          seconds: 180
+          amplifier: 2
+        - type: INCREASE_DAMAGE
+          seconds: 180
+          amplifier: 2
+        - type: CONFUSION
+          seconds: 90
+          amplifier: 1
+        - type: SLOW_DIGGING
+          seconds: 90
+          amplifier: 0
+        - type: LUCK
+          seconds: 120
+          amplifier: 2
+        chatEffects:
+        - type: smile
+          stage: 3
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+      '10':
+        highGain: 10.0
+        potion:
+        - type: CONFUSION
+          seconds: 1800
+          amplifier: 4
+        - type: WEAKNESS
+          seconds: 3600
+          amplifier: 4
+        - type: SLOW_DIGGING
+          seconds: 2400
+          amplifier: 2
+        - type: WITHER
+          seconds: 900
+          amplifier: 1
+        chatEffects: []
+        comedown:
+        - type: WEAKNESS
+          seconds: 240
+          amplifier: 1
+        - type: SLOW
+          seconds: 240
+          amplifier: 1
+        overdose: true

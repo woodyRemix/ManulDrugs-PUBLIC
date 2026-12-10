@@ -1,0 +1,53 @@
+drugsMenu:
+  title: "&0Наркотики"
+  size: 54
+
+  # Background filler (optional). If material is empty, background is not filled.
+  background:
+    material: "BLUE_STAINED_GLASS_PANE"
+    name: " "
+
+  lockedMaterial: "BARRIER"
+
+  # Category display names (used for {category} placeholder)
+  categories:
+    natural:
+      displayName: "Натуральные"
+    semi:
+      displayName: "Полусинтетические"
+    synthetic:
+      displayName: "Синтетические"
+
+  # How to map each substance to a category.
+  # Priority:
+  # 1) substances.yml: substances.<id>.category (if present)
+  # 2) menu.yml: categoryMapByGroup (below)
+  # 3) substances.yml: groups.<group>.category
+  categoryMapByGroup:
+    marijuana: "natural"
+    tobacco: "natural"
+    cocaine: "semi"
+    heroin: "semi"
+    crack: "semi"
+    mephedrone: "synthetic"
+    amphetamine: "synthetic"
+    mdma: "synthetic"
+    alpha_pvp: "synthetic"
+    methamphetamine: "synthetic"
+
+  # Layout: slots per category (0..size-1). Items are placed in this order.
+  # If a category has more substances than slots, extra substances are skipped (warning in console).
+  layout:
+    order: [ "natural", "semi", "synthetic" ]
+    natural:
+      slots: [0,1,2,3,4,5,6,7,8]
+    semi:
+      slots: [18,19,20,21,22,23,24,25,26]
+    synthetic:
+      slots: [36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53]
+
+  # Click behavior: by default does nothing (info-only).
+  click:
+    enabled: false
+    messageOnClick: "&7Это просто информация."
+

@@ -1,0 +1,142 @@
+version: 1
+
+# Правила способов употребления (v2 consume module).
+# ВАЖНО: предметы идентифицируются по PDC (PersistentDataContainer), а не по DisplayName.
+#
+# Placeholders:
+# - {drug}: displayName из substances.yml
+# - {drug_gen}: nameGenitive из substances.yml (если есть)
+#
+# Click types:
+# - RIGHT (ПКМ)
+# - LEFT  (ЛКМ)
+
+global:
+  # Анти-спам: минимальная задержка между успешными употреблениями (в миллисекундах).
+  consumeDebounceMs: 250
+  # Частицы "дым изо рта" (Paper/Spigot 1.19.4+)
+  mouthSmokeParticle: CAMPFIRE_COSY_SMOKE
+
+items:
+  # itemId из items.yml
+  # ВАЖНО: по ТЗ зажигалка — ванильная. Поддерживаются:
+  # - "FLINT_AND_STEEL"
+  # - "minecraft:flint_and_steel"
+  # - или кастомный items.yml id (если захотите вернуть кастомную).
+  lighterItemId: "FLINT_AND_STEEL"
+  emptySyringeItemId: "syringe_empty"
+  flaskItemId: "flask"
+  bulikBaseItemId: "bulik"
+  cigaretteBaseItemId: "cigarette"
+  hashishLumpBaseItemId: "hashish_lump"
+
+methods:
+  sniff:
+    enabled: true
+    click: RIGHT
+    # для SNIFF требуется клик по самому лекарству (без устройств)
+    # Звук: entity_cat_hiss
+    sound: ENTITY_CAT_HISS
+
+  eat:
+    enabled: true
+    click: RIGHT
+
+  joint:
+    enabled: true
+    click: RIGHT
+    requiredItemId: "{lighterItemId}"
+    displayName: "Косяк {drug}"
+    lore: []
+    smoke:
+      sound: ITEM_FLINTANDSTEEL_USE
+      # задержка перед выдачей эффектов (тик = 1/20 сек)
+      delayTicks: 0
+    # CustomModelData для косяка
+    jointModel:
+      cmdInHand: 1005    # CustomModelData для косяка в руках (не курится)
+      cmdBurning: 1006   # CustomModelData для горящего косяка во рту (курится)
+
+  bong:
+    enabled: true
+    click: RIGHT
+    requiredItemId: "{lighterItemId}"
+    displayName: "Бонг с {drug}"
+    lore: []
+    smoke:
+      sound: ITEM_FLINTANDSTEEL_USE
+      delayTicks: 0
+
+  vodnik:
+    enabled: true
+    # Поставить: ПКМ по блоку с предметом в руке. Убрать: ЛКМ по установленному.
+    requiredItemId: "{lighterItemId}"
+    displayNameFilled: "Водник с {drug}"
+    displayNameEmpty: "Водник"
+    lore: []
+    armorStandOffset:
+      x: 0.5
+      y: 0.0
+      z: 0.5
+    # Моделька водника — предмет на голове ArmorStand (resource-pack).
+    # Если у вас нет RP/моделек — можно оставить как есть, логика всё равно будет работать.
+    model:
+      material: STICK
+      cmdEmpty: 3100
+      cmdFilled: 3101
+      cmdBurning: 3102
+    ignite:
+      # Раньше тут было 3 секунды, но теперь правило "Darkness 3s перед эффектами"
+      # уже даёт эту задержку. Оставляем 0, чтобы не было двойной задержки.
+      delayTicks: 0
+      sound: ITEM_FLINTANDSTEEL_USE
+
+  the_flask:
+    enabled: true
+    click: RIGHT
+    # По ТЗ не указано требование зажигалки; оставлено отключаемым.
+    requiredItemId: ""
+    displayNameFilled: "Колба с {drug}"
+    displayNameEmpty: "Колба"
+    lore: []
+    smoke:
+      # эффекты выдаются сразу (Darkness внутри engine.consume), а пустая колба возвращается через 3 секунды
+      returnEmptyAfterTicks: 60
+      sound: ENTITY_GENERIC_DRINK
+
+  bulik:
+    enabled: true
+    click: LEFT
+    requiredItemId: "{lighterItemId}"
+    displayNameFilled: "Булик с {drug}"
+    displayNameEmpty: "Булик"
+    lore: []
+    brew:
+      durationSeconds: 15
+      soundFinish: ENTITY_PLAYER_LEVELUP
+
+  cigarette:
+    enabled: true
+    click: RIGHT
+    requiredItemId: "{lighterItemId}"
+    displayName: "Сигарета с {drug}"
+    lore: []
+    smoke:
+      sound: ITEM_FLINTANDSTEEL_USE
+      delayTicks: 0
+    # CustomModelData для сигареты
+    cigaretteModel:
+      cmdInHand: 1008    # CustomModelData для сигареты в руках (не горит)
+      cmdBurning: 1007   # CustomModelData для горящей сигареты во рту (горит)
+
+  syringe:
+    enabled: true
+    click: RIGHT
+    displayNameFilled: "Шприц с {drug}"
+    displayNameEmpty: "Пустой шприц"
+    lore: []
+    onUse:
+      # Instant Damage I
+      harmAmplifier: 0
+      sound: ENTITY_PLAYER_HURT
+

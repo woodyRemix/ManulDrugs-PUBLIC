@@ -1,0 +1,78 @@
+# Конфигурация для выращивания растений в гроубоксе
+growbox:
+  # OG KUSH - сорт марихуаны
+  ogkush:
+    seed-item: marijuana_ogkush_seeds
+    grow-time: 6  # 10 минут в секундах
+    name:
+      ru: "OG KUSH"
+    drops:
+      mature:
+        bud:
+          item-id: ogkush
+          amount:
+            min: 1
+            max: 3
+          chance: 1.0
+    quality:
+      LQ: 40
+      MQ: 40
+      HQ: 20
+
+  # AK-47 - сорт марихуаны
+  ak47:
+    seed-item: marijuana_ak47_seeds
+    grow-time: 600  # 10 минут в секундах
+    name:
+      ru: "AK-47"
+    drops:
+      mature:
+        bud:
+          item-id: ak47
+          amount:
+            min: 1
+            max: 3
+          chance: 1.0
+    quality:
+      LQ: 40
+      MQ: 40
+      HQ: 20
+
+  # White Widow - сорт марихуаны
+  whitewidow:
+    seed-item: marijuana_whitewidow_seeds
+    grow-time: 600  # 10 минут в секундах
+    name:
+      ru: "White Widow"
+    drops:
+      mature:
+        bud:
+          item-id: whitewidow
+          amount:
+            min: 1
+            max: 3
+          chance: 1.0
+    quality:
+      LQ: 30
+      MQ: 45
+      HQ: 25
+
+  # Purple Rider - сорт марихуаны
+  purple_rider:
+    seed-item: marijuana_purple_rider_seeds
+    grow-time: 600  # 10 минут в секундах
+    name:
+      ru: "Purple Rider"
+    drops:
+      mature:
+        bud:
+          item-id: purple_rider
+          amount:
+            min: 1
+            max: 3
+          chance: 1.0
+    quality:
+      LQ: 25
+      MQ: 45
+      HQ: 30
+

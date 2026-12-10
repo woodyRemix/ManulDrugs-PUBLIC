@@ -1,0 +1,27 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+
+# Third-party plugin jars (not redistributable) — put them here locally to compile
+libs/compile/*.jar
+
+# Prebuilt jars of our own plugins (built from source; old builds contain secrets)
+**/reference/*.jar
+
+# Internal deploy / CI
+scripts/
+Jenkinsfile
+.gitlab-ci.yml
+.plugin-name
+
+# OS
+.DS_Store
+Thumbs.db
